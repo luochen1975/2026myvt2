@@ -1,8 +1,8 @@
 #EXTM3U
-# 生成时间: 2026-11-28 07:14:26
-# 条目数: 13468
+# 生成时间: 2026-11-28 23:44:20
+# 条目数: 13582
 # 频道数(去重名): 4228
-# 地址数(去重URL): 13468
+# 地址数(去重URL): 13582
 #EXTINF:-1 group-title="央视",CCTV-1
 http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视",CCTV-1
@@ -834,8 +834,6 @@ http://115.171.216.85:4000/rtp/225.1.8.193:4120
 #EXTINF:-1 group-title="央视",CETV2
 http://115.171.216.96:4000/rtp/225.1.8.193:4120
 #EXTINF:-1 group-title="央视",CETV2
-http://124.114.103.202:6789/rtp/239.109.205.48:8320
-#EXTINF:-1 group-title="央视",CETV2
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233746/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="央视",CETV2SD
 http://175.8.129.103:4000/rtp/239.69.1.183:10734
@@ -844,13 +842,13 @@ http://220.169.100.41:10087/rtp/239.69.1.183:10734
 #EXTINF:-1 group-title="央视",CETV2SD
 http://220.169.109.72:802/rtp/239.69.1.183:10734
 #EXTINF:-1 group-title="央视",CETV2SD
+http://0000505.xyz:8888/rtp/239.69.1.183:10734
+#EXTINF:-1 group-title="央视",CETV2SD
 http://58.46.29.80:8188/rtp/239.69.1.183:10734
 #EXTINF:-1 group-title="央视",CETV2SD
 http://www.zlizi.cn:4023/rtp/239.69.1.183:10734
 #EXTINF:-1 group-title="央视",CETV4
 http://115.171.216.85:4000/rtp/225.1.8.195:4120
-#EXTINF:-1 group-title="央视",CETV4
-http://115.171.216.96:4000/rtp/225.1.8.195:4120
 #EXTINF:-1 group-title="央视",CETV4
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235543/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="央视",CETV4
@@ -861,6 +859,8 @@ http://175.8.129.103:4000/rtp/239.69.1.175:10686
 http://220.169.100.41:10087/rtp/239.69.1.175:10686
 #EXTINF:-1 group-title="央视",CETV4SD
 http://220.169.109.72:802/rtp/239.69.1.175:10686
+#EXTINF:-1 group-title="央视",CETV4SD
+http://0000505.xyz:8888/rtp/239.69.1.175:10686
 #EXTINF:-1 group-title="央视",CETV4SD
 http://58.46.29.80:8188/rtp/239.69.1.175:10686
 #EXTINF:-1 group-title="央视",CETV4SD
@@ -910,9 +910,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.55:4120
 #EXTINF:-1 group-title="央视",CETV-3北京科教
 http://happy2015.synology.me:4000/rtp/239.3.1.55:4120
 #EXTINF:-1 group-title="央视",CETV-3北京科教
-http://wuyanjiang.cn:8012/rtp/239.3.1.55:4120
-#EXTINF:-1 group-title="央视",CETV-3北京科教
 http://rt.tunan.tech:7070/rtp/239.3.1.55:4120
+#EXTINF:-1 group-title="央视",CETV-3北京科教
+http://www.photoby.us:28012/rtp/239.3.1.55:4120
 #EXTINF:-1 group-title="央视",CETV-4
 http://115.211.1.213:8001/udp/233.50.200.162:5140
 #EXTINF:-1 group-title="央视",CETV-4职业教育
@@ -1510,13 +1510,17 @@ http://msen.site:8000/rtp/235.254.198.176:7980
 #EXTINF:-1 group-title="卫视",旅游卫视
 http://msen.site:8000/rtp/235.254.199.176:7980
 #EXTINF:-1 group-title="卫视",旅游卫视
+http://17782331118.top:8188/rtp/235.254.198.176:7980
+#EXTINF:-1 group-title="卫视",旅游卫视
+http://17782331118.top:8188/rtp/235.254.199.176:7980
+#EXTINF:-1 group-title="卫视",旅游卫视
 http://www.wpfhome.cn:5555/rtp/235.254.198.176:7980
 #EXTINF:-1 group-title="卫视",旅游卫视
 http://www.wpfhome.cn:5555/rtp/235.254.199.176:7980
-#EXTINF:-1 group-title="卫视",旅游卫视SD
-http://175.8.129.103:4000/rtp/239.254.96.24:8118
-#EXTINF:-1 group-title="卫视",旅游卫视SD
-http://220.169.100.41:10087/rtp/239.254.96.24:8118
+#EXTINF:-1 group-title="卫视",旅游卫视
+http://2.wyb.cq.cn:8181/rtp/235.254.198.176:7980
+#EXTINF:-1 group-title="卫视",旅游卫视
+http://2.wyb.cq.cn:8181/rtp/235.254.199.176:7980
 #EXTINF:-1 group-title="卫视",美国城市卫视
 http://38.64.72.148/hls/modn/list/4028/chunklist0.m3u8
 #EXTINF:-1 group-title="卫视",美国城市卫视
@@ -1536,9 +1540,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.161:8001
 #EXTINF:-1 group-title="卫视",南方卫视
 http://happy2015.synology.me:4000/rtp/239.3.1.161:8001
 #EXTINF:-1 group-title="卫视",南方卫视
-http://wuyanjiang.cn:8012/rtp/239.3.1.161:8001
-#EXTINF:-1 group-title="卫视",南方卫视
 http://rt.tunan.tech:7070/rtp/239.3.1.161:8001
+#EXTINF:-1 group-title="卫视",南方卫视
+http://www.photoby.us:28012/rtp/239.3.1.161:8001
 #EXTINF:-1 group-title="卫视",内蒙古卫视
 http://218.17.33.178:53290/tsfile/live/0109_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="卫视",内蒙古卫视
@@ -2282,8 +2286,6 @@ https://vd3.bdstatic.com/mda-qawkdqae4p8cf3ch/sc/cae_h264/1706796688379722525/md
 #EXTINF:-1 group-title="港澳台",大爱旅游
 http://171.213.147.174:8188/udp/239.93.42.70:5140
 #EXTINF:-1 group-title="港澳台",大爱旅游
-http://171.213.151.35:8188/udp/239.93.42.70:5140
-#EXTINF:-1 group-title="港澳台",大爱旅游
 http://171.213.208.110:4022/udp/239.93.42.70:5140
 #EXTINF:-1 group-title="港澳台",大爱旅游
 http://171.213.222.253:4022/udp/239.93.42.70:5140
@@ -2292,8 +2294,6 @@ http://171.213.242.226:8188/udp/239.93.42.70:5140
 #EXTINF:-1 group-title="港澳台",大爱生活
 http://171.213.147.174:8188/udp/239.93.42.71:5140
 #EXTINF:-1 group-title="港澳台",大爱生活
-http://171.213.151.35:8188/udp/239.93.42.71:5140
-#EXTINF:-1 group-title="港澳台",大爱生活
 http://171.213.208.110:4022/udp/239.93.42.71:5140
 #EXTINF:-1 group-title="港澳台",大爱生活
 http://171.213.222.253:4022/udp/239.93.42.71:5140
@@ -2301,8 +2301,6 @@ http://171.213.222.253:4022/udp/239.93.42.71:5140
 http://171.213.242.226:8188/udp/239.93.42.71:5140
 #EXTINF:-1 group-title="港澳台",大爱时尚
 http://171.213.147.174:8188/udp/239.93.42.72:5140
-#EXTINF:-1 group-title="港澳台",大爱时尚
-http://171.213.151.35:8188/udp/239.93.42.72:5140
 #EXTINF:-1 group-title="港澳台",大爱时尚
 http://171.213.208.110:4022/udp/239.93.42.72:5140
 #EXTINF:-1 group-title="港澳台",大爱时尚
@@ -2324,7 +2322,7 @@ http://171.213.204.41:4022/udp/239.94.1.12:5140
 #EXTINF:-1 group-title="港澳台",大爱四川
 http://171.213.147.174:8188/udp/239.93.1.110:5140
 #EXTINF:-1 group-title="港澳台",大爱四川
-http://171.213.151.35:8188/udp/239.93.1.110:5140
+http://171.213.208.110:4022/udp/239.93.1.110:5140
 #EXTINF:-1 group-title="港澳台",大爱一
 https://c958c7-ceb9ea-ea3a.kylintv.tv/live/daai_iphone.m3u8
 #EXTINF:-1 group-title="港澳台",大立
@@ -2808,9 +2806,9 @@ http://106.59.2.53:55555/udp/239.200.200.134:8884
 #EXTINF:-1 group-title="港澳台",星空卫视
 http://171.213.147.174:8188/udp/239.93.0.156:2193
 #EXTINF:-1 group-title="港澳台",星空卫视
-http://171.213.151.35:8188/udp/239.93.0.156:2193
-#EXTINF:-1 group-title="港澳台",星空卫视
 http://171.213.208.110:4022/udp/239.93.0.156:2193
+#EXTINF:-1 group-title="港澳台",星空卫视
+http://171.213.222.253:4022/udp/239.93.0.156:2193
 #EXTINF:-1 group-title="港澳台",优视
 https://2-fss-2.streamhoster.com/pl_118/200734-1199190-1/playlist.m3u8
 #EXTINF:-1 group-title="港澳台",优视
@@ -3104,9 +3102,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.201:8001
 #EXTINF:-1 group-title="地方>上海",上海魅力足球
 http://happy2015.synology.me:4000/rtp/239.3.1.201:8001
 #EXTINF:-1 group-title="地方>上海",上海魅力足球
-http://wuyanjiang.cn:8012/rtp/239.3.1.201:8001
-#EXTINF:-1 group-title="地方>上海",上海魅力足球
 http://rt.tunan.tech:7070/rtp/239.3.1.201:8001
+#EXTINF:-1 group-title="地方>上海",上海魅力足球
+http://www.photoby.us:28012/rtp/239.3.1.201:8001
 #EXTINF:-1 group-title="地方>上海",上海生活时尚
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.45:5140
 #EXTINF:-1 group-title="地方>上海",上海生活时尚
@@ -3223,6 +3221,8 @@ http://124.112.240.242:4022/rtp/238.1.78.85:6552
 http://117.57.33.101:4022/rtp/238.1.78.85:6552
 #EXTINF:-1 group-title="地方>上海",七彩戏剧
 http://183.162.205.235:4022/rtp/238.1.78.85:6552
+#EXTINF:-1 group-title="地方>上海",七彩戏剧
+http://183.164.55.125:5000/rtp/238.1.78.85:6552
 #EXTINF:-1 group-title="地方>上海",七彩戏剧
 http://nicolethree.top:8188/rtp/238.1.78.85:6552
 #EXTINF:-1 group-title="地方>上海",七彩戏剧
@@ -4029,6 +4029,8 @@ http://rt.096096.xyz:61612/rtp/239.3.1.249:8001
 http://home.zgnc.fun:8821/rtp/239.3.1.249:8001
 #EXTINF:-1 group-title="地方>北京",北京KAKU少儿
 http://118.248.156.76:8889/udp/239.76.254.81:9000
+#EXTINF:-1 group-title="地方>北京",北京KAKU少儿
+http://118.251.19.58:8188/udp/239.76.254.81:9000
 #EXTINF:-1 group-title="地方>北京",北京财经
 http://superpostmail.3322.org:1193/rtp/239.3.1.116:8000
 #EXTINF:-1 group-title="地方>北京",北京财经
@@ -4233,6 +4235,8 @@ http://220.167.170.139:4000/rtp/239.120.1.111:8254
 http://220.167.170.139:4000/rtp/239.120.1.110:8250
 #EXTINF:-1 group-title="地方>北京",北京卫视4K超
 http://118.248.156.76:8889/udp/239.76.253.246:9000
+#EXTINF:-1 group-title="地方>北京",北京卫视4K超
+http://118.251.19.58:8188/udp/239.76.253.246:9000
 #EXTINF:-1 group-title="地方>北京",北京卫视4K（
 http://superpostmail.3322.org:1193/rtp/239.3.1.118:8001
 #EXTINF:-1 group-title="地方>北京",北京卫视4K（
@@ -4248,7 +4252,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.118:8001
 #EXTINF:-1 group-title="地方>北京",北京卫视4K（
 http://happy2015.synology.me:4000/rtp/239.3.1.118:8001
 #EXTINF:-1 group-title="地方>北京",北京卫视4K（
-http://wuyanjiang.cn:8012/rtp/239.3.1.118:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.118:8001
 #EXTINF:-1 group-title="地方>北京",北京文艺
 http://superpostmail.3322.org:1193/rtp/239.3.1.242:8000
 #EXTINF:-1 group-title="地方>北京",北京文艺
@@ -4380,7 +4384,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.118:8000
 #EXTINF:-1 group-title="地方>北京",BRTV生活
 http://happy2015.synology.me:4000/rtp/239.3.1.118:8000
 #EXTINF:-1 group-title="地方>北京",BRTV生活
-http://wuyanjiang.cn:8012/rtp/239.3.1.118:8000
+http://rt.tunan.tech:7070/rtp/239.3.1.118:8000
 #EXTINF:-1 group-title="地方>北京",BRTV 8K[8K]
 http://superpostmail.3322.org:1193/rtp/239.3.1.252:8001
 #EXTINF:-1 group-title="地方>北京",BRTV 8K[8K]
@@ -4396,7 +4400,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.252:8001
 #EXTINF:-1 group-title="地方>北京",BRTV 8K[8K]
 http://happy2015.synology.me:4000/rtp/239.3.1.252:8001
 #EXTINF:-1 group-title="地方>北京",BRTV 8K[8K]
-http://wuyanjiang.cn:8012/rtp/239.3.1.252:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.252:8001
 #EXTINF:-1 group-title="地方>北京",BTV财经
 http://115.171.216.32:4000/rtp/225.1.0.146:1025
 #EXTINF:-1 group-title="地方>北京",BTV财经
@@ -4481,14 +4485,14 @@ http://110.72.61.137:8181/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>北京",卡酷少儿
 http://120.198.86.251:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方>北京",卡酷少儿
-http://124.114.103.202:6789/rtp/239.112.205.138:5140
 #EXTINF:-1 group-title="地方>北京",卡酷少儿SD
 http://175.8.129.103:4000/rtp/239.254.96.188:9208
 #EXTINF:-1 group-title="地方>北京",卡酷少儿SD
 http://220.169.100.41:10087/rtp/239.254.96.188:9208
 #EXTINF:-1 group-title="地方>北京",卡酷少儿SD
 http://220.169.109.72:802/rtp/239.254.96.188:9208
+#EXTINF:-1 group-title="地方>北京",卡酷少儿SD
+http://0000505.xyz:8888/rtp/239.254.96.188:9208
 #EXTINF:-1 group-title="地方>北京",卡酷少儿SD
 http://58.46.29.80:8188/rtp/239.254.96.188:9208
 #EXTINF:-1 group-title="地方>北京",卡酷少儿SD
@@ -4512,7 +4516,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.221:8001
 #EXTINF:-1 group-title="地方>北京",通州融媒
 http://happy2015.synology.me:4000/rtp/239.3.1.221:8001
 #EXTINF:-1 group-title="地方>北京",通州融媒
-http://wuyanjiang.cn:8012/rtp/239.3.1.221:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.221:8001
 #EXTINF:-1 group-title="地方>吉林",白山新闻综合1
 http://36.49.50.4:8800/rtp/239.37.0.137:5540
 #EXTINF:-1 group-title="地方>吉林",吉林1-综合
@@ -4780,8 +4784,6 @@ http://112.192.72.118:8484/rtp/239.0.0.7:5140
 #EXTINF:-1 group-title="地方>四川",四川妇女儿童
 http://171.213.147.174:8188/udp/239.93.0.219:5140
 #EXTINF:-1 group-title="地方>四川",四川妇女儿童
-http://171.213.151.35:8188/udp/239.93.0.219:5140
-#EXTINF:-1 group-title="地方>四川",四川妇女儿童
 http://171.213.208.110:4022/udp/239.93.0.219:5140
 #EXTINF:-1 group-title="地方>四川",四川妇女儿童
 http://171.213.222.253:4022/udp/239.93.0.219:5140
@@ -5008,8 +5010,6 @@ http://171.213.204.41:4022/udp/239.94.0.159:5140
 #EXTINF:-1 group-title="地方>四川",成都公共
 http://171.213.147.174:8188/udp/239.93.1.231:5140
 #EXTINF:-1 group-title="地方>四川",成都公共
-http://171.213.151.35:8188/udp/239.93.1.231:5140
-#EXTINF:-1 group-title="地方>四川",成都公共
 http://171.213.208.110:4022/udp/239.93.1.231:5140
 #EXTINF:-1 group-title="地方>四川",成都公共
 http://171.213.222.253:4022/udp/239.93.1.231:5140
@@ -5017,8 +5017,6 @@ http://171.213.222.253:4022/udp/239.93.1.231:5140
 http://171.213.242.226:8188/udp/239.93.1.231:5140
 #EXTINF:-1 group-title="地方>四川",成都经济
 http://171.213.147.174:8188/udp/239.93.0.17:1239
-#EXTINF:-1 group-title="地方>四川",成都经济
-http://171.213.151.35:8188/udp/239.93.0.17:1239
 #EXTINF:-1 group-title="地方>四川",成都经济
 http://171.213.208.110:4022/udp/239.93.0.17:1239
 #EXTINF:-1 group-title="地方>四川",成都经济
@@ -5028,8 +5026,6 @@ http://171.213.242.226:8188/udp/239.93.0.17:1239
 #EXTINF:-1 group-title="地方>四川",成都少儿
 http://171.213.147.174:8188/udp/239.93.0.21:1251
 #EXTINF:-1 group-title="地方>四川",成都少儿
-http://171.213.151.35:8188/udp/239.93.0.21:1251
-#EXTINF:-1 group-title="地方>四川",成都少儿
 http://171.213.208.110:4022/udp/239.93.0.21:1251
 #EXTINF:-1 group-title="地方>四川",成都少儿
 http://171.213.222.253:4022/udp/239.93.0.21:1251
@@ -5037,8 +5033,6 @@ http://171.213.222.253:4022/udp/239.93.0.21:1251
 http://171.213.242.226:8188/udp/239.93.0.21:1251
 #EXTINF:-1 group-title="地方>四川",成都生活
 http://171.213.147.174:8188/udp/239.93.0.18:1238
-#EXTINF:-1 group-title="地方>四川",成都生活
-http://171.213.151.35:8188/udp/239.93.0.18:1238
 #EXTINF:-1 group-title="地方>四川",成都生活
 http://171.213.208.110:4022/udp/239.93.0.18:1238
 #EXTINF:-1 group-title="地方>四川",成都生活
@@ -5048,8 +5042,6 @@ http://171.213.242.226:8188/udp/239.93.0.18:1238
 #EXTINF:-1 group-title="地方>四川",成都影视
 http://171.213.147.174:8188/udp/239.93.0.19:1250
 #EXTINF:-1 group-title="地方>四川",成都影视
-http://171.213.151.35:8188/udp/239.93.0.19:1250
-#EXTINF:-1 group-title="地方>四川",成都影视
 http://171.213.208.110:4022/udp/239.93.0.19:1250
 #EXTINF:-1 group-title="地方>四川",成都影视
 http://171.213.222.253:4022/udp/239.93.0.19:1250
@@ -5057,8 +5049,6 @@ http://171.213.222.253:4022/udp/239.93.0.19:1250
 http://171.213.242.226:8188/udp/239.93.0.19:1250
 #EXTINF:-1 group-title="地方>四川",成都综合
 http://171.213.147.174:8188/udp/239.93.0.16:5140
-#EXTINF:-1 group-title="地方>四川",成都综合
-http://171.213.151.35:8188/udp/239.93.0.16:5140
 #EXTINF:-1 group-title="地方>四川",成都综合
 http://171.213.208.110:4022/udp/239.93.0.16:5140
 #EXTINF:-1 group-title="地方>四川",成都综合
@@ -5080,7 +5070,7 @@ http://171.213.204.41:4022/udp/239.94.2.1:5140
 #EXTINF:-1 group-title="地方>四川",i成都
 http://171.213.147.174:8188/udp/239.93.1.104:1234
 #EXTINF:-1 group-title="地方>四川",i成都
-http://171.213.151.35:8188/udp/239.93.1.104:1234
+http://171.213.208.110:4022/udp/239.93.1.104:1234
 #EXTINF:-1 group-title="地方>四川",精彩成都
 http://183.222.15.202:4321/rtp/239.10.0.223:5140
 #EXTINF:-1 group-title="地方>四川",CDTV1综合
@@ -5240,8 +5230,6 @@ http://171.213.204.41:4022/udp/239.94.0.164:5140
 #EXTINF:-1 group-title="地方>四川",熊猫24小时
 http://171.213.147.174:8188/udp/239.93.1.178:5140
 #EXTINF:-1 group-title="地方>四川",熊猫24小时
-http://171.213.151.35:8188/udp/239.93.1.178:5140
-#EXTINF:-1 group-title="地方>四川",熊猫24小时
 http://171.213.208.110:4022/udp/239.93.1.178:5140
 #EXTINF:-1 group-title="地方>四川",熊猫24小时
 http://171.213.222.253:4022/udp/239.93.1.178:5140
@@ -5262,11 +5250,9 @@ http://171.213.204.41:4022/udp/239.94.1.11:5140
 #EXTINF:-1 group-title="地方>四川",熊猫爱生活
 http://171.213.147.174:8188/udp/239.93.1.190:5140
 #EXTINF:-1 group-title="地方>四川",熊猫爱生活
-http://171.213.151.35:8188/udp/239.93.1.190:5140
+http://171.213.208.110:4022/udp/239.93.1.190:5140
 #EXTINF:-1 group-title="地方>四川",熊猫卡通
 http://171.213.147.174:8188/udp/239.93.1.172:5140
-#EXTINF:-1 group-title="地方>四川",熊猫卡通
-http://171.213.151.35:8188/udp/239.93.1.172:5140
 #EXTINF:-1 group-title="地方>四川",熊猫卡通
 http://171.213.208.110:4022/udp/239.93.1.172:5140
 #EXTINF:-1 group-title="地方>四川",熊猫卡通
@@ -5288,7 +5274,7 @@ http://171.213.204.41:4022/udp/239.94.1.5:5140
 #EXTINF:-1 group-title="地方>四川",熊猫少儿
 http://171.213.147.174:8188/udp/239.93.1.189:5140
 #EXTINF:-1 group-title="地方>四川",熊猫少儿
-http://171.213.151.35:8188/udp/239.93.1.189:5140
+http://171.213.208.110:4022/udp/239.93.1.189:5140
 #EXTINF:-1 group-title="地方>四川",熊猫体娱
 http://xmzj.f3322.net:8188/udp/239.94.1.4:5140
 #EXTINF:-1 group-title="地方>四川",熊猫体娱
@@ -5304,7 +5290,7 @@ http://171.213.204.41:4022/udp/239.94.1.4:5140
 #EXTINF:-1 group-title="地方>四川",熊猫体娱
 http://171.213.147.174:8188/udp/239.93.0.94:5140
 #EXTINF:-1 group-title="地方>四川",熊猫体娱
-http://171.213.151.35:8188/udp/239.93.0.94:5140
+http://171.213.208.110:4022/udp/239.93.0.94:5140
 #EXTINF:-1 group-title="地方>四川",熊猫新闻
 http://xmzj.f3322.net:8188/udp/239.94.1.3:5140
 #EXTINF:-1 group-title="地方>四川",熊猫新闻
@@ -5584,11 +5570,11 @@ http://124.112.240.242:4022/rtp/238.1.79.43:4456
 #EXTINF:-1 group-title="地方>安徽",安徽公共
 http://117.57.33.101:4022/rtp/238.1.79.43:4456
 #EXTINF:-1 group-title="地方>安徽",安徽公共
+http://183.164.55.125:5000/rtp/238.1.79.43:4456
+#EXTINF:-1 group-title="地方>安徽",安徽公共
 http://nicolethree.top:8188/rtp/238.1.79.43:4456
 #EXTINF:-1 group-title="地方>安徽",安徽公共
 http://www.191919.xyz:8888/rtp/238.1.79.43:4456
-#EXTINF:-1 group-title="地方>安徽",安徽公共
-http://124.112.189.52:4022/rtp/238.1.79.43:4456
 #EXTINF:-1 group-title="地方>安徽",安徽国际
 http://183.162.205.235:4022/rtp/238.1.78.61:6360
 #EXTINF:-1 group-title="地方>安徽",安徽国际
@@ -5597,6 +5583,8 @@ http://183.164.55.123:5000/rtp/238.1.78.61:6360
 http://124.112.240.242:4022/rtp/238.1.78.61:6360
 #EXTINF:-1 group-title="地方>安徽",安徽国际
 http://117.57.33.101:4022/rtp/238.1.78.61:6360
+#EXTINF:-1 group-title="地方>安徽",安徽国际
+http://183.164.55.125:5000/rtp/238.1.78.61:6360
 #EXTINF:-1 group-title="地方>安徽",安徽国际
 http://nicolethree.top:8188/rtp/238.1.78.61:6360
 #EXTINF:-1 group-title="地方>安徽",安徽国际
@@ -5618,6 +5606,8 @@ http://124.112.240.242:4022/rtp/238.1.79.44:4464
 #EXTINF:-1 group-title="地方>安徽",安徽经济生活
 http://117.57.33.101:4022/rtp/238.1.79.44:4464
 #EXTINF:-1 group-title="地方>安徽",安徽经济生活
+http://183.164.55.125:5000/rtp/238.1.79.44:4464
+#EXTINF:-1 group-title="地方>安徽",安徽经济生活
 http://nicolethree.top:8188/rtp/238.1.79.44:4464
 #EXTINF:-1 group-title="地方>安徽",安徽经济生活
 http://www.191919.xyz:8888/rtp/238.1.79.44:4464
@@ -5634,11 +5624,11 @@ http://124.112.240.242:4022/rtp/238.1.79.40:4432
 #EXTINF:-1 group-title="地方>安徽",安徽农业科教
 http://117.57.33.101:4022/rtp/238.1.79.40:4432
 #EXTINF:-1 group-title="地方>安徽",安徽农业科教
+http://183.164.55.125:5000/rtp/238.1.79.40:4432
+#EXTINF:-1 group-title="地方>安徽",安徽农业科教
 http://nicolethree.top:8188/rtp/238.1.79.40:4432
 #EXTINF:-1 group-title="地方>安徽",安徽农业科教
 http://www.191919.xyz:8888/rtp/238.1.79.40:4432
-#EXTINF:-1 group-title="地方>安徽",安徽农业科教
-http://124.112.189.52:4022/rtp/238.1.79.40:4432
 #EXTINF:-1 group-title="地方>安徽",安徽影视
 https://ahlive.ahwanyun.cn/live/8534e69a9af14e41a362bcef71d7896f/hls.m3u8
 #EXTINF:-1 group-title="地方>安徽",安徽影视
@@ -5652,9 +5642,9 @@ http://124.112.240.242:4022/rtp/238.1.79.42:4448
 #EXTINF:-1 group-title="地方>安徽",安徽影视
 http://117.57.33.101:4022/rtp/238.1.79.42:4448
 #EXTINF:-1 group-title="地方>安徽",安徽影视
-http://nicolethree.top:8188/rtp/238.1.79.42:4448
+http://183.164.55.125:5000/rtp/238.1.79.42:4448
 #EXTINF:-1 group-title="地方>安徽",安徽影视
-http://www.191919.xyz:8888/rtp/238.1.79.42:4448
+http://nicolethree.top:8188/rtp/238.1.79.42:4448
 #EXTINF:-1 group-title="地方>安徽",安徽综艺
 http://203.205.191.53/live.ahsx.ahtv.cn/live/zytytv.m3u8
 #EXTINF:-1 group-title="地方>安徽",安徽综艺体育
@@ -5668,11 +5658,11 @@ http://124.112.240.242:4022/rtp/238.1.79.41:4440
 #EXTINF:-1 group-title="地方>安徽",安徽综艺体育
 http://117.57.33.101:4022/rtp/238.1.79.41:4440
 #EXTINF:-1 group-title="地方>安徽",安徽综艺体育
+http://183.164.55.125:5000/rtp/238.1.79.41:4440
+#EXTINF:-1 group-title="地方>安徽",安徽综艺体育
 http://nicolethree.top:8188/rtp/238.1.79.41:4440
 #EXTINF:-1 group-title="地方>安徽",安徽综艺体育
 http://www.191919.xyz:8888/rtp/238.1.79.41:4440
-#EXTINF:-1 group-title="地方>安徽",安徽综艺体育
-http://124.112.189.52:4022/rtp/238.1.79.41:4440
 #EXTINF:-1 group-title="地方>安徽",安庆新闻综合
 http://183.162.205.235:4022/rtp/238.1.78.117:6808
 #EXTINF:-1 group-title="地方>安徽",安庆新闻综合
@@ -5681,6 +5671,8 @@ http://183.164.55.123:5000/rtp/238.1.78.117:6808
 http://124.112.240.242:4022/rtp/238.1.78.117:6808
 #EXTINF:-1 group-title="地方>安徽",安庆新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.117:6808
+#EXTINF:-1 group-title="地方>安徽",安庆新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.117:6808
 #EXTINF:-1 group-title="地方>安徽",安庆新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.117:6808
 #EXTINF:-1 group-title="地方>安徽",安庆新闻综合
@@ -5696,6 +5688,8 @@ http://124.112.240.242:4022/rtp/238.1.78.180:7312
 #EXTINF:-1 group-title="地方>安徽",蚌埠新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.180:7312
 #EXTINF:-1 group-title="地方>安徽",蚌埠新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.180:7312
+#EXTINF:-1 group-title="地方>安徽",蚌埠新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.180:7312
 #EXTINF:-1 group-title="地方>安徽",蚌埠新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.180:7312
@@ -5709,6 +5703,8 @@ http://183.164.55.123:5000/rtp/238.1.78.147:7048
 http://124.112.240.242:4022/rtp/238.1.78.147:7048
 #EXTINF:-1 group-title="地方>安徽",池州新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.147:7048
+#EXTINF:-1 group-title="地方>安徽",池州新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.147:7048
 #EXTINF:-1 group-title="地方>安徽",池州新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.147:7048
 #EXTINF:-1 group-title="地方>安徽",池州新闻综合
@@ -5724,6 +5720,8 @@ http://124.112.240.242:4022/rtp/238.1.78.132:6928
 #EXTINF:-1 group-title="地方>安徽",滁州新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.132:6928
 #EXTINF:-1 group-title="地方>安徽",滁州新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.132:6928
+#EXTINF:-1 group-title="地方>安徽",滁州新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.132:6928
 #EXTINF:-1 group-title="地方>安徽",滁州新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.132:6928
@@ -5737,6 +5735,8 @@ http://183.164.55.123:5000/rtp/238.1.78.124:6864
 http://124.112.240.242:4022/rtp/238.1.78.124:6864
 #EXTINF:-1 group-title="地方>安徽",阜阳新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.124:6864
+#EXTINF:-1 group-title="地方>安徽",阜阳新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.124:6864
 #EXTINF:-1 group-title="地方>安徽",阜阳新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.124:6864
 #EXTINF:-1 group-title="地方>安徽",阜阳新闻综合
@@ -5754,11 +5754,11 @@ http://124.112.240.242:4022/rtp/238.1.78.135:6952
 #EXTINF:-1 group-title="地方>安徽",淮北新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.135:6952
 #EXTINF:-1 group-title="地方>安徽",淮北新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.135:6952
+#EXTINF:-1 group-title="地方>安徽",淮北新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.135:6952
 #EXTINF:-1 group-title="地方>安徽",淮北新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.135:6952
-#EXTINF:-1 group-title="地方>安徽",淮北新闻综合
-http://124.112.189.52:4022/rtp/238.1.78.135:6952
 #EXTINF:-1 group-title="地方>安徽",淮南新闻综合
 http://183.162.205.235:4022/rtp/238.1.78.113:6776
 #EXTINF:-1 group-title="地方>安徽",淮南新闻综合
@@ -5770,11 +5770,11 @@ http://124.112.240.242:4022/rtp/238.1.78.113:6776
 #EXTINF:-1 group-title="地方>安徽",淮南新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.113:6776
 #EXTINF:-1 group-title="地方>安徽",淮南新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.113:6776
+#EXTINF:-1 group-title="地方>安徽",淮南新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.113:6776
 #EXTINF:-1 group-title="地方>安徽",淮南新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.113:6776
-#EXTINF:-1 group-title="地方>安徽",淮南新闻综合
-http://124.112.189.52:4022/rtp/238.1.78.113:6776
 #EXTINF:-1 group-title="地方>安徽",黄山新闻综合
 http://183.162.205.235:4022/rtp/238.1.78.130:6912
 #EXTINF:-1 group-title="地方>安徽",黄山新闻综合
@@ -5788,9 +5788,9 @@ http://124.112.240.242:4022/rtp/238.1.78.130:6912
 #EXTINF:-1 group-title="地方>安徽",黄山新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.130:6912
 #EXTINF:-1 group-title="地方>安徽",黄山新闻综合
-http://nicolethree.top:8188/rtp/238.1.78.130:6912
+http://183.164.55.125:5000/rtp/238.1.78.130:6912
 #EXTINF:-1 group-title="地方>安徽",黄山新闻综合
-http://www.191919.xyz:8888/rtp/238.1.78.130:6912
+http://nicolethree.top:8188/rtp/238.1.78.130:6912
 #EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
 http://183.162.205.235:4022/rtp/238.1.79.15:4232
 #EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
@@ -5799,6 +5799,8 @@ http://183.164.55.123:5000/rtp/238.1.79.15:4232
 http://124.112.240.242:4022/rtp/238.1.79.15:4232
 #EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.15:4232
+#EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.15:4232
 #EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.15:4232
 #EXTINF:-1 group-title="地方>安徽",马鞍山新闻综合
@@ -5814,6 +5816,8 @@ http://124.112.240.242:4022/rtp/238.1.78.121:6840
 #EXTINF:-1 group-title="地方>安徽",宿州新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.121:6840
 #EXTINF:-1 group-title="地方>安徽",宿州新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.121:6840
+#EXTINF:-1 group-title="地方>安徽",宿州新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.121:6840
 #EXTINF:-1 group-title="地方>安徽",宿州新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.121:6840
@@ -5827,6 +5831,8 @@ http://183.164.55.123:5000/rtp/238.1.78.139:6984
 http://124.112.240.242:4022/rtp/238.1.78.139:6984
 #EXTINF:-1 group-title="地方>安徽",铜陵新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.139:6984
+#EXTINF:-1 group-title="地方>安徽",铜陵新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.139:6984
 #EXTINF:-1 group-title="地方>安徽",铜陵新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.139:6984
 #EXTINF:-1 group-title="地方>安徽",铜陵新闻综合
@@ -5844,11 +5850,11 @@ http://124.112.240.242:4022/rtp/238.1.78.112:6768
 #EXTINF:-1 group-title="地方>安徽",芜湖新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.112:6768
 #EXTINF:-1 group-title="地方>安徽",芜湖新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.112:6768
+#EXTINF:-1 group-title="地方>安徽",芜湖新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.112:6768
 #EXTINF:-1 group-title="地方>安徽",芜湖新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.112:6768
-#EXTINF:-1 group-title="地方>安徽",芜湖新闻综合
-http://124.112.189.52:4022/rtp/238.1.78.112:6768
 #EXTINF:-1 group-title="地方>安徽",合肥新闻
 http://183.162.205.235:4022/rtp/238.1.78.111:6760
 #EXTINF:-1 group-title="地方>安徽",合肥新闻
@@ -5857,6 +5863,8 @@ http://183.164.55.123:5000/rtp/238.1.78.111:6760
 http://124.112.240.242:4022/rtp/238.1.78.111:6760
 #EXTINF:-1 group-title="地方>安徽",合肥新闻
 http://117.57.33.101:4022/rtp/238.1.78.111:6760
+#EXTINF:-1 group-title="地方>安徽",合肥新闻
+http://183.164.55.125:5000/rtp/238.1.78.111:6760
 #EXTINF:-1 group-title="地方>安徽",合肥新闻
 http://nicolethree.top:8188/rtp/238.1.78.111:6760
 #EXTINF:-1 group-title="地方>安徽",合肥新闻
@@ -5872,6 +5880,8 @@ http://124.112.240.242:4022/rtp/238.1.78.120:6832
 #EXTINF:-1 group-title="地方>安徽",安庆教育
 http://117.57.33.101:4022/rtp/238.1.78.120:6832
 #EXTINF:-1 group-title="地方>安徽",安庆教育
+http://183.164.55.125:5000/rtp/238.1.78.120:6832
+#EXTINF:-1 group-title="地方>安徽",安庆教育
 http://nicolethree.top:8188/rtp/238.1.78.120:6832
 #EXTINF:-1 group-title="地方>安徽",安庆教育
 http://www.191919.xyz:8888/rtp/238.1.78.120:6832
@@ -5883,6 +5893,8 @@ http://183.164.55.123:5000/rtp/238.1.78.118:6816
 http://124.112.240.242:4022/rtp/238.1.78.118:6816
 #EXTINF:-1 group-title="地方>安徽",安庆经济生活
 http://117.57.33.101:4022/rtp/238.1.78.118:6816
+#EXTINF:-1 group-title="地方>安徽",安庆经济生活
+http://183.164.55.125:5000/rtp/238.1.78.118:6816
 #EXTINF:-1 group-title="地方>安徽",安庆经济生活
 http://nicolethree.top:8188/rtp/238.1.78.118:6816
 #EXTINF:-1 group-title="地方>安徽",安庆经济生活
@@ -5898,6 +5910,8 @@ http://124.112.240.242:4022/rtp/238.1.78.181:7320
 #EXTINF:-1 group-title="地方>安徽",蚌埠生活
 http://117.57.33.101:4022/rtp/238.1.78.181:7320
 #EXTINF:-1 group-title="地方>安徽",蚌埠生活
+http://183.164.55.125:5000/rtp/238.1.78.181:7320
+#EXTINF:-1 group-title="地方>安徽",蚌埠生活
 http://nicolethree.top:8188/rtp/238.1.78.181:7320
 #EXTINF:-1 group-title="地方>安徽",蚌埠生活
 http://www.191919.xyz:8888/rtp/238.1.78.181:7320
@@ -5911,6 +5925,8 @@ http://183.164.55.123:5000/rtp/238.1.78.129:6904
 http://124.112.240.242:4022/rtp/238.1.78.129:6904
 #EXTINF:-1 group-title="地方>安徽",亳州农村
 http://117.57.33.101:4022/rtp/238.1.78.129:6904
+#EXTINF:-1 group-title="地方>安徽",亳州农村
+http://183.164.55.125:5000/rtp/238.1.78.129:6904
 #EXTINF:-1 group-title="地方>安徽",亳州农村
 http://nicolethree.top:8188/rtp/238.1.78.129:6904
 #EXTINF:-1 group-title="地方>安徽",亳州农村
@@ -5928,11 +5944,11 @@ http://124.112.240.242:4022/rtp/238.1.78.128:6896
 #EXTINF:-1 group-title="地方>安徽",亳州综合
 http://117.57.33.101:4022/rtp/238.1.78.128:6896
 #EXTINF:-1 group-title="地方>安徽",亳州综合
+http://183.164.55.125:5000/rtp/238.1.78.128:6896
+#EXTINF:-1 group-title="地方>安徽",亳州综合
 http://nicolethree.top:8188/rtp/238.1.78.128:6896
 #EXTINF:-1 group-title="地方>安徽",亳州综合
 http://www.191919.xyz:8888/rtp/238.1.78.128:6896
-#EXTINF:-1 group-title="地方>安徽",亳州综合
-http://124.112.189.52:4022/rtp/238.1.78.128:6896
 #EXTINF:-1 group-title="地方>安徽",池州生活
 http://wjsp.chiznews.com:8037/live/wjsh.m3u8
 #EXTINF:-1 group-title="地方>安徽",池州文教生活
@@ -5943,6 +5959,8 @@ http://183.164.55.123:5000/rtp/238.1.78.148:7056
 http://124.112.240.242:4022/rtp/238.1.78.148:7056
 #EXTINF:-1 group-title="地方>安徽",池州文教生活
 http://117.57.33.101:4022/rtp/238.1.78.148:7056
+#EXTINF:-1 group-title="地方>安徽",池州文教生活
+http://183.164.55.125:5000/rtp/238.1.78.148:7056
 #EXTINF:-1 group-title="地方>安徽",池州文教生活
 http://nicolethree.top:8188/rtp/238.1.78.148:7056
 #EXTINF:-1 group-title="地方>安徽",池州文教生活
@@ -5958,6 +5976,8 @@ http://124.112.240.242:4022/rtp/238.1.78.134:6944
 #EXTINF:-1 group-title="地方>安徽",滁州公共
 http://117.57.33.101:4022/rtp/238.1.78.134:6944
 #EXTINF:-1 group-title="地方>安徽",滁州公共
+http://183.164.55.125:5000/rtp/238.1.78.134:6944
+#EXTINF:-1 group-title="地方>安徽",滁州公共
 http://nicolethree.top:8188/rtp/238.1.78.134:6944
 #EXTINF:-1 group-title="地方>安徽",滁州公共
 http://www.191919.xyz:8888/rtp/238.1.78.134:6944
@@ -5971,6 +5991,8 @@ http://183.164.55.123:5000/rtp/238.1.78.133:6936
 http://124.112.240.242:4022/rtp/238.1.78.133:6936
 #EXTINF:-1 group-title="地方>安徽",滁州科教
 http://117.57.33.101:4022/rtp/238.1.78.133:6936
+#EXTINF:-1 group-title="地方>安徽",滁州科教
+http://183.164.55.125:5000/rtp/238.1.78.133:6936
 #EXTINF:-1 group-title="地方>安徽",滁州科教
 http://nicolethree.top:8188/rtp/238.1.78.133:6936
 #EXTINF:-1 group-title="地方>安徽",滁州科教
@@ -5986,6 +6008,8 @@ http://124.112.240.242:4022/rtp/238.1.78.127:6888
 #EXTINF:-1 group-title="地方>安徽",阜阳都市文艺
 http://117.57.33.101:4022/rtp/238.1.78.127:6888
 #EXTINF:-1 group-title="地方>安徽",阜阳都市文艺
+http://183.164.55.125:5000/rtp/238.1.78.127:6888
+#EXTINF:-1 group-title="地方>安徽",阜阳都市文艺
 http://nicolethree.top:8188/rtp/238.1.78.127:6888
 #EXTINF:-1 group-title="地方>安徽",阜阳都市文艺
 http://www.191919.xyz:8888/rtp/238.1.78.127:6888
@@ -6000,6 +6024,8 @@ http://124.112.240.242:4022/rtp/238.1.78.126:6880
 #EXTINF:-1 group-title="地方>安徽",阜阳教育
 http://117.57.33.101:4022/rtp/238.1.78.126:6880
 #EXTINF:-1 group-title="地方>安徽",阜阳教育
+http://183.164.55.125:5000/rtp/238.1.78.126:6880
+#EXTINF:-1 group-title="地方>安徽",阜阳教育
 http://nicolethree.top:8188/rtp/238.1.78.126:6880
 #EXTINF:-1 group-title="地方>安徽",阜阳教育
 http://www.191919.xyz:8888/rtp/238.1.78.126:6880
@@ -6013,6 +6039,8 @@ http://183.164.55.123:5000/rtp/238.1.78.125:6872
 http://124.112.240.242:4022/rtp/238.1.78.125:6872
 #EXTINF:-1 group-title="地方>安徽",阜阳生活
 http://117.57.33.101:4022/rtp/238.1.78.125:6872
+#EXTINF:-1 group-title="地方>安徽",阜阳生活
+http://183.164.55.125:5000/rtp/238.1.78.125:6872
 #EXTINF:-1 group-title="地方>安徽",阜阳生活
 http://nicolethree.top:8188/rtp/238.1.78.125:6872
 #EXTINF:-1 group-title="地方>安徽",阜阳生活
@@ -6030,11 +6058,11 @@ http://124.112.240.242:4022/rtp/238.1.78.136:6960
 #EXTINF:-1 group-title="地方>安徽",淮北经济生活
 http://117.57.33.101:4022/rtp/238.1.78.136:6960
 #EXTINF:-1 group-title="地方>安徽",淮北经济生活
+http://183.164.55.125:5000/rtp/238.1.78.136:6960
+#EXTINF:-1 group-title="地方>安徽",淮北经济生活
 http://nicolethree.top:8188/rtp/238.1.78.136:6960
 #EXTINF:-1 group-title="地方>安徽",淮北经济生活
 http://www.191919.xyz:8888/rtp/238.1.78.136:6960
-#EXTINF:-1 group-title="地方>安徽",淮北经济生活
-http://124.112.189.52:4022/rtp/238.1.78.136:6960
 #EXTINF:-1 group-title="地方>安徽",淮南民生
 http://183.162.205.235:4022/rtp/238.1.78.114:6784
 #EXTINF:-1 group-title="地方>安徽",淮南民生
@@ -6043,6 +6071,8 @@ http://183.164.55.123:5000/rtp/238.1.78.114:6784
 http://124.112.240.242:4022/rtp/238.1.78.114:6784
 #EXTINF:-1 group-title="地方>安徽",淮南民生
 http://117.57.33.101:4022/rtp/238.1.78.114:6784
+#EXTINF:-1 group-title="地方>安徽",淮南民生
+http://183.164.55.125:5000/rtp/238.1.78.114:6784
 #EXTINF:-1 group-title="地方>安徽",淮南民生
 http://nicolethree.top:8188/rtp/238.1.78.114:6784
 #EXTINF:-1 group-title="地方>安徽",淮南民生
@@ -6060,6 +6090,8 @@ http://124.112.240.242:4022/rtp/238.1.78.199:7464
 #EXTINF:-1 group-title="地方>安徽",黄山区融媒
 http://117.57.33.101:4022/rtp/238.1.78.199:7464
 #EXTINF:-1 group-title="地方>安徽",黄山区融媒
+http://183.164.55.125:5000/rtp/238.1.78.199:7464
+#EXTINF:-1 group-title="地方>安徽",黄山区融媒
 http://nicolethree.top:8188/rtp/238.1.78.199:7464
 #EXTINF:-1 group-title="地方>安徽",黄山区融媒
 http://www.191919.xyz:8888/rtp/238.1.78.199:7464
@@ -6073,6 +6105,8 @@ http://183.164.55.123:5000/rtp/238.1.78.131:6920
 http://124.112.240.242:4022/rtp/238.1.78.131:6920
 #EXTINF:-1 group-title="地方>安徽",黄山文旅
 http://117.57.33.101:4022/rtp/238.1.78.131:6920
+#EXTINF:-1 group-title="地方>安徽",黄山文旅
+http://183.164.55.125:5000/rtp/238.1.78.131:6920
 #EXTINF:-1 group-title="地方>安徽",黄山文旅
 http://nicolethree.top:8188/rtp/238.1.78.131:6920
 #EXTINF:-1 group-title="地方>安徽",黄山文旅
@@ -6088,6 +6122,8 @@ http://124.112.240.242:4022/rtp/238.1.78.145:7032
 #EXTINF:-1 group-title="地方>安徽",六安社会生活
 http://117.57.33.101:4022/rtp/238.1.78.145:7032
 #EXTINF:-1 group-title="地方>安徽",六安社会生活
+http://183.164.55.125:5000/rtp/238.1.78.145:7032
+#EXTINF:-1 group-title="地方>安徽",六安社会生活
 http://nicolethree.top:8188/rtp/238.1.78.145:7032
 #EXTINF:-1 group-title="地方>安徽",六安社会生活
 http://www.191919.xyz:8888/rtp/238.1.78.145:7032
@@ -6101,6 +6137,8 @@ http://183.164.55.123:5000/rtp/238.1.78.144:7024
 http://124.112.240.242:4022/rtp/238.1.78.144:7024
 #EXTINF:-1 group-title="地方>安徽",六安综合
 http://117.57.33.101:4022/rtp/238.1.78.144:7024
+#EXTINF:-1 group-title="地方>安徽",六安综合
+http://183.164.55.125:5000/rtp/238.1.78.144:7024
 #EXTINF:-1 group-title="地方>安徽",六安综合
 http://nicolethree.top:8188/rtp/238.1.78.144:7024
 #EXTINF:-1 group-title="地方>安徽",六安综合
@@ -6116,6 +6154,8 @@ http://124.112.240.242:4022/rtp/238.1.78.77:6488
 #EXTINF:-1 group-title="地方>安徽",马鞍山科教生活
 http://117.57.33.101:4022/rtp/238.1.78.77:6488
 #EXTINF:-1 group-title="地方>安徽",马鞍山科教生活
+http://183.164.55.125:5000/rtp/238.1.78.77:6488
+#EXTINF:-1 group-title="地方>安徽",马鞍山科教生活
 http://nicolethree.top:8188/rtp/238.1.78.77:6488
 #EXTINF:-1 group-title="地方>安徽",马鞍山科教生活
 http://www.191919.xyz:8888/rtp/238.1.78.77:6488
@@ -6129,6 +6169,8 @@ http://183.164.55.123:5000/rtp/238.1.78.122:6848
 http://124.112.240.242:4022/rtp/238.1.78.122:6848
 #EXTINF:-1 group-title="地方>安徽",宿州公共
 http://117.57.33.101:4022/rtp/238.1.78.122:6848
+#EXTINF:-1 group-title="地方>安徽",宿州公共
+http://183.164.55.125:5000/rtp/238.1.78.122:6848
 #EXTINF:-1 group-title="地方>安徽",宿州公共
 http://nicolethree.top:8188/rtp/238.1.78.122:6848
 #EXTINF:-1 group-title="地方>安徽",宿州公共
@@ -6144,6 +6186,8 @@ http://124.112.240.242:4022/rtp/238.1.78.123:6856
 #EXTINF:-1 group-title="地方>安徽",宿州科教
 http://117.57.33.101:4022/rtp/238.1.78.123:6856
 #EXTINF:-1 group-title="地方>安徽",宿州科教
+http://183.164.55.125:5000/rtp/238.1.78.123:6856
+#EXTINF:-1 group-title="地方>安徽",宿州科教
 http://nicolethree.top:8188/rtp/238.1.78.123:6856
 #EXTINF:-1 group-title="地方>安徽",宿州科教
 http://www.191919.xyz:8888/rtp/238.1.78.123:6856
@@ -6158,6 +6202,8 @@ http://124.112.240.242:4022/rtp/238.1.78.140:6992
 #EXTINF:-1 group-title="地方>安徽",铜陵公共
 http://117.57.33.101:4022/rtp/238.1.78.140:6992
 #EXTINF:-1 group-title="地方>安徽",铜陵公共
+http://183.164.55.125:5000/rtp/238.1.78.140:6992
+#EXTINF:-1 group-title="地方>安徽",铜陵公共
 http://nicolethree.top:8188/rtp/238.1.78.140:6992
 #EXTINF:-1 group-title="地方>安徽",铜陵公共
 http://www.191919.xyz:8888/rtp/238.1.78.140:6992
@@ -6169,6 +6215,8 @@ http://183.164.55.123:5000/rtp/238.1.78.141:7000
 http://124.112.240.242:4022/rtp/238.1.78.141:7000
 #EXTINF:-1 group-title="地方>安徽",铜陵教育科技
 http://117.57.33.101:4022/rtp/238.1.78.141:7000
+#EXTINF:-1 group-title="地方>安徽",铜陵教育科技
+http://183.164.55.125:5000/rtp/238.1.78.141:7000
 #EXTINF:-1 group-title="地方>安徽",铜陵教育科技
 http://nicolethree.top:8188/rtp/238.1.78.141:7000
 #EXTINF:-1 group-title="地方>安徽",铜陵教育科技
@@ -6183,6 +6231,8 @@ http://183.164.55.123:5000/rtp/238.1.78.167:7208
 http://124.112.240.242:4022/rtp/238.1.78.167:7208
 #EXTINF:-1 group-title="地方>安徽",芜湖教育
 http://117.57.33.101:4022/rtp/238.1.78.167:7208
+#EXTINF:-1 group-title="地方>安徽",芜湖教育
+http://183.164.55.125:5000/rtp/238.1.78.167:7208
 #EXTINF:-1 group-title="地方>安徽",芜湖教育
 http://nicolethree.top:8188/rtp/238.1.78.167:7208
 #EXTINF:-1 group-title="地方>安徽",芜湖教育
@@ -6212,6 +6262,8 @@ http://124.112.240.242:4022/rtp/238.1.78.143:7016
 #EXTINF:-1 group-title="地方>安徽",宣城文旅生活
 http://117.57.33.101:4022/rtp/238.1.78.143:7016
 #EXTINF:-1 group-title="地方>安徽",宣城文旅生活
+http://183.164.55.125:5000/rtp/238.1.78.143:7016
+#EXTINF:-1 group-title="地方>安徽",宣城文旅生活
 http://nicolethree.top:8188/rtp/238.1.78.143:7016
 #EXTINF:-1 group-title="地方>安徽",宣城文旅生活
 http://www.191919.xyz:8888/rtp/238.1.78.143:7016
@@ -6225,6 +6277,8 @@ http://183.164.55.123:5000/rtp/238.1.78.142:7008
 http://124.112.240.242:4022/rtp/238.1.78.142:7008
 #EXTINF:-1 group-title="地方>安徽",宣城综合
 http://117.57.33.101:4022/rtp/238.1.78.142:7008
+#EXTINF:-1 group-title="地方>安徽",宣城综合
+http://183.164.55.125:5000/rtp/238.1.78.142:7008
 #EXTINF:-1 group-title="地方>安徽",宣城综合
 http://nicolethree.top:8188/rtp/238.1.78.142:7008
 #EXTINF:-1 group-title="地方>安徽",宣城综合
@@ -6758,9 +6812,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.194:5146
 #EXTINF:-1 group-title="地方>山西",山西摄影
 http://www.tyio.cc:8188/udp/239.77.1.194:5146
 #EXTINF:-1 group-title="地方>山西",山西摄影
-http://liqn.mycloudnas.com:8188/udp/239.77.1.194:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.194:5146
 #EXTINF:-1 group-title="地方>山西",山西摄影
-http://nas.xxika.net:8188/udp/239.77.1.194:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.194:5146
 #EXTINF:-1 group-title="地方>山西",山西书画
 http://xmzj.f3322.net:8188/udp/239.94.1.163:5140
 #EXTINF:-1 group-title="地方>山西",山西书画
@@ -6906,7 +6960,7 @@ http://line1.huase.ltd:8888/udp/239.253.43.104:5146
 #EXTINF:-1 group-title="地方>广东",东莞新闻综合
 http://www.tyio.cc:8188/udp/239.253.43.104:5146
 #EXTINF:-1 group-title="地方>广东",东莞新闻综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.104:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.104:5146
 #EXTINF:-1 group-title="地方>广东",广东
 https://gd.luzong.cc.cd/gdjdj
 #EXTINF:-1 group-title="地方>广东",广东4K
@@ -6968,7 +7022,7 @@ http://line1.huase.ltd:8888/udp/239.77.0.7:5146
 #EXTINF:-1 group-title="地方>广东",广东国际
 http://www.tyio.cc:8188/udp/239.77.0.7:5146
 #EXTINF:-1 group-title="地方>广东",广东国际
-http://liqn.mycloudnas.com:8188/udp/239.77.0.7:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.7:5146
 #EXTINF:-1 group-title="地方>广东",广东嘉佳卡通
 http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",广东嘉佳卡通
@@ -7086,9 +7140,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.27:2000
 #EXTINF:-1 group-title="地方>广东",广东卫视[
 http://happy2015.synology.me:4000/rtp/239.3.1.27:2000
 #EXTINF:-1 group-title="地方>广东",广东卫视[
-http://wuyanjiang.cn:8012/rtp/239.3.1.27:2000
-#EXTINF:-1 group-title="地方>广东",广东卫视[
 http://rt.tunan.tech:7070/rtp/239.3.1.27:2000
+#EXTINF:-1 group-title="地方>广东",广东卫视[
+http://www.photoby.us:28012/rtp/239.3.1.27:2000
 #EXTINF:-1 group-title="地方>广东",广东现代
 http://tvtj1.jxwltx.com:8003/live3087.m3u8
 #EXTINF:-1 group-title="地方>广东",广东现代教育
@@ -7202,9 +7256,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.33:5146
 #EXTINF:-1 group-title="地方>广东",清远新闻综合
 http://www.tyio.cc:8188/udp/239.253.43.33:5146
 #EXTINF:-1 group-title="地方>广东",清远新闻综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.33:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.33:5146
 #EXTINF:-1 group-title="地方>广东",清远新闻综合
-http://nas.xxika.net:8188/udp/239.253.43.33:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.33:5146
 #EXTINF:-1 group-title="地方>广东",汕尾新闻综合
 https://gd.luzong.cc.cd/swzh
 #EXTINF:-1 group-title="地方>广东",汕尾新闻综合
@@ -7234,9 +7288,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.117:5146
 #EXTINF:-1 group-title="地方>广东",韶关新闻综合
 http://www.tyio.cc:8188/udp/239.77.0.117:5146
 #EXTINF:-1 group-title="地方>广东",韶关新闻综合
-http://liqn.mycloudnas.com:8188/udp/239.77.0.117:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.117:5146
 #EXTINF:-1 group-title="地方>广东",韶关新闻综合
-http://nas.xxika.net:8188/udp/239.77.0.117:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.117:5146
 #EXTINF:-1 group-title="地方>广东",深圳卫视[
 http://nas.alber2025.top:8188/rtp/239.3.1.28:2000
 #EXTINF:-1 group-title="地方>广东",深圳卫视[
@@ -7250,9 +7304,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.28:2000
 #EXTINF:-1 group-title="地方>广东",深圳卫视[
 http://happy2015.synology.me:4000/rtp/239.3.1.28:2000
 #EXTINF:-1 group-title="地方>广东",深圳卫视[
-http://wuyanjiang.cn:8012/rtp/239.3.1.28:2000
-#EXTINF:-1 group-title="地方>广东",深圳卫视[
 http://rt.tunan.tech:7070/rtp/239.3.1.28:2000
+#EXTINF:-1 group-title="地方>广东",深圳卫视[
+http://www.photoby.us:28012/rtp/239.3.1.28:2000
 #EXTINF:-1 group-title="地方>广东",湛江新闻综合
 https://gbtv-hls-wjq.zjwtv.com/zjtv/zhpd.m3u8
 #EXTINF:-1 group-title="地方>广东",湛江新闻综合
@@ -7268,7 +7322,7 @@ http://line1.huase.ltd:8888/udp/239.77.0.141:5146
 #EXTINF:-1 group-title="地方>广东",湛江新闻综合
 http://www.tyio.cc:8188/udp/239.77.0.141:5146
 #EXTINF:-1 group-title="地方>广东",湛江新闻综合
-http://liqn.mycloudnas.com:8188/udp/239.77.0.141:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.141:5146
 #EXTINF:-1 group-title="地方>广东",广州法治
 http://www.3344.uk:8888/rtp/239.253.43.69:5146
 #EXTINF:-1 group-title="地方>广东",广州法治
@@ -7384,9 +7438,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.75:5146
 #EXTINF:-1 group-title="地方>广东",潮州民生
 http://www.tyio.cc:8188/udp/239.253.43.75:5146
 #EXTINF:-1 group-title="地方>广东",潮州民生
-http://liqn.mycloudnas.com:8188/udp/239.253.43.75:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.75:5146
 #EXTINF:-1 group-title="地方>广东",潮州民生
-http://nas.xxika.net:8188/udp/239.253.43.75:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.75:5146
 #EXTINF:-1 group-title="地方>广东",潮州综合
 http://120.198.86.186:9901/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",潮州综合
@@ -7402,7 +7456,7 @@ http://line1.huase.ltd:8888/udp/239.253.43.70:5146
 #EXTINF:-1 group-title="地方>广东",潮州综合
 http://www.tyio.cc:8188/udp/239.253.43.70:5146
 #EXTINF:-1 group-title="地方>广东",潮州综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.70:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.70:5146
 #EXTINF:-1 group-title="地方>广东",东莞生活
 https://stream.sun0769.com/dgrtv1/mp4tv2_1500/index.m3u8
 #EXTINF:-1 group-title="地方>广东",东莞生活资讯
@@ -7440,9 +7494,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.53:5146
 #EXTINF:-1 group-title="地方>广东",佛山公共
 http://www.tyio.cc:8188/udp/239.253.43.53:5146
 #EXTINF:-1 group-title="地方>广东",佛山公共
-http://liqn.mycloudnas.com:8188/udp/239.253.43.53:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.53:5146
 #EXTINF:-1 group-title="地方>广东",佛山公共
-http://nas.xxika.net:8188/udp/239.253.43.53:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.53:5146
 #EXTINF:-1 group-title="地方>广东",佛山南海
 http://113.104.185.233:7088/udp/239.77.0.236:5146
 #EXTINF:-1 group-title="地方>广东",佛山南海
@@ -7472,9 +7526,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.55:5146
 #EXTINF:-1 group-title="地方>广东",佛山顺德
 http://www.tyio.cc:8188/udp/239.253.43.55:5146
 #EXTINF:-1 group-title="地方>广东",佛山顺德
-http://liqn.mycloudnas.com:8188/udp/239.253.43.55:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.55:5146
 #EXTINF:-1 group-title="地方>广东",佛山顺德
-http://nas.xxika.net:8188/udp/239.253.43.55:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.55:5146
 #EXTINF:-1 group-title="地方>广东",佛山影视
 http://gaoxing.dns.army:10086/rtp/239.11.0.117:1025
 #EXTINF:-1 group-title="地方>广东",佛山影视
@@ -7494,7 +7548,7 @@ http://line1.huase.ltd:8888/udp/239.253.43.57:5146
 #EXTINF:-1 group-title="地方>广东",佛山综合
 http://www.tyio.cc:8188/udp/239.253.43.57:5146
 #EXTINF:-1 group-title="地方>广东",佛山综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.57:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.57:5146
 #EXTINF:-1 group-title="地方>广东",河源公共
 http://120.198.86.186:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",河源公共
@@ -7606,7 +7660,7 @@ http://line1.huase.ltd:8888/udp/239.77.0.229:5146
 #EXTINF:-1 group-title="地方>广东",揭阳综合
 http://www.tyio.cc:8188/udp/239.77.0.229:5146
 #EXTINF:-1 group-title="地方>广东",揭阳综合
-http://liqn.mycloudnas.com:8188/udp/239.77.0.229:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.229:5146
 #EXTINF:-1 group-title="地方>广东",岭南戏曲
 http://120.198.86.251:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",岭南戏曲
@@ -7630,9 +7684,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.207:5146
 #EXTINF:-1 group-title="地方>广东",茂名文化生活
 http://www.tyio.cc:8188/udp/239.77.0.207:5146
 #EXTINF:-1 group-title="地方>广东",茂名文化生活
-http://liqn.mycloudnas.com:8188/udp/239.77.0.207:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.207:5146
 #EXTINF:-1 group-title="地方>广东",茂名文化生活
-http://nas.xxika.net:8188/udp/239.77.0.207:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.207:5146
 #EXTINF:-1 group-title="地方>广东",茂名综合
 http://113.104.185.233:7088/udp/239.77.0.206:5146
 #EXTINF:-1 group-title="地方>广东",茂名综合
@@ -7646,9 +7700,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.206:5146
 #EXTINF:-1 group-title="地方>广东",茂名综合
 http://www.tyio.cc:8188/udp/239.77.0.206:5146
 #EXTINF:-1 group-title="地方>广东",茂名综合
-http://liqn.mycloudnas.com:8188/udp/239.77.0.206:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.206:5146
 #EXTINF:-1 group-title="地方>广东",茂名综合
-http://nas.xxika.net:8188/udp/239.77.0.206:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.206:5146
 #EXTINF:-1 group-title="地方>广东",梅州
 http://120.198.86.251:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",梅州-1
@@ -7718,7 +7772,7 @@ http://line1.huase.ltd:8888/udp/239.253.43.46:5146
 #EXTINF:-1 group-title="地方>广东",汕头经济生活
 http://www.tyio.cc:8188/udp/239.253.43.46:5146
 #EXTINF:-1 group-title="地方>广东",汕头经济生活
-http://liqn.mycloudnas.com:8188/udp/239.253.43.46:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.46:5146
 #EXTINF:-1 group-title="地方>广东",汕头文化
 http://gaoxing.dns.army:10086/udp/239.21.0.103:3752
 #EXTINF:-1 group-title="地方>广东",汕头综合
@@ -7736,7 +7790,7 @@ http://line1.huase.ltd:8888/udp/239.253.43.45:5146
 #EXTINF:-1 group-title="地方>广东",汕头综合
 http://www.tyio.cc:8188/udp/239.253.43.45:5146
 #EXTINF:-1 group-title="地方>广东",汕头综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.45:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.45:5146
 #EXTINF:-1 group-title="地方>广东",汕尾公共
 http://113.104.185.233:7088/udp/239.77.1.190:5146
 #EXTINF:-1 group-title="地方>广东",汕尾公共
@@ -7750,9 +7804,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.190:5146
 #EXTINF:-1 group-title="地方>广东",汕尾公共
 http://www.tyio.cc:8188/udp/239.77.1.190:5146
 #EXTINF:-1 group-title="地方>广东",汕尾公共
-http://liqn.mycloudnas.com:8188/udp/239.77.1.190:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.190:5146
 #EXTINF:-1 group-title="地方>广东",汕尾公共
-http://nas.xxika.net:8188/udp/239.77.1.190:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.190:5146
 #EXTINF:-1 group-title="地方>广东",汕尾生活
 http://gaoxing.dns.army:10086/udp/239.21.0.90:3700
 #EXTINF:-1 group-title="地方>广东",汕尾文化生活
@@ -7774,9 +7828,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.189:5146
 #EXTINF:-1 group-title="地方>广东",汕尾新闻
 http://www.tyio.cc:8188/udp/239.77.1.189:5146
 #EXTINF:-1 group-title="地方>广东",汕尾新闻
-http://liqn.mycloudnas.com:8188/udp/239.77.1.189:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.189:5146
 #EXTINF:-1 group-title="地方>广东",汕尾新闻
-http://nas.xxika.net:8188/udp/239.77.1.189:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.189:5146
 #EXTINF:-1 group-title="地方>广东",汕尾综合
 http://gaoxing.dns.army:10086/udp/239.20.0.23:3312
 #EXTINF:-1 group-title="地方>广东",韶关公共
@@ -7794,9 +7848,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.119:5146
 #EXTINF:-1 group-title="地方>广东",韶关绿色生活
 http://www.tyio.cc:8188/udp/239.77.0.119:5146
 #EXTINF:-1 group-title="地方>广东",韶关绿色生活
-http://liqn.mycloudnas.com:8188/udp/239.77.0.119:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.119:5146
 #EXTINF:-1 group-title="地方>广东",韶关绿色生活
-http://nas.xxika.net:8188/udp/239.77.0.119:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.119:5146
 #EXTINF:-1 group-title="地方>广东",韶关综合̨
 https://www.sgmsw.cn/videos/tv/201805/1308/SB05RIYZOU8JR418AUQOF62CAJQ08D0E/hls/live.m3u8
 #EXTINF:-1 group-title="地方>广东",深圳
@@ -7866,7 +7920,7 @@ http://line1.huase.ltd:8888/udp/239.77.1.223:5146
 #EXTINF:-1 group-title="地方>广东",深圳龙岗
 http://www.tyio.cc:8188/udp/239.77.1.223:5146
 #EXTINF:-1 group-title="地方>广东",深圳龙岗
-http://liqn.mycloudnas.com:8188/udp/239.77.1.223:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.223:5146
 #EXTINF:-1 group-title="地方>广东",深圳少儿
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="地方>广东",深圳少儿
@@ -7896,9 +7950,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.8:5146
 #EXTINF:-1 group-title="地方>广东",深圳体育
 http://www.tyio.cc:8188/udp/239.77.1.8:5146
 #EXTINF:-1 group-title="地方>广东",深圳体育
-http://liqn.mycloudnas.com:8188/udp/239.77.1.8:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.8:5146
 #EXTINF:-1 group-title="地方>广东",深圳体育
-http://nas.xxika.net:8188/udp/239.77.1.8:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.8:5146
 #EXTINF:-1 group-title="地方>广东",深圳体育健康
 http://120.196.235.42:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",深圳体育健康
@@ -7918,9 +7972,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.246:5146
 #EXTINF:-1 group-title="地方>广东",深圳盐田
 http://www.tyio.cc:8188/udp/239.77.1.246:5146
 #EXTINF:-1 group-title="地方>广东",深圳盐田
-http://liqn.mycloudnas.com:8188/udp/239.77.1.246:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.246:5146
 #EXTINF:-1 group-title="地方>广东",深圳盐田
-http://nas.xxika.net:8188/udp/239.77.1.246:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.246:5146
 #EXTINF:-1 group-title="地方>广东",深圳移动
 http://113.104.185.233:7088/udp/239.77.1.175:5146
 #EXTINF:-1 group-title="地方>广东",深圳移动
@@ -7934,9 +7988,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.175:5146
 #EXTINF:-1 group-title="地方>广东",深圳移动
 http://www.tyio.cc:8188/udp/239.77.1.175:5146
 #EXTINF:-1 group-title="地方>广东",深圳移动
-http://liqn.mycloudnas.com:8188/udp/239.77.1.175:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.175:5146
 #EXTINF:-1 group-title="地方>广东",深圳移动
-http://nas.xxika.net:8188/udp/239.77.1.175:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.175:5146
 #EXTINF:-1 group-title="地方>广东",深圳娱乐
 http://113.104.185.233:7088/udp/239.77.1.36:5146
 #EXTINF:-1 group-title="地方>广东",深圳娱乐
@@ -7950,9 +8004,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.36:5146
 #EXTINF:-1 group-title="地方>广东",深圳娱乐
 http://www.tyio.cc:8188/udp/239.77.1.36:5146
 #EXTINF:-1 group-title="地方>广东",深圳娱乐
-http://liqn.mycloudnas.com:8188/udp/239.77.1.36:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.36:5146
 #EXTINF:-1 group-title="地方>广东",深圳娱乐
-http://nas.xxika.net:8188/udp/239.77.1.36:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.36:5146
 #EXTINF:-1 group-title="地方>广东",阳江
 http://gaoxing.dns.army:10086/rtp/239.11.0.189:1025
 #EXTINF:-1 group-title="地方>广东",云浮文旅
@@ -7968,9 +8022,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.254:5146
 #EXTINF:-1 group-title="地方>广东",云浮文旅
 http://www.tyio.cc:8188/udp/239.77.0.254:5146
 #EXTINF:-1 group-title="地方>广东",云浮文旅
-http://liqn.mycloudnas.com:8188/udp/239.77.0.254:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.254:5146
 #EXTINF:-1 group-title="地方>广东",云浮文旅
-http://nas.xxika.net:8188/udp/239.77.0.254:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.254:5146
 #EXTINF:-1 group-title="地方>广东",云浮综合
 http://120.196.235.42:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",云浮综合
@@ -7986,7 +8040,7 @@ http://line1.huase.ltd:8888/udp/239.77.0.253:5146
 #EXTINF:-1 group-title="地方>广东",云浮综合
 http://www.tyio.cc:8188/udp/239.77.0.253:5146
 #EXTINF:-1 group-title="地方>广东",云浮综合
-http://liqn.mycloudnas.com:8188/udp/239.77.0.253:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.253:5146
 #EXTINF:-1 group-title="地方>广东",湛江公共
 https://gbtv-hls-wjq.zjwtv.com/zjtv/ggpd.m3u8
 #EXTINF:-1 group-title="地方>广东",湛江公共
@@ -8004,9 +8058,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.2:5146
 #EXTINF:-1 group-title="地方>广东",肇庆生活服务
 http://www.tyio.cc:8188/udp/239.253.43.2:5146
 #EXTINF:-1 group-title="地方>广东",肇庆生活服务
-http://liqn.mycloudnas.com:8188/udp/239.253.43.2:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.2:5146
 #EXTINF:-1 group-title="地方>广东",肇庆生活服务
-http://nas.xxika.net:8188/udp/239.253.43.2:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.2:5146
 #EXTINF:-1 group-title="地方>广东",肇庆综合
 http://113.104.185.233:7088/udp/239.253.43.1:5146
 #EXTINF:-1 group-title="地方>广东",肇庆综合
@@ -8020,9 +8074,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.1:5146
 #EXTINF:-1 group-title="地方>广东",肇庆综合
 http://www.tyio.cc:8188/udp/239.253.43.1:5146
 #EXTINF:-1 group-title="地方>广东",肇庆综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.1:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.1:5146
 #EXTINF:-1 group-title="地方>广东",肇庆综合
-http://nas.xxika.net:8188/udp/239.253.43.1:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.1:5146
 #EXTINF:-1 group-title="地方>广东",中山公共
 http://gaoxing.dns.army:10086/rtp/239.11.0.123:1025
 #EXTINF:-1 group-title="地方>广东",中山教育
@@ -8040,9 +8094,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.62:5146
 #EXTINF:-1 group-title="地方>广东",中山综合
 http://www.tyio.cc:8188/udp/239.253.43.62:5146
 #EXTINF:-1 group-title="地方>广东",中山综合
-http://liqn.mycloudnas.com:8188/udp/239.253.43.62:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.62:5146
 #EXTINF:-1 group-title="地方>广东",中山综合
-http://nas.xxika.net:8188/udp/239.253.43.62:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.62:5146
 #EXTINF:-1 group-title="地方>广东",珠海
 http://gaoxing.dns.army:10086/rtp/239.10.0.242:1025
 #EXTINF:-1 group-title="地方>广东",珠海-1
@@ -8058,7 +8112,7 @@ http://line1.huase.ltd:8888/udp/239.77.0.155:5146
 #EXTINF:-1 group-title="地方>广东",珠海-1
 http://www.tyio.cc:8188/udp/239.77.0.155:5146
 #EXTINF:-1 group-title="地方>广东",珠海-1
-http://liqn.mycloudnas.com:8188/udp/239.77.0.155:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.155:5146
 #EXTINF:-1 group-title="地方>广东",珠海1
 http://120.196.235.42:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方>广东",珠海二套
@@ -11928,7 +11982,7 @@ http://220.169.100.41:10087/rtp/239.69.1.145:10506
 #EXTINF:-1 group-title="地方>湖北",武汉综合
 http://220.169.109.72:802/rtp/239.69.1.145:10506
 #EXTINF:-1 group-title="地方>湖北",武汉综合
-http://58.46.29.80:8188/rtp/239.69.1.145:10506
+http://0000505.xyz:8888/rtp/239.69.1.145:10506
 #EXTINF:-1 group-title="地方>湖北",武汉综合SD
 http://175.8.129.103:4000/rtp/239.254.96.228:9448
 #EXTINF:-1 group-title="地方>湖北",武汉综合SD
@@ -11936,7 +11990,7 @@ http://220.169.100.41:10087/rtp/239.254.96.228:9448
 #EXTINF:-1 group-title="地方>湖北",武汉综合SD
 http://220.169.109.72:802/rtp/239.254.96.228:9448
 #EXTINF:-1 group-title="地方>湖北",武汉综合SD
-http://58.46.29.80:8188/rtp/239.254.96.228:9448
+http://0000505.xyz:8888/rtp/239.254.96.228:9448
 #EXTINF:-1 group-title="地方>湖北",恩施文旅
 https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
 #EXTINF:-1 group-title="地方>湖北",荆门公共
@@ -11964,9 +12018,9 @@ http://220.169.109.72:802/udp/239.76.255.10:9000
 #EXTINF:-1 group-title="地方>湖南",常德新闻综合
 http://220.169.109.72:802/udp/239.76.248.10:1234
 #EXTINF:-1 group-title="地方>湖南",常德新闻综合
-http://58.46.29.80:8188/udp/239.76.255.10:9000
+http://0000505.xyz:8888/udp/239.76.255.10:9000
 #EXTINF:-1 group-title="地方>湖南",常德新闻综合
-http://58.46.29.80:8188/udp/239.76.248.10:1234
+http://0000505.xyz:8888/udp/239.76.248.10:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳新闻综合
 http://175.8.129.103:4000/udp/239.76.255.13:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳新闻综合
@@ -11980,9 +12034,9 @@ http://220.169.109.72:802/udp/239.76.255.13:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳新闻综合
 http://220.169.109.72:802/udp/239.76.248.13:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳新闻综合
-http://58.46.29.80:8188/udp/239.76.255.13:9000
+http://0000505.xyz:8888/udp/239.76.255.13:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳新闻综合
-http://58.46.29.80:8188/udp/239.76.248.13:1234
+http://0000505.xyz:8888/udp/239.76.248.13:1234
 #EXTINF:-1 group-title="地方>湖南",湖南
 http://www.zlizi.cn:4023/udp/239.76.252.118:9000
 #EXTINF:-1 group-title="地方>湖南",湖南
@@ -12324,9 +12378,9 @@ http://220.169.109.72:802/udp/239.76.255.12:9000
 #EXTINF:-1 group-title="地方>湖南",怀化新闻综合
 http://220.169.109.72:802/udp/239.76.248.12:1234
 #EXTINF:-1 group-title="地方>湖南",怀化新闻综合
-http://58.46.29.80:8188/udp/239.76.255.12:9000
+http://0000505.xyz:8888/udp/239.76.255.12:9000
 #EXTINF:-1 group-title="地方>湖南",怀化新闻综合
-http://58.46.29.80:8188/udp/239.76.248.12:1234
+http://0000505.xyz:8888/udp/239.76.248.12:1234
 #EXTINF:-1 group-title="地方>湖南",邵阳新闻综合
 http://175.8.129.103:4000/udp/239.76.255.21:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳新闻综合
@@ -12340,9 +12394,9 @@ http://220.169.109.72:802/udp/239.76.255.21:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳新闻综合
 http://220.169.109.72:802/udp/239.76.248.21:1234
 #EXTINF:-1 group-title="地方>湖南",邵阳新闻综合
-http://58.46.29.80:8188/udp/239.76.255.21:9000
+http://0000505.xyz:8888/udp/239.76.255.21:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳新闻综合
-http://58.46.29.80:8188/udp/239.76.248.21:1234
+http://0000505.xyz:8888/udp/239.76.248.21:1234
 #EXTINF:-1 group-title="地方>湖南",湘潭新闻综合
 http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
 #EXTINF:-1 group-title="地方>湖南",湘潭新闻综合
@@ -12358,7 +12412,7 @@ http://220.169.109.72:802/udp/239.76.255.4:9000
 #EXTINF:-1 group-title="地方>湖南",湘潭新闻综合
 http://220.169.109.72:802/udp/239.76.248.4:1234
 #EXTINF:-1 group-title="地方>湖南",湘潭新闻综合
-http://58.46.29.80:8188/udp/239.76.255.4:9000
+http://0000505.xyz:8888/udp/239.76.255.4:9000
 #EXTINF:-1 group-title="地方>湖南",益阳新闻综合
 http://175.8.129.103:4000/udp/239.76.255.15:9000
 #EXTINF:-1 group-title="地方>湖南",益阳新闻综合
@@ -12372,9 +12426,9 @@ http://220.169.109.72:802/udp/239.76.255.15:9000
 #EXTINF:-1 group-title="地方>湖南",益阳新闻综合
 http://220.169.109.72:802/udp/239.76.248.15:1234
 #EXTINF:-1 group-title="地方>湖南",益阳新闻综合
-http://58.46.29.80:8188/udp/239.76.255.15:9000
+http://0000505.xyz:8888/udp/239.76.255.15:9000
 #EXTINF:-1 group-title="地方>湖南",益阳新闻综合
-http://58.46.29.80:8188/udp/239.76.248.15:1234
+http://0000505.xyz:8888/udp/239.76.248.15:1234
 #EXTINF:-1 group-title="地方>湖南",永州新闻综合
 http://175.8.129.103:4000/udp/239.76.255.23:9000
 #EXTINF:-1 group-title="地方>湖南",永州新闻综合
@@ -12388,9 +12442,9 @@ http://220.169.109.72:802/udp/239.76.255.23:9000
 #EXTINF:-1 group-title="地方>湖南",永州新闻综合
 http://220.169.109.72:802/udp/239.76.248.23:1234
 #EXTINF:-1 group-title="地方>湖南",永州新闻综合
-http://58.46.29.80:8188/udp/239.76.255.23:9000
+http://0000505.xyz:8888/udp/239.76.255.23:9000
 #EXTINF:-1 group-title="地方>湖南",永州新闻综合
-http://58.46.29.80:8188/udp/239.76.248.23:1234
+http://0000505.xyz:8888/udp/239.76.248.23:1234
 #EXTINF:-1 group-title="地方>湖南",岳阳新闻综合
 http://175.8.129.103:4000/udp/239.76.255.7:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳新闻综合
@@ -12404,9 +12458,9 @@ http://220.169.109.72:802/udp/239.76.255.7:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳新闻综合
 http://220.169.109.72:802/udp/239.76.248.7:1234
 #EXTINF:-1 group-title="地方>湖南",岳阳新闻综合
-http://58.46.29.80:8188/udp/239.76.255.7:9000
+http://0000505.xyz:8888/udp/239.76.255.7:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳新闻综合
-http://58.46.29.80:8188/udp/239.76.248.7:1234
+http://0000505.xyz:8888/udp/239.76.248.7:1234
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
 http://175.8.129.103:4000/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
@@ -12414,11 +12468,15 @@ http://220.169.100.41:10087/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
 http://220.169.109.72:802/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
+http://0000505.xyz:8888/udp/239.76.252.234:9000
+#EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
 http://58.46.29.80:8188/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
 http://www.zlizi.cn:4023/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
 http://118.248.156.76:8889/udp/239.76.252.234:9000
+#EXTINF:-1 group-title="地方>湖南",张家界1新闻综合
+http://118.251.19.58:8188/udp/239.76.252.234:9000
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
 http://175.8.129.103:4000/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
@@ -12426,11 +12484,15 @@ http://220.169.100.41:10087/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
 http://220.169.109.72:802/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
+http://0000505.xyz:8888/udp/239.76.245.234:1234
+#EXTINF:-1 group-title="地方>湖南",张家界新闻综合
 http://58.46.29.80:8188/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
 http://www.zlizi.cn:4023/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",张家界新闻综合
 http://118.248.156.76:8889/udp/239.76.245.234:1234
+#EXTINF:-1 group-title="地方>湖南",张家界新闻综合
+http://118.251.19.58:8188/udp/239.76.245.234:1234
 #EXTINF:-1 group-title="地方>湖南",株洲新闻综合
 http://175.8.129.103:4000/udp/239.76.255.1:9000
 #EXTINF:-1 group-title="地方>湖南",株洲新闻综合
@@ -12444,9 +12506,9 @@ http://220.169.109.72:802/udp/239.76.255.1:9000
 #EXTINF:-1 group-title="地方>湖南",株洲新闻综合
 http://220.169.109.72:802/udp/239.76.248.1:1234
 #EXTINF:-1 group-title="地方>湖南",株洲新闻综合
-http://58.46.29.80:8188/udp/239.76.255.1:9000
+http://0000505.xyz:8888/udp/239.76.255.1:9000
 #EXTINF:-1 group-title="地方>湖南",株洲新闻综合
-http://58.46.29.80:8188/udp/239.76.248.1:1234
+http://0000505.xyz:8888/udp/239.76.248.1:1234
 #EXTINF:-1 group-title="地方>湖南",长沙女性
 http://1.94.31.214/live/live9/channel/js/k-web/PLTV/ku9/js/hn.js?id=csnxpd
 #EXTINF:-1 group-title="地方>湖南",长沙女性
@@ -12466,9 +12528,9 @@ http://220.169.109.72:802/udp/239.76.255.42:9000
 #EXTINF:-1 group-title="地方>湖南",长沙文旅
 http://220.169.109.72:802/udp/239.76.248.42:1234
 #EXTINF:-1 group-title="地方>湖南",长沙文旅
-http://58.46.29.80:8188/udp/239.76.255.42:9000
+http://0000505.xyz:8888/udp/239.76.255.42:9000
 #EXTINF:-1 group-title="地方>湖南",长沙文旅
-http://58.46.29.80:8188/udp/239.76.248.42:1234
+http://0000505.xyz:8888/udp/239.76.248.42:1234
 #EXTINF:-1 group-title="地方>湖南",长沙县新闻
 http://xsds.b.dingtoo.com:80/AppName/StreamName.m3u8
 #EXTINF:-1 group-title="地方>湖南",长沙新闻
@@ -12482,11 +12544,11 @@ http://220.169.100.41:10087/udp/239.76.246.121:1234
 #EXTINF:-1 group-title="地方>湖南",长沙新闻
 http://220.169.109.72:802/udp/239.76.246.121:1234
 #EXTINF:-1 group-title="地方>湖南",长沙新闻
+http://0000505.xyz:8888/udp/239.76.246.121:1234
+#EXTINF:-1 group-title="地方>湖南",长沙新闻
 http://58.46.29.80:8188/udp/239.76.246.121:1234
 #EXTINF:-1 group-title="地方>湖南",长沙新闻
 http://www.zlizi.cn:4023/udp/239.76.246.121:1234
-#EXTINF:-1 group-title="地方>湖南",长沙新闻
-http://118.248.156.76:8889/udp/239.76.246.121:1234
 #EXTINF:-1 group-title="地方>湖南",长沙新闻综合
 http://1.94.31.214/live/live9/channel/js/k-web/PLTV/ku9/js/hn.js?id=csxwzh
 #EXTINF:-1 group-title="地方>湖南",长沙新闻综合
@@ -12495,6 +12557,8 @@ http://175.8.129.103:4000/udp/239.76.253.121:9000
 http://220.169.100.41:10087/udp/239.76.253.121:9000
 #EXTINF:-1 group-title="地方>湖南",长沙新闻综合
 http://220.169.109.72:802/udp/239.76.253.121:9000
+#EXTINF:-1 group-title="地方>湖南",长沙新闻综合
+http://0000505.xyz:8888/udp/239.76.253.121:9000
 #EXTINF:-1 group-title="地方>湖南",长沙新闻综合
 http://58.46.29.80:8188/udp/239.76.253.121:9000
 #EXTINF:-1 group-title="地方>湖南",长沙新闻综合
@@ -12530,9 +12594,9 @@ http://220.169.109.72:802/udp/239.76.255.11:9000
 #EXTINF:-1 group-title="地方>湖南",常德公共
 http://220.169.109.72:802/udp/239.76.248.11:1234
 #EXTINF:-1 group-title="地方>湖南",常德公共
-http://58.46.29.80:8188/udp/239.76.255.11:9000
+http://0000505.xyz:8888/udp/239.76.255.11:9000
 #EXTINF:-1 group-title="地方>湖南",常德公共
-http://58.46.29.80:8188/udp/239.76.248.11:1234
+http://0000505.xyz:8888/udp/239.76.248.11:1234
 #EXTINF:-1 group-title="地方>湖南",郴州公共
 http://175.8.129.103:4000/udp/239.76.255.39:9000
 #EXTINF:-1 group-title="地方>湖南",郴州公共
@@ -12546,9 +12610,9 @@ http://220.169.109.72:802/udp/239.76.255.39:9000
 #EXTINF:-1 group-title="地方>湖南",郴州公共
 http://220.169.109.72:802/udp/239.76.248.39:1234
 #EXTINF:-1 group-title="地方>湖南",郴州公共
-http://58.46.29.80:8188/udp/239.76.255.39:9000
+http://0000505.xyz:8888/udp/239.76.255.39:9000
 #EXTINF:-1 group-title="地方>湖南",郴州公共
-http://58.46.29.80:8188/udp/239.76.248.39:1234
+http://0000505.xyz:8888/udp/239.76.248.39:1234
 #EXTINF:-1 group-title="地方>湖南",郴州综合
 http://175.8.129.103:4000/udp/239.76.253.75:9000
 #EXTINF:-1 group-title="地方>湖南",郴州综合
@@ -12562,9 +12626,9 @@ http://220.169.109.72:802/udp/239.76.253.75:9000
 #EXTINF:-1 group-title="地方>湖南",郴州综合
 http://220.169.109.72:802/udp/239.76.246.75:1234
 #EXTINF:-1 group-title="地方>湖南",郴州综合
-http://58.46.29.80:8188/udp/239.76.253.75:9000
+http://0000505.xyz:8888/udp/239.76.253.75:9000
 #EXTINF:-1 group-title="地方>湖南",郴州综合
-http://58.46.29.80:8188/udp/239.76.246.75:1234
+http://0000505.xyz:8888/udp/239.76.246.75:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳文旅法治
 http://175.8.129.103:4000/udp/239.76.255.14:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳文旅法治
@@ -12578,9 +12642,9 @@ http://220.169.109.72:802/udp/239.76.255.14:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳文旅法治
 http://220.169.109.72:802/udp/239.76.248.14:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳文旅法治
-http://58.46.29.80:8188/udp/239.76.255.14:9000
+http://0000505.xyz:8888/udp/239.76.255.14:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳文旅法治
-http://58.46.29.80:8188/udp/239.76.248.14:1234
+http://0000505.xyz:8888/udp/239.76.248.14:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳县
 http://175.8.129.103:4000/udp/239.76.255.26:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳县
@@ -12594,9 +12658,9 @@ http://220.169.109.72:802/udp/239.76.255.26:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳县
 http://220.169.109.72:802/udp/239.76.248.26:1234
 #EXTINF:-1 group-title="地方>湖南",衡阳县
-http://58.46.29.80:8188/udp/239.76.255.26:9000
+http://0000505.xyz:8888/udp/239.76.255.26:9000
 #EXTINF:-1 group-title="地方>湖南",衡阳县
-http://58.46.29.80:8188/udp/239.76.248.26:1234
+http://0000505.xyz:8888/udp/239.76.248.26:1234
 #EXTINF:-1 group-title="地方>湖南",娄底公共
 http://175.8.129.103:4000/udp/239.76.255.19:9000
 #EXTINF:-1 group-title="地方>湖南",娄底公共
@@ -12610,9 +12674,9 @@ http://220.169.109.72:802/udp/239.76.255.19:9000
 #EXTINF:-1 group-title="地方>湖南",娄底公共
 http://220.169.109.72:802/udp/239.76.248.19:1234
 #EXTINF:-1 group-title="地方>湖南",娄底公共
-http://58.46.29.80:8188/udp/239.76.255.19:9000
+http://0000505.xyz:8888/udp/239.76.255.19:9000
 #EXTINF:-1 group-title="地方>湖南",娄底公共
-http://58.46.29.80:8188/udp/239.76.248.19:1234
+http://0000505.xyz:8888/udp/239.76.248.19:1234
 #EXTINF:-1 group-title="地方>湖南",娄底教育
 http://175.8.129.103:4000/udp/239.76.255.20:9000
 #EXTINF:-1 group-title="地方>湖南",娄底教育
@@ -12626,9 +12690,9 @@ http://220.169.109.72:802/udp/239.76.255.20:9000
 #EXTINF:-1 group-title="地方>湖南",娄底教育
 http://220.169.109.72:802/udp/239.76.248.20:1234
 #EXTINF:-1 group-title="地方>湖南",娄底教育
-http://58.46.29.80:8188/udp/239.76.255.20:9000
+http://0000505.xyz:8888/udp/239.76.255.20:9000
 #EXTINF:-1 group-title="地方>湖南",娄底教育
-http://58.46.29.80:8188/udp/239.76.248.20:1234
+http://0000505.xyz:8888/udp/239.76.248.20:1234
 #EXTINF:-1 group-title="地方>湖南",娄底综合
 http://175.8.129.103:4000/udp/239.76.255.18:9000
 #EXTINF:-1 group-title="地方>湖南",娄底综合
@@ -12642,9 +12706,9 @@ http://220.169.109.72:802/udp/239.76.255.18:9000
 #EXTINF:-1 group-title="地方>湖南",娄底综合
 http://220.169.109.72:802/udp/239.76.248.18:1234
 #EXTINF:-1 group-title="地方>湖南",娄底综合
-http://58.46.29.80:8188/udp/239.76.255.18:9000
+http://0000505.xyz:8888/udp/239.76.255.18:9000
 #EXTINF:-1 group-title="地方>湖南",娄底综合
-http://58.46.29.80:8188/udp/239.76.248.18:1234
+http://0000505.xyz:8888/udp/239.76.248.18:1234
 #EXTINF:-1 group-title="地方>湖南",邵阳文旅民生
 http://175.8.129.103:4000/udp/239.76.255.22:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳文旅民生
@@ -12658,9 +12722,9 @@ http://220.169.109.72:802/udp/239.76.255.22:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳文旅民生
 http://220.169.109.72:802/udp/239.76.248.22:1234
 #EXTINF:-1 group-title="地方>湖南",邵阳文旅民生
-http://58.46.29.80:8188/udp/239.76.255.22:9000
+http://0000505.xyz:8888/udp/239.76.255.22:9000
 #EXTINF:-1 group-title="地方>湖南",邵阳文旅民生
-http://58.46.29.80:8188/udp/239.76.248.22:1234
+http://0000505.xyz:8888/udp/239.76.248.22:1234
 #EXTINF:-1 group-title="地方>湖南",湘潭公共都市
 http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8
 #EXTINF:-1 group-title="地方>湖南",湘潭县
@@ -12676,9 +12740,9 @@ http://220.169.109.72:802/udp/239.76.255.41:9000
 #EXTINF:-1 group-title="地方>湖南",湘潭县
 http://220.169.109.72:802/udp/239.76.248.41:1234
 #EXTINF:-1 group-title="地方>湖南",湘潭县
-http://58.46.29.80:8188/udp/239.76.255.41:9000
+http://0000505.xyz:8888/udp/239.76.255.41:9000
 #EXTINF:-1 group-title="地方>湖南",湘潭县
-http://58.46.29.80:8188/udp/239.76.248.41:1234
+http://0000505.xyz:8888/udp/239.76.248.41:1234
 #EXTINF:-1 group-title="地方>湖南",益阳公共
 http://175.8.129.103:4000/udp/239.76.255.16:9000
 #EXTINF:-1 group-title="地方>湖南",益阳公共
@@ -12692,9 +12756,9 @@ http://220.169.109.72:802/udp/239.76.255.16:9000
 #EXTINF:-1 group-title="地方>湖南",益阳公共
 http://220.169.109.72:802/udp/239.76.248.16:1234
 #EXTINF:-1 group-title="地方>湖南",益阳公共
-http://58.46.29.80:8188/udp/239.76.255.16:9000
+http://0000505.xyz:8888/udp/239.76.255.16:9000
 #EXTINF:-1 group-title="地方>湖南",益阳公共
-http://58.46.29.80:8188/udp/239.76.248.16:1234
+http://0000505.xyz:8888/udp/239.76.248.16:1234
 #EXTINF:-1 group-title="地方>湖南",永州经济生活
 http://175.8.129.103:4000/udp/239.76.255.24:9000
 #EXTINF:-1 group-title="地方>湖南",永州经济生活
@@ -12708,9 +12772,9 @@ http://220.169.109.72:802/udp/239.76.255.24:9000
 #EXTINF:-1 group-title="地方>湖南",永州经济生活
 http://220.169.109.72:802/udp/239.76.248.24:1234
 #EXTINF:-1 group-title="地方>湖南",永州经济生活
-http://58.46.29.80:8188/udp/239.76.255.24:9000
+http://0000505.xyz:8888/udp/239.76.255.24:9000
 #EXTINF:-1 group-title="地方>湖南",永州经济生活
-http://58.46.29.80:8188/udp/239.76.248.24:1234
+http://0000505.xyz:8888/udp/239.76.248.24:1234
 #EXTINF:-1 group-title="地方>湖南",岳阳文旅都市
 http://175.8.129.103:4000/udp/239.76.255.8:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳文旅都市
@@ -12724,9 +12788,9 @@ http://220.169.109.72:802/udp/239.76.255.8:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳文旅都市
 http://220.169.109.72:802/udp/239.76.248.8:1234
 #EXTINF:-1 group-title="地方>湖南",岳阳文旅都市
-http://58.46.29.80:8188/udp/239.76.255.8:9000
+http://0000505.xyz:8888/udp/239.76.255.8:9000
 #EXTINF:-1 group-title="地方>湖南",岳阳文旅都市
-http://58.46.29.80:8188/udp/239.76.248.8:1234
+http://0000505.xyz:8888/udp/239.76.248.8:1234
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
 http://175.8.129.103:4000/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
@@ -12734,11 +12798,15 @@ http://220.169.100.41:10087/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
 http://220.169.109.72:802/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
+http://0000505.xyz:8888/udp/239.76.252.235:9000
+#EXTINF:-1 group-title="地方>湖南",张家界2公共
 http://58.46.29.80:8188/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
 http://www.zlizi.cn:4023/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界2公共
 http://118.248.156.76:8889/udp/239.76.252.235:9000
+#EXTINF:-1 group-title="地方>湖南",张家界2公共
+http://118.251.19.58:8188/udp/239.76.252.235:9000
 #EXTINF:-1 group-title="地方>湖南",张家界公共
 http://175.8.129.103:4000/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>湖南",张家界公共
@@ -12746,11 +12814,15 @@ http://220.169.100.41:10087/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>湖南",张家界公共
 http://220.169.109.72:802/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>湖南",张家界公共
+http://0000505.xyz:8888/udp/239.76.245.235:1234
+#EXTINF:-1 group-title="地方>湖南",张家界公共
 http://58.46.29.80:8188/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>湖南",张家界公共
 http://www.zlizi.cn:4023/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>湖南",张家界公共
 http://118.248.156.76:8889/udp/239.76.245.235:1234
+#EXTINF:-1 group-title="地方>湖南",张家界公共
+http://118.251.19.58:8188/udp/239.76.245.235:1234
 #EXTINF:-1 group-title="地方>甘肃",甘肃公共
 http://42.92.117.151:8231/udp/239.255.30.251:8231
 #EXTINF:-1 group-title="地方>甘肃",甘肃经济
@@ -13360,7 +13432,11 @@ http://112.192.72.118:8484/rtp/225.0.4.196:7980
 #EXTINF:-1 group-title="地方>重庆",重庆红岩文化
 http://msen.site:8000/rtp/235.254.198.182:7980
 #EXTINF:-1 group-title="地方>重庆",重庆红岩文化
+http://17782331118.top:8188/rtp/235.254.198.182:7980
+#EXTINF:-1 group-title="地方>重庆",重庆红岩文化
 http://www.wpfhome.cn:5555/rtp/235.254.198.182:7980
+#EXTINF:-1 group-title="地方>重庆",重庆红岩文化
+http://2.wyb.cq.cn:8181/rtp/235.254.198.182:7980
 #EXTINF:-1 group-title="地方>重庆",重庆红岩文化
 http://113.251.74.107:8012/rtp/235.254.198.182:7980
 #EXTINF:-1 group-title="地方>重庆",重庆红叶
@@ -13374,11 +13450,11 @@ http://112.192.72.118:8484/rtp/225.0.4.193:7980
 #EXTINF:-1 group-title="地方>重庆",重庆红叶
 http://msen.site:8000/rtp/235.254.196.215:1132
 #EXTINF:-1 group-title="地方>重庆",重庆红叶
+http://17782331118.top:8188/rtp/235.254.196.215:1132
+#EXTINF:-1 group-title="地方>重庆",重庆红叶
 http://www.wpfhome.cn:5555/rtp/235.254.196.215:1132
 #EXTINF:-1 group-title="地方>重庆",重庆红叶
-http://113.251.74.107:8012/rtp/235.254.196.215:1132
-#EXTINF:-1 group-title="地方>重庆",重庆红叶
-http://211.158.64.39:8888/udp/225.0.4.193:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.196.215:1132
 #EXTINF:-1 group-title="地方>重庆",重庆汽摩
 http://58.17.134.3:8002/udp/225.0.4.195:7980
 #EXTINF:-1 group-title="地方>重庆",重庆汽摩
@@ -13408,11 +13484,11 @@ http://112.192.72.118:8484/rtp/225.0.4.191:7980
 #EXTINF:-1 group-title="地方>重庆",重庆少儿
 http://msen.site:8000/rtp/235.254.196.214:1128
 #EXTINF:-1 group-title="地方>重庆",重庆少儿
+http://17782331118.top:8188/rtp/235.254.196.214:1128
+#EXTINF:-1 group-title="地方>重庆",重庆少儿
 http://www.wpfhome.cn:5555/rtp/235.254.196.214:1128
 #EXTINF:-1 group-title="地方>重庆",重庆少儿
-http://113.251.74.107:8012/rtp/235.254.196.214:1128
-#EXTINF:-1 group-title="地方>重庆",重庆少儿
-http://211.158.64.39:8888/udp/225.0.4.191:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.196.214:1128
 #EXTINF:-1 group-title="地方>重庆",重庆社会与法
 http://58.17.134.3:8002/udp/225.0.4.190:7980
 #EXTINF:-1 group-title="地方>重庆",重庆社会与法
@@ -13424,11 +13500,11 @@ http://112.192.72.118:8484/rtp/225.0.4.190:7980
 #EXTINF:-1 group-title="地方>重庆",重庆社会与法
 http://msen.site:8000/rtp/235.254.198.181:7980
 #EXTINF:-1 group-title="地方>重庆",重庆社会与法
+http://17782331118.top:8188/rtp/235.254.198.181:7980
+#EXTINF:-1 group-title="地方>重庆",重庆社会与法
 http://www.wpfhome.cn:5555/rtp/235.254.198.181:7980
 #EXTINF:-1 group-title="地方>重庆",重庆社会与法
-http://113.251.74.107:8012/rtp/235.254.198.181:7980
-#EXTINF:-1 group-title="地方>重庆",重庆社会与法
-http://211.158.64.39:8888/udp/225.0.4.190:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.198.181:7980
 #EXTINF:-1 group-title="地方>重庆",重庆时红岩文化
 http://58.17.134.3:8002/udp/225.0.4.196:7980
 #EXTINF:-1 group-title="地方>重庆",重庆时红岩文化
@@ -13444,11 +13520,11 @@ http://112.192.72.118:8484/rtp/225.0.4.194:7980
 #EXTINF:-1 group-title="地方>重庆",重庆文体娱乐
 http://msen.site:8000/rtp/235.254.198.187:7980
 #EXTINF:-1 group-title="地方>重庆",重庆文体娱乐
+http://17782331118.top:8188/rtp/235.254.198.187:7980
+#EXTINF:-1 group-title="地方>重庆",重庆文体娱乐
 http://www.wpfhome.cn:5555/rtp/235.254.198.187:7980
 #EXTINF:-1 group-title="地方>重庆",重庆文体娱乐
-http://113.251.74.107:8012/rtp/235.254.198.187:7980
-#EXTINF:-1 group-title="地方>重庆",重庆文体娱乐
-http://211.158.64.39:8888/udp/225.0.4.194:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.198.187:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新农村
 http://58.17.134.3:8002/udp/225.0.4.189:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新农村
@@ -13460,11 +13536,11 @@ http://112.192.72.118:8484/rtp/225.0.4.189:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新农村
 http://msen.site:8000/rtp/235.254.198.186:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新农村
+http://17782331118.top:8188/rtp/235.254.198.186:7980
+#EXTINF:-1 group-title="地方>重庆",重庆新农村
 http://www.wpfhome.cn:5555/rtp/235.254.198.186:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新农村
-http://113.251.74.107:8012/rtp/235.254.198.186:7980
-#EXTINF:-1 group-title="地方>重庆",重庆新农村
-http://211.158.64.39:8888/udp/225.0.4.189:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.198.186:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新闻
 http://8.138.7.223/cbg.php?id=3
 #EXTINF:-1 group-title="地方>重庆",重庆新闻
@@ -13478,9 +13554,9 @@ http://112.192.72.118:8484/rtp/225.0.4.188:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新闻
 http://msen.site:8000/rtp/235.254.196.199:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新闻
-http://www.wpfhome.cn:5555/rtp/235.254.196.199:7980
+http://17782331118.top:8188/rtp/235.254.196.199:7980
 #EXTINF:-1 group-title="地方>重庆",重庆新闻
-http://113.251.74.107:8012/rtp/235.254.196.199:7980
+http://www.wpfhome.cn:5555/rtp/235.254.196.199:7980
 #EXTINF:-1 group-title="地方>重庆",重庆移动
 http://58.17.134.3:8002/rtp/225.0.4.68:7980
 #EXTINF:-1 group-title="地方>重庆",重庆移动
@@ -13494,9 +13570,9 @@ http://112.192.72.118:8484/rtp/225.0.4.215:7980
 #EXTINF:-1 group-title="地方>重庆",重庆移动
 http://msen.site:8000/rtp/235.254.196.217:1140
 #EXTINF:-1 group-title="地方>重庆",重庆移动
-http://www.wpfhome.cn:5555/rtp/235.254.196.217:1140
+http://17782331118.top:8188/rtp/235.254.196.217:1140
 #EXTINF:-1 group-title="地方>重庆",重庆移动
-http://113.251.74.107:8012/rtp/235.254.196.217:1140
+http://www.wpfhome.cn:5555/rtp/235.254.196.217:1140
 #EXTINF:-1 group-title="地方>重庆",重庆影视剧
 http://58.17.134.3:8002/udp/225.0.4.192:7980
 #EXTINF:-1 group-title="地方>重庆",重庆影视剧
@@ -13508,11 +13584,11 @@ http://112.192.72.118:8484/rtp/225.0.4.192:7980
 #EXTINF:-1 group-title="地方>重庆",重庆影视剧
 http://msen.site:8000/rtp/235.254.198.180:7980
 #EXTINF:-1 group-title="地方>重庆",重庆影视剧
+http://17782331118.top:8188/rtp/235.254.198.180:7980
+#EXTINF:-1 group-title="地方>重庆",重庆影视剧
 http://www.wpfhome.cn:5555/rtp/235.254.198.180:7980
 #EXTINF:-1 group-title="地方>重庆",重庆影视剧
-http://113.251.74.107:8012/rtp/235.254.198.180:7980
-#EXTINF:-1 group-title="地方>重庆",重庆影视剧
-http://211.158.64.39:8888/udp/225.0.4.192:7980
+http://2.wyb.cq.cn:8181/rtp/235.254.198.180:7980
 #EXTINF:-1 group-title="地方>重庆",重庆重广融媒
 http://38.75.136.137:98/gslb/dsdqpub/cqjc.m3u8?auth=testpub
 #EXTINF:-1 group-title="地方>重庆",CQTV科教
@@ -13538,7 +13614,11 @@ http://222.179.42.129:8181/hls1.m3u8?zzhongqd
 #EXTINF:-1 group-title="地方>重庆",开州综合
 http://msen.site:8000/rtp/235.254.198.145:1870
 #EXTINF:-1 group-title="地方>重庆",开州综合
+http://17782331118.top:8188/rtp/235.254.198.145:1870
+#EXTINF:-1 group-title="地方>重庆",开州综合
 http://www.wpfhome.cn:5555/rtp/235.254.198.145:1870
+#EXTINF:-1 group-title="地方>重庆",开州综合
+http://2.wyb.cq.cn:8181/rtp/235.254.198.145:1870
 #EXTINF:-1 group-title="地方>重庆",开州综合
 http://113.251.74.107:8012/rtp/235.254.198.145:1870
 #EXTINF:-1 group-title="地方>陕西",陕西1套
@@ -14198,9 +14278,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.99:5146
 #EXTINF:-1 group-title="精彩",IPTV谍战剧场
 http://www.tyio.cc:8188/udp/239.77.0.99:5146
 #EXTINF:-1 group-title="精彩",IPTV谍战剧场
-http://liqn.mycloudnas.com:8188/udp/239.77.0.99:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.99:5146
 #EXTINF:-1 group-title="精彩",IPTV谍战剧场
-http://nas.xxika.net:8188/udp/239.77.0.99:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.99:5146
 #EXTINF:-1 group-title="精彩",IPTV动作影院
 http://115.171.216.32:4000/rtp/225.1.0.216:1025
 #EXTINF:-1 group-title="精彩",IPTV动作影院
@@ -14266,7 +14346,11 @@ http://116.9.7.155:4000/udp/239.81.0.100:4056
 #EXTINF:-1 group-title="精彩",IPTV6华数电影
 http://msen.site:8000/rtp/235.254.198.15:1336
 #EXTINF:-1 group-title="精彩",IPTV6华数电影
+http://17782331118.top:8188/rtp/235.254.198.15:1336
+#EXTINF:-1 group-title="精彩",IPTV6华数电影
 http://www.wpfhome.cn:5555/rtp/235.254.198.15:1336
+#EXTINF:-1 group-title="精彩",IPTV6华数电影
+http://2.wyb.cq.cn:8181/rtp/235.254.198.15:1336
 #EXTINF:-1 group-title="精彩",IPTV6华数电影
 http://106.5.32.39:9000/rtp/239.252.220.142:5140
 #EXTINF:-1 group-title="精彩",IPTV6华数电影
@@ -14306,8 +14390,6 @@ http://223.167.230.155:4022/rtp/239.45.3.107:5140
 #EXTINF:-1 group-title="精彩",百视通谍战剧场
 http://171.213.147.174:8188/udp/239.93.0.95:5140
 #EXTINF:-1 group-title="精彩",百视通谍战剧场
-http://171.213.151.35:8188/udp/239.93.0.95:5140
-#EXTINF:-1 group-title="精彩",百视通谍战剧场
 http://171.213.208.110:4022/udp/239.93.0.95:5140
 #EXTINF:-1 group-title="精彩",百视通谍战剧场
 http://171.213.222.253:4022/udp/239.93.0.95:5140
@@ -14315,8 +14397,6 @@ http://171.213.222.253:4022/udp/239.93.0.95:5140
 http://171.213.242.226:8188/udp/239.93.0.95:5140
 #EXTINF:-1 group-title="精彩",百视通华语影院
 http://171.213.147.174:8188/udp/239.93.0.138:5140
-#EXTINF:-1 group-title="精彩",百视通华语影院
-http://171.213.151.35:8188/udp/239.93.0.138:5140
 #EXTINF:-1 group-title="精彩",百视通华语影院
 http://171.213.208.110:4022/udp/239.93.0.138:5140
 #EXTINF:-1 group-title="精彩",百视通华语影院
@@ -14329,8 +14409,6 @@ http://1.58.66.11:4000/rtp/229.58.190.75:5000
 http://113.7.79.181:4022/rtp/229.58.190.75:5000
 #EXTINF:-1 group-title="精彩",百视通热门剧场
 http://171.213.147.174:8188/udp/239.93.0.140:5140
-#EXTINF:-1 group-title="精彩",百视通热门剧场
-http://171.213.151.35:8188/udp/239.93.0.140:5140
 #EXTINF:-1 group-title="精彩",百视通热门剧场
 http://171.213.208.110:4022/udp/239.93.0.140:5140
 #EXTINF:-1 group-title="精彩",百视通热门剧场
@@ -14396,7 +14474,11 @@ http://111.59.139.85:11888/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 group-title="精彩",电影4
 http://msen.site:8000/rtp/235.254.199.95:7980
 #EXTINF:-1 group-title="精彩",电影4
+http://17782331118.top:8188/rtp/235.254.199.95:7980
+#EXTINF:-1 group-title="精彩",电影4
 http://www.wpfhome.cn:5555/rtp/235.254.199.95:7980
+#EXTINF:-1 group-title="精彩",电影4
+http://2.wyb.cq.cn:8181/rtp/235.254.199.95:7980
 #EXTINF:-1 group-title="精彩",电影解说
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236720/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="精彩",谍战剧场
@@ -14508,7 +14590,7 @@ https://live.metshop.top/huya/29982675
 #EXTINF:-1 group-title="精彩",古装剧场
 http://113.251.74.107:8012/rtp/235.254.198.76:1580
 #EXTINF:-1 group-title="精彩",古装剧场
-http://114.254.37.40:8888/rtp/239.3.1.69:4120
+http://114.254.37.163:8888/rtp/239.3.1.69:4120
 #EXTINF:-1 group-title="精彩",古装剧场
 http://123.118.48.57:8686/rtp/239.3.1.69:4120
 #EXTINF:-1 group-title="精彩",古装剧场
@@ -14524,15 +14606,15 @@ http://gaoxing.dns.army:10086/rtp/239.21.0.118:3816
 #EXTINF:-1 group-title="精彩",杭州求索纪录
 http://msen.site:8000/rtp/235.254.199.251:7980
 #EXTINF:-1 group-title="精彩",杭州求索纪录
+http://17782331118.top:8188/rtp/235.254.199.251:7980
+#EXTINF:-1 group-title="精彩",杭州求索纪录
 http://www.wpfhome.cn:5555/rtp/235.254.199.251:7980
+#EXTINF:-1 group-title="精彩",杭州求索纪录
+http://2.wyb.cq.cn:8181/rtp/235.254.199.251:7980
 #EXTINF:-1 group-title="精彩",杭州求索纪录
 http://121.29.141.85:4022/rtp/239.253.93.236:6414
 #EXTINF:-1 group-title="精彩",杭州求索纪录
 http://60.4.28.14:8077/rtp/239.253.93.236:6414
-#EXTINF:-1 group-title="精彩",杭州求索纪录
-http://144.255.31.42:6688/rtp/239.21.2.159:5002
-#EXTINF:-1 group-title="精彩",杭州求索纪录
-http://123.168.210.194:6777/rtp/239.21.2.159:5002
 #EXTINF:-1 group-title="精彩",河南调解剧场
 http://1.192.243.163:8188/rtp/239.16.20.197:11970
 #EXTINF:-1 group-title="精彩",河南调解剧场
@@ -14578,9 +14660,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.105:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧1
 http://www.tyio.cc:8188/udp/239.77.0.105:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧1
-http://liqn.mycloudnas.com:8188/udp/239.77.0.105:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.105:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧1
-http://nas.xxika.net:8188/udp/239.77.0.105:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.105:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧2
 http://113.104.185.233:7088/udp/239.77.0.110:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧2
@@ -14594,9 +14676,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.110:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧2
 http://www.tyio.cc:8188/udp/239.77.0.110:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧2
-http://liqn.mycloudnas.com:8188/udp/239.77.0.110:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.110:5146
 #EXTINF:-1 group-title="精彩",华数爱大剧2
-http://nas.xxika.net:8188/udp/239.77.0.110:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.110:5146
 #EXTINF:-1 group-title="精彩",华数爱电影
 http://219.156.87.232:4022/rtp/225.1.4.6:1035
 #EXTINF:-1 group-title="精彩",华数爱上4K
@@ -14604,7 +14686,7 @@ http://113.251.74.107:8012/rtp/235.254.198.102:7980
 #EXTINF:-1 group-title="精彩",华数爱上4K
 http://116.9.7.155:4000/udp/239.81.0.123:4056
 #EXTINF:-1 group-title="精彩",华数爱上4K
-http://114.254.37.40:8888/rtp/239.3.1.236:2000
+http://114.254.37.163:8888/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="精彩",华数爱上4K
 http://123.118.48.57:8686/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="精彩",华数爱上4K
@@ -14645,8 +14727,6 @@ http://rt.096096.xyz:61612/rtp/239.3.1.67:4120
 http://58.17.134.3:8002/udp/225.0.4.50:7980
 #EXTINF:-1 group-title="精彩",华数电影
 http://gaoxing.dns.army:10086/rtp/239.20.0.232:2262
-#EXTINF:-1 group-title="精彩",华数电影
-http://112.109.206.161:9999/rtp/239.255.40.64:8208
 #EXTINF:-1 group-title="精彩",华数电影1
 http://112.192.73.146:8484/rtp/225.0.4.47:7980
 #EXTINF:-1 group-title="精彩",华数电影1
@@ -14678,13 +14758,15 @@ http://112.192.72.118:8484/rtp/225.0.4.48:7980
 #EXTINF:-1 group-title="精彩",华数电影2
 http://msen.site:8000/rtp/235.254.199.114:7980
 #EXTINF:-1 group-title="精彩",华数电影2
+http://17782331118.top:8188/rtp/235.254.199.114:7980
+#EXTINF:-1 group-title="精彩",华数电影2
 http://www.wpfhome.cn:5555/rtp/235.254.199.114:7980
+#EXTINF:-1 group-title="精彩",华数电影2
+http://2.wyb.cq.cn:8181/rtp/235.254.199.114:7980
 #EXTINF:-1 group-title="精彩",华数电影2
 http://106.59.2.209:55555/udp/239.200.200.73:9024
 #EXTINF:-1 group-title="精彩",华数电影2
 http://106.59.2.53:55555/udp/239.200.200.73:9024
-#EXTINF:-1 group-title="精彩",华数电影2
-http://106.59.3.189:55555/udp/239.200.200.73:9024
 #EXTINF:-1 group-title="精彩",华数电影3
 http://112.192.73.146:8484/rtp/225.0.4.50:7980
 #EXTINF:-1 group-title="精彩",华数电影3
@@ -14692,7 +14774,11 @@ http://112.192.72.118:8484/rtp/225.0.4.50:7980
 #EXTINF:-1 group-title="精彩",华数电影3
 http://msen.site:8000/rtp/235.254.199.81:7980
 #EXTINF:-1 group-title="精彩",华数电影3
+http://17782331118.top:8188/rtp/235.254.199.81:7980
+#EXTINF:-1 group-title="精彩",华数电影3
 http://www.wpfhome.cn:5555/rtp/235.254.199.81:7980
+#EXTINF:-1 group-title="精彩",华数电影3
+http://2.wyb.cq.cn:8181/rtp/235.254.199.81:7980
 #EXTINF:-1 group-title="精彩",华数电影4
 http://112.192.73.146:8484/rtp/225.0.4.52:7980
 #EXTINF:-1 group-title="精彩",华数电影4
@@ -14700,7 +14786,11 @@ http://112.192.72.118:8484/rtp/225.0.4.52:7980
 #EXTINF:-1 group-title="精彩",华数电影4
 http://msen.site:8000/rtp/235.254.199.98:7980
 #EXTINF:-1 group-title="精彩",华数电影4
+http://17782331118.top:8188/rtp/235.254.199.98:7980
+#EXTINF:-1 group-title="精彩",华数电影4
 http://www.wpfhome.cn:5555/rtp/235.254.199.98:7980
+#EXTINF:-1 group-title="精彩",华数电影4
+http://2.wyb.cq.cn:8181/rtp/235.254.199.98:7980
 #EXTINF:-1 group-title="精彩",华数电影4K
 http://58.17.134.3:8002/udp/225.0.4.226:7980
 #EXTINF:-1 group-title="精彩",华数电影4K
@@ -14710,6 +14800,8 @@ http://112.192.72.118:8484/rtp/225.0.4.226:7980
 #EXTINF:-1 group-title="精彩",华数电影4K
 http://msen.site:8000/rtp/235.254.199.102:7980
 #EXTINF:-1 group-title="精彩",华数电影4K
+http://17782331118.top:8188/rtp/235.254.199.102:7980
+#EXTINF:-1 group-title="精彩",华数电影4K
 http://www.wpfhome.cn:5555/rtp/235.254.199.102:7980
 #EXTINF:-1 group-title="精彩",华数电影5
 http://112.192.73.146:8484/rtp/225.0.4.54:7980
@@ -14718,7 +14810,11 @@ http://112.192.72.118:8484/rtp/225.0.4.54:7980
 #EXTINF:-1 group-title="精彩",华数电影5
 http://msen.site:8000/rtp/235.254.199.99:7980
 #EXTINF:-1 group-title="精彩",华数电影5
+http://17782331118.top:8188/rtp/235.254.199.99:7980
+#EXTINF:-1 group-title="精彩",华数电影5
 http://www.wpfhome.cn:5555/rtp/235.254.199.99:7980
+#EXTINF:-1 group-title="精彩",华数电影5
+http://2.wyb.cq.cn:8181/rtp/235.254.199.99:7980
 #EXTINF:-1 group-title="精彩",华数电影6
 http://112.192.73.146:8484/rtp/225.0.4.152:7980
 #EXTINF:-1 group-title="精彩",华数电影6
@@ -14726,7 +14822,11 @@ http://112.192.72.118:8484/rtp/225.0.4.152:7980
 #EXTINF:-1 group-title="精彩",华数电影6
 http://msen.site:8000/rtp/235.254.199.100:7980
 #EXTINF:-1 group-title="精彩",华数电影6
+http://17782331118.top:8188/rtp/235.254.199.100:7980
+#EXTINF:-1 group-title="精彩",华数电影6
 http://www.wpfhome.cn:5555/rtp/235.254.199.100:7980
+#EXTINF:-1 group-title="精彩",华数电影6
+http://2.wyb.cq.cn:8181/rtp/235.254.199.100:7980
 #EXTINF:-1 group-title="精彩",华数电影7
 http://112.192.73.146:8484/rtp/225.0.4.162:7980
 #EXTINF:-1 group-title="精彩",华数电影7
@@ -14734,7 +14834,11 @@ http://112.192.72.118:8484/rtp/225.0.4.162:7980
 #EXTINF:-1 group-title="精彩",华数电影7
 http://msen.site:8000/rtp/235.254.199.101:7980
 #EXTINF:-1 group-title="精彩",华数电影7
+http://17782331118.top:8188/rtp/235.254.199.101:7980
+#EXTINF:-1 group-title="精彩",华数电影7
 http://www.wpfhome.cn:5555/rtp/235.254.199.101:7980
+#EXTINF:-1 group-title="精彩",华数电影7
+http://2.wyb.cq.cn:8181/rtp/235.254.199.101:7980
 #EXTINF:-1 group-title="精彩",华数电影8
 http://112.192.73.146:8484/rtp/225.0.4.166:7980
 #EXTINF:-1 group-title="精彩",华数电影8
@@ -15212,9 +15316,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.183:5146
 #EXTINF:-1 group-title="精彩",求索动物
 http://www.tyio.cc:8188/udp/239.77.1.183:5146
 #EXTINF:-1 group-title="精彩",求索动物
-http://liqn.mycloudnas.com:8188/udp/239.77.1.183:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.183:5146
 #EXTINF:-1 group-title="精彩",求索动物
-http://nas.xxika.net:8188/udp/239.77.1.183:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.183:5146
 #EXTINF:-1 group-title="精彩",求索记录
 http://zqh2333.top:2222/rtp/239.93.55.24:5140
 #EXTINF:-1 group-title="精彩",求索记录
@@ -15252,9 +15356,9 @@ http://line1.huase.ltd:8888/udp/239.77.0.240:5146
 #EXTINF:-1 group-title="精彩",求索科学
 http://www.tyio.cc:8188/udp/239.77.0.240:5146
 #EXTINF:-1 group-title="精彩",求索科学
-http://liqn.mycloudnas.com:8188/udp/239.77.0.240:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.0.240:5146
 #EXTINF:-1 group-title="精彩",求索科学
-http://nas.xxika.net:8188/udp/239.77.0.240:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.0.240:5146
 #EXTINF:-1 group-title="精彩",热播剧场
 http://113.251.74.107:8012/rtp/235.254.198.113:1728
 #EXTINF:-1 group-title="精彩",热门剧场
@@ -15333,8 +15437,6 @@ http://112.192.73.146:8484/rtp/239.0.0.9:5140
 http://112.192.72.118:8484/rtp/239.0.0.9:5140
 #EXTINF:-1 group-title="精彩",四川峨眉电影
 http://171.213.147.174:8188/udp/239.93.0.252:5140
-#EXTINF:-1 group-title="精彩",四川峨眉电影
-http://171.213.151.35:8188/udp/239.93.0.252:5140
 #EXTINF:-1 group-title="精彩",四川峨眉电影
 http://171.213.208.110:4022/udp/239.93.0.252:5140
 #EXTINF:-1 group-title="精彩",四川峨眉电影
@@ -15440,7 +15542,7 @@ http://171.213.204.41:4022/udp/239.94.1.6:5140
 #EXTINF:-1 group-title="精彩",熊猫影院
 http://171.213.147.174:8188/udp/239.93.0.214:5140
 #EXTINF:-1 group-title="精彩",熊猫影院
-http://171.213.151.35:8188/udp/239.93.0.214:5140
+http://171.213.208.110:4022/udp/239.93.0.214:5140
 #EXTINF:-1 group-title="精彩",亚洲影院
 http://39.134.185.235/PLTV/88888888/224/3221226245/index.m3u8
 #EXTINF:-1 group-title="精彩",亚洲影院
@@ -15509,8 +15611,6 @@ https://txmov2.a.kwimgs.com/upic/2023/07/30/19/BMjAyMzA3MzAxOTEyNDhfODI4NTk1NTQ0
 http://183.222.15.202:4321/rtp/239.11.0.170:5140
 #EXTINF:-1 group-title="其他>音乐",百视通戏曲精选
 http://171.213.147.174:8188/udp/239.93.0.144:5140
-#EXTINF:-1 group-title="其他>音乐",百视通戏曲精选
-http://171.213.151.35:8188/udp/239.93.0.144:5140
 #EXTINF:-1 group-title="其他>音乐",百视通戏曲精选
 http://171.213.208.110:4022/udp/239.93.0.144:5140
 #EXTINF:-1 group-title="其他>音乐",百视通戏曲精选
@@ -16840,8 +16940,6 @@ http://www.sccckj.cn:8899/rtp/239.10.0.154:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱都市
 http://171.213.147.174:8188/udp/239.93.42.15:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱都市
-http://171.213.151.35:8188/udp/239.93.42.15:5140
-#EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱都市
 http://171.213.208.110:4022/udp/239.93.42.15:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱都市
 http://171.213.222.253:4022/udp/239.93.42.15:5140
@@ -16912,7 +17010,7 @@ http://171.213.204.41:4022/udp/239.94.1.135:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱历史
 http://171.213.147.174:8188/udp/239.93.42.13:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱历史
-http://171.213.151.35:8188/udp/239.93.42.13:5140
+http://171.213.208.110:4022/udp/239.93.42.13:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱旅行
 http://xmzj.f3322.net:8188/udp/239.94.1.137:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱旅行
@@ -16928,7 +17026,7 @@ http://171.213.204.41:4022/udp/239.94.1.137:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱旅行
 http://171.213.147.174:8188/udp/239.93.42.16:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱旅行
-http://171.213.151.35:8188/udp/239.93.42.16:5140
+http://171.213.208.110:4022/udp/239.93.42.16:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱奇谈
 http://xmzj.f3322.net:8188/udp/239.94.1.130:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱奇谈
@@ -16966,7 +17064,7 @@ http://171.213.204.41:4022/udp/239.94.1.144:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱赛车
 http://171.213.147.174:8188/udp/239.93.42.20:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱赛车
-http://171.213.151.35:8188/udp/239.93.42.20:5140
+http://171.213.208.110:4022/udp/239.93.42.20:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱赛车
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236656/index.m3u8
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱探索
@@ -17004,7 +17102,7 @@ http://171.213.204.41:4022/udp/239.94.1.140:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱玩具
 http://171.213.147.174:8188/udp/239.93.42.18:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱玩具
-http://171.213.151.35:8188/udp/239.93.42.18:5140
+http://171.213.208.110:4022/udp/239.93.42.18:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱玩具
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235626/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱喜剧
@@ -17056,7 +17154,7 @@ http://171.213.204.41:4022/udp/239.94.1.139:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱幼教
 http://171.213.147.174:8188/udp/239.93.42.17:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱幼教
-http://171.213.151.35:8188/udp/239.93.42.17:5140
+http://171.213.208.110:4022/udp/239.93.42.17:5140
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱幼教
 http://[2409:8087:2801:20:100::015]/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235622/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="其他>NewTviHOT等",iHOT爱院线
@@ -18092,11 +18190,11 @@ http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
 #EXTINF:-1 group-title="未分类",CHANNEL-V
 http://171.213.147.174:8188/udp/239.93.0.157:2194
 #EXTINF:-1 group-title="未分类",CHANNEL-V
-http://171.213.151.35:8188/udp/239.93.0.157:2194
-#EXTINF:-1 group-title="未分类",CHANNEL-V
 http://171.213.208.110:4022/udp/239.93.0.157:2194
 #EXTINF:-1 group-title="未分类",CHANNEL-V
 http://171.213.222.253:4022/udp/239.93.0.157:2194
+#EXTINF:-1 group-title="未分类",CHANNEL-V
+http://171.213.242.226:8188/udp/239.93.0.157:2194
 #EXTINF:-1 group-title="未分类",CHC
 http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="未分类",CHC
@@ -18206,9 +18304,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.232:5146
 #EXTINF:-1 group-title="未分类",HZTV-1
 http://www.tyio.cc:8188/udp/239.77.1.232:5146
 #EXTINF:-1 group-title="未分类",HZTV-1
-http://liqn.mycloudnas.com:8188/udp/239.77.1.232:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.232:5146
 #EXTINF:-1 group-title="未分类",HZTV-1
-http://nas.xxika.net:8188/udp/239.77.1.232:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.232:5146
 #EXTINF:-1 group-title="未分类",HZTV-2
 http://113.104.185.233:7088/udp/239.77.1.233:5146
 #EXTINF:-1 group-title="未分类",HZTV-2
@@ -18222,9 +18320,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.233:5146
 #EXTINF:-1 group-title="未分类",HZTV-2
 http://www.tyio.cc:8188/udp/239.77.1.233:5146
 #EXTINF:-1 group-title="未分类",HZTV-2
-http://liqn.mycloudnas.com:8188/udp/239.77.1.233:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.233:5146
 #EXTINF:-1 group-title="未分类",HZTV-2
-http://nas.xxika.net:8188/udp/239.77.1.233:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.233:5146
 #EXTINF:-1 group-title="未分类",IPTV
 http://superpostmail.3322.org:1193/rtp/239.3.1.85:4120
 #EXTINF:-1 group-title="未分类",IPTV
@@ -18290,9 +18388,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.86:5146
 #EXTINF:-1 group-title="未分类",IPTV法治
 http://www.tyio.cc:8188/udp/239.77.1.86:5146
 #EXTINF:-1 group-title="未分类",IPTV法治
-http://liqn.mycloudnas.com:8188/udp/239.77.1.86:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.86:5146
 #EXTINF:-1 group-title="未分类",IPTV法治
-http://nas.xxika.net:8188/udp/239.77.1.86:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.86:5146
 #EXTINF:-1 group-title="未分类",IPTV法制
 http://123.179.63.234:4022/rtp/239.29.1.22:5001
 #EXTINF:-1 group-title="未分类",IPTV光影
@@ -18356,13 +18454,13 @@ http://115.171.216.23:4000/rtp/225.1.0.230:1025
 #EXTINF:-1 group-title="未分类",IPTV解密
 http://msen.site:8000/rtp/235.254.198.82:1604
 #EXTINF:-1 group-title="未分类",IPTV解密
+http://17782331118.top:8188/rtp/235.254.198.82:1604
+#EXTINF:-1 group-title="未分类",IPTV解密
 http://www.wpfhome.cn:5555/rtp/235.254.198.82:1604
 #EXTINF:-1 group-title="未分类",IPTV解密
+http://2.wyb.cq.cn:8181/rtp/235.254.198.82:1604
+#EXTINF:-1 group-title="未分类",IPTV解密
 http://112.66.98.146:4022/rtp/239.253.64.141:5140
-#EXTINF:-1 group-title="未分类",IPTV解密
-http://106.5.32.39:9000/rtp/239.252.220.209:5140
-#EXTINF:-1 group-title="未分类",IPTV解密
-http://223.198.241.63:4000/rtp/239.253.64.141:5140
 #EXTINF:-1 group-title="未分类",IPTV靓妆
 http://122.189.103.197:8888/rtp/228.0.0.86:6108
 #EXTINF:-1 group-title="未分类",IPTV军事
@@ -18452,7 +18550,11 @@ http://180.213.170.24:8188/rtp/239.5.1.48:5000
 #EXTINF:-1 group-title="未分类",IPTV少儿
 http://msen.site:8000/rtp/235.254.199.15:7980
 #EXTINF:-1 group-title="未分类",IPTV少儿
+http://17782331118.top:8188/rtp/235.254.199.15:7980
+#EXTINF:-1 group-title="未分类",IPTV少儿
 http://www.wpfhome.cn:5555/rtp/235.254.199.15:7980
+#EXTINF:-1 group-title="未分类",IPTV少儿
+http://2.wyb.cq.cn:8181/rtp/235.254.199.15:7980
 #EXTINF:-1 group-title="未分类",IPTV少儿动画
 http://115.171.216.32:4000/rtp/225.1.0.198:1025
 #EXTINF:-1 group-title="未分类",IPTV少儿动画
@@ -18536,7 +18638,7 @@ http://line1.huase.ltd:8888/udp/239.77.1.84:5146
 #EXTINF:-1 group-title="未分类",IPTV相声小品
 http://www.tyio.cc:8188/udp/239.77.1.84:5146
 #EXTINF:-1 group-title="未分类",IPTV相声小品
-http://liqn.mycloudnas.com:8188/udp/239.77.1.84:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.84:5146
 #EXTINF:-1 group-title="未分类",IPTV野外
 http://58.17.134.3:8002/udp/225.0.4.57:7980
 #EXTINF:-1 group-title="未分类",IPTV野外
@@ -18656,7 +18758,11 @@ http://home.zgnc.fun:8821/rtp/239.3.1.75:4120
 #EXTINF:-1 group-title="未分类",IPTV10野外
 http://msen.site:8000/rtp/235.254.198.119:1752
 #EXTINF:-1 group-title="未分类",IPTV10野外
+http://17782331118.top:8188/rtp/235.254.198.119:1752
+#EXTINF:-1 group-title="未分类",IPTV10野外
 http://www.wpfhome.cn:5555/rtp/235.254.198.119:1752
+#EXTINF:-1 group-title="未分类",IPTV10野外
+http://2.wyb.cq.cn:8181/rtp/235.254.198.119:1752
 #EXTINF:-1 group-title="未分类",IPTV10野外
 http://106.5.32.39:9000/rtp/239.252.220.73:5140
 #EXTINF:-1 group-title="未分类",IPTV10野外
@@ -18686,7 +18792,11 @@ http://116.9.7.155:4000/udp/239.81.0.124:4056
 #EXTINF:-1 group-title="未分类",IPTV12法治
 http://msen.site:8000/rtp/235.254.198.120:1756
 #EXTINF:-1 group-title="未分类",IPTV12法治
+http://17782331118.top:8188/rtp/235.254.198.120:1756
+#EXTINF:-1 group-title="未分类",IPTV12法治
 http://www.wpfhome.cn:5555/rtp/235.254.198.120:1756
+#EXTINF:-1 group-title="未分类",IPTV12法治
+http://2.wyb.cq.cn:8181/rtp/235.254.198.120:1756
 #EXTINF:-1 group-title="未分类",IPTV12法治
 http://106.5.32.39:9000/rtp/239.252.220.74:5140
 #EXTINF:-1 group-title="未分类",IPTV12法治
@@ -18712,7 +18822,11 @@ http://home.zgnc.fun:8821/rtp/239.3.1.79:4120
 #EXTINF:-1 group-title="未分类",IPTV15音乐
 http://msen.site:8000/rtp/235.254.198.77:1584
 #EXTINF:-1 group-title="未分类",IPTV15音乐
+http://17782331118.top:8188/rtp/235.254.198.77:1584
+#EXTINF:-1 group-title="未分类",IPTV15音乐
 http://www.wpfhome.cn:5555/rtp/235.254.198.77:1584
+#EXTINF:-1 group-title="未分类",IPTV15音乐
+http://2.wyb.cq.cn:8181/rtp/235.254.198.77:1584
 #EXTINF:-1 group-title="未分类",IPTV15音乐
 http://106.5.32.39:9000/rtp/239.252.220.87:5140
 #EXTINF:-1 group-title="未分类",IPTV15音乐
@@ -18754,25 +18868,25 @@ http://line1.huase.ltd:8888/udp/239.77.1.9:5146
 #EXTINF:-1 group-title="未分类",IPTV3
 http://www.tyio.cc:8188/udp/239.77.1.9:5146
 #EXTINF:-1 group-title="未分类",IPTV3
-http://liqn.mycloudnas.com:8188/udp/239.77.1.9:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.9:5146
 #EXTINF:-1 group-title="未分类",IPTV3
-http://nas.xxika.net:8188/udp/239.77.1.9:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.9:5146
 #EXTINF:-1 group-title="未分类",IPTV3综艺
 http://58.17.134.3:8002/udp/225.0.4.51:7980
 #EXTINF:-1 group-title="未分类",IPTV3综艺
 http://msen.site:8000/rtp/235.254.198.13:1328
 #EXTINF:-1 group-title="未分类",IPTV3综艺
+http://17782331118.top:8188/rtp/235.254.198.13:1328
+#EXTINF:-1 group-title="未分类",IPTV3综艺
 http://www.wpfhome.cn:5555/rtp/235.254.198.13:1328
+#EXTINF:-1 group-title="未分类",IPTV3综艺
+http://2.wyb.cq.cn:8181/rtp/235.254.198.13:1328
 #EXTINF:-1 group-title="未分类",IPTV3综艺
 http://112.109.206.161:9999/rtp/239.255.40.68:8208
 #EXTINF:-1 group-title="未分类",IPTV3综艺
 http://106.5.32.39:9000/rtp/239.252.220.140:5140
 #EXTINF:-1 group-title="未分类",IPTV3综艺
 http://123.179.63.234:4022/rtp/239.29.1.18:5001
-#EXTINF:-1 group-title="未分类",IPTV3综艺
-http://113.251.74.107:8012/rtp/235.254.198.13:1328
-#EXTINF:-1 group-title="未分类",IPTV3综艺
-http://220.176.218.17:9000/rtp/239.252.220.140:5140
 #EXTINF:-1 group-title="未分类",IPTV3+
 http://112.109.206.161:9999/rtp/239.255.40.62:8208
 #EXTINF:-1 group-title="未分类",IPTV3+
@@ -18798,7 +18912,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.198:9004
 #EXTINF:-1 group-title="未分类",IPTV3＋
 http://happy2015.synology.me:4000/rtp/239.3.1.198:9004
 #EXTINF:-1 group-title="未分类",IPTV3＋
-http://wuyanjiang.cn:8012/rtp/239.3.1.198:9004
+http://rt.tunan.tech:7070/rtp/239.3.1.198:9004
 #EXTINF:-1 group-title="未分类",IPTV4
 http://106.59.2.209:55555/rtp/239.200.200.71:8012
 #EXTINF:-1 group-title="未分类",IPTV4
@@ -18816,17 +18930,17 @@ http://58.17.134.3:8002/udp/225.0.4.53:7980
 #EXTINF:-1 group-title="未分类",IPTV5体育
 http://msen.site:8000/rtp/235.254.198.14:1332
 #EXTINF:-1 group-title="未分类",IPTV5体育
+http://17782331118.top:8188/rtp/235.254.198.14:1332
+#EXTINF:-1 group-title="未分类",IPTV5体育
 http://www.wpfhome.cn:5555/rtp/235.254.198.14:1332
+#EXTINF:-1 group-title="未分类",IPTV5体育
+http://2.wyb.cq.cn:8181/rtp/235.254.198.14:1332
 #EXTINF:-1 group-title="未分类",IPTV5体育
 http://171.105.177.39:4022/udp/239.81.0.12:4056
 #EXTINF:-1 group-title="未分类",IPTV5体育
 http://106.5.32.39:9000/udp/239.252.220.211:5140
 #EXTINF:-1 group-title="未分类",IPTV5体育
 http://42.92.117.151:8231/udp/239.255.30.115:8231
-#EXTINF:-1 group-title="未分类",IPTV5体育
-http://113.251.74.107:8012/rtp/235.254.198.14:1332
-#EXTINF:-1 group-title="未分类",IPTV5体育
-http://116.9.7.155:4000/udp/239.81.0.12:4056
 #EXTINF:-1 group-title="未分类",IPTV5足球
 http://115.171.216.32:4000/rtp/225.1.8.249:4120
 #EXTINF:-1 group-title="未分类",IPTV5足球
@@ -18848,9 +18962,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.116:5146
 #EXTINF:-1 group-title="未分类",IPTV5+
 http://www.tyio.cc:8188/udp/239.77.1.116:5146
 #EXTINF:-1 group-title="未分类",IPTV5+
-http://liqn.mycloudnas.com:8188/udp/239.77.1.116:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.116:5146
 #EXTINF:-1 group-title="未分类",IPTV5+
-http://nas.xxika.net:8188/udp/239.77.1.116:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.116:5146
 #EXTINF:-1 group-title="未分类",IPTV5+体育
 http://gaoxing.dns.army:10086/rtp/239.20.0.208:2214
 #EXTINF:-1 group-title="未分类",IPTV5+体育
@@ -18892,7 +19006,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.197:9016
 #EXTINF:-1 group-title="未分类",IPTV6＋
 http://happy2015.synology.me:4000/rtp/239.3.1.197:9016
 #EXTINF:-1 group-title="未分类",IPTV6＋
-http://wuyanjiang.cn:8012/rtp/239.3.1.197:9016
+http://rt.tunan.tech:7070/rtp/239.3.1.197:9016
 #EXTINF:-1 group-title="未分类",IPTV7
 http://106.59.2.209:55555/rtp/239.200.200.10:9008
 #EXTINF:-1 group-title="未分类",IPTV7
@@ -18918,7 +19032,11 @@ http://home.zgnc.fun:8821/rtp/239.3.1.76:4120
 #EXTINF:-1 group-title="未分类",IPTV8
 http://msen.site:8000/rtp/235.254.198.16:1340
 #EXTINF:-1 group-title="未分类",IPTV8
+http://17782331118.top:8188/rtp/235.254.198.16:1340
+#EXTINF:-1 group-title="未分类",IPTV8
 http://www.wpfhome.cn:5555/rtp/235.254.198.16:1340
+#EXTINF:-1 group-title="未分类",IPTV8
+http://2.wyb.cq.cn:8181/rtp/235.254.198.16:1340
 #EXTINF:-1 group-title="未分类",IPTV8
 http://106.5.32.39:9000/rtp/239.252.220.143:5140
 #EXTINF:-1 group-title="未分类",IPTV8
@@ -18946,7 +19064,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.201:8072
 #EXTINF:-1 group-title="未分类",IPTV8＋
 http://happy2015.synology.me:4000/rtp/239.3.1.201:8072
 #EXTINF:-1 group-title="未分类",IPTV8＋
-http://wuyanjiang.cn:8012/rtp/239.3.1.201:8072
+http://rt.tunan.tech:7070/rtp/239.3.1.201:8072
 #EXTINF:-1 group-title="未分类",Love Nature
 https://d18dyiwu97wm6q.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="未分类",Love Nature
@@ -19037,8 +19155,6 @@ http://123.179.63.234:4022/rtp/239.29.0.175:5000
 https://sns-video-default.xhscdn.com/stream/79/110/258/01e8c03260bd23944f037001992ec72dba_258.mp4
 #EXTINF:-1 group-title="未分类",爱宠宠物
 http://171.213.147.174:8188/udp/239.93.42.32:5140
-#EXTINF:-1 group-title="未分类",爱宠宠物
-http://171.213.151.35:8188/udp/239.93.42.32:5140
 #EXTINF:-1 group-title="未分类",爱宠宠物
 http://171.213.208.110:4022/udp/239.93.42.32:5140
 #EXTINF:-1 group-title="未分类",爱宠宠物
@@ -19232,8 +19348,6 @@ http://hzmaidu.com:8090/rtp/233.50.200.182:5140
 #EXTINF:-1 group-title="未分类",百视通宝宝动画
 http://171.213.147.174:8188/udp/239.93.0.147:5140
 #EXTINF:-1 group-title="未分类",百视通宝宝动画
-http://171.213.151.35:8188/udp/239.93.0.147:5140
-#EXTINF:-1 group-title="未分类",百视通宝宝动画
 http://171.213.208.110:4022/udp/239.93.0.147:5140
 #EXTINF:-1 group-title="未分类",百视通宝宝动画
 http://171.213.222.253:4022/udp/239.93.0.147:5140
@@ -19243,8 +19357,6 @@ http://171.213.242.226:8188/udp/239.93.0.147:5140
 http://168250.xyz:1111/rtp/239.5.1.72:5000
 #EXTINF:-1 group-title="未分类",百视通电竞天堂
 http://171.213.147.174:8188/udp/239.93.1.135:5140
-#EXTINF:-1 group-title="未分类",百视通电竞天堂
-http://171.213.151.35:8188/udp/239.93.1.135:5140
 #EXTINF:-1 group-title="未分类",百视通电竞天堂
 http://171.213.208.110:4022/udp/239.93.1.135:5140
 #EXTINF:-1 group-title="未分类",百视通电竞天堂
@@ -19274,8 +19386,6 @@ http://223.167.230.155:4022/rtp/239.45.1.29:5140
 #EXTINF:-1 group-title="未分类",百视通青春动漫
 http://171.213.147.174:8188/udp/239.93.0.146:5140
 #EXTINF:-1 group-title="未分类",百视通青春动漫
-http://171.213.151.35:8188/udp/239.93.0.146:5140
-#EXTINF:-1 group-title="未分类",百视通青春动漫
 http://171.213.208.110:4022/udp/239.93.0.146:5140
 #EXTINF:-1 group-title="未分类",百视通青春动漫
 http://171.213.222.253:4022/udp/239.93.0.146:5140
@@ -19284,8 +19394,6 @@ http://171.213.242.226:8188/udp/239.93.0.146:5140
 #EXTINF:-1 group-title="未分类",百视通全球大片
 http://171.213.147.174:8188/udp/239.93.0.105:5140
 #EXTINF:-1 group-title="未分类",百视通全球大片
-http://171.213.151.35:8188/udp/239.93.0.105:5140
-#EXTINF:-1 group-title="未分类",百视通全球大片
 http://171.213.208.110:4022/udp/239.93.0.105:5140
 #EXTINF:-1 group-title="未分类",百视通全球大片
 http://171.213.222.253:4022/udp/239.93.0.105:5140
@@ -19293,8 +19401,6 @@ http://171.213.222.253:4022/udp/239.93.0.105:5140
 http://171.213.242.226:8188/udp/239.93.0.105:5140
 #EXTINF:-1 group-title="未分类",百视通热门综艺
 http://171.213.147.174:8188/udp/239.93.0.151:5140
-#EXTINF:-1 group-title="未分类",百视通热门综艺
-http://171.213.151.35:8188/udp/239.93.0.151:5140
 #EXTINF:-1 group-title="未分类",百视通热门综艺
 http://171.213.208.110:4022/udp/239.93.0.151:5140
 #EXTINF:-1 group-title="未分类",百视通热门综艺
@@ -19337,8 +19443,6 @@ http://rhfwily.synology.me:4022/rtp/233.50.201.206:5140
 http://hzmaidu.com:8090/rtp/233.50.201.206:5140
 #EXTINF:-1 group-title="未分类",百视通星光院线
 http://171.213.147.174:8188/udp/239.93.0.139:5140
-#EXTINF:-1 group-title="未分类",百视通星光院线
-http://171.213.151.35:8188/udp/239.93.0.139:5140
 #EXTINF:-1 group-title="未分类",百视通星光院线
 http://171.213.208.110:4022/udp/239.93.0.139:5140
 #EXTINF:-1 group-title="未分类",百视通星光院线
@@ -19418,9 +19522,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.67:5146
 #EXTINF:-1 group-title="未分类",宝安
 http://www.tyio.cc:8188/udp/239.77.1.67:5146
 #EXTINF:-1 group-title="未分类",宝安
-http://liqn.mycloudnas.com:8188/udp/239.77.1.67:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.67:5146
 #EXTINF:-1 group-title="未分类",宝安
-http://nas.xxika.net:8188/udp/239.77.1.67:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.67:5146
 #EXTINF:-1 group-title="未分类",宝宝动画
 http://xmzj.f3322.net:8188/udp/239.94.1.32:5140
 #EXTINF:-1 group-title="未分类",宝宝动画
@@ -19748,7 +19852,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.25:8001
 #EXTINF:-1 group-title="未分类",重温经典[
 http://happy2015.synology.me:4000/rtp/239.3.1.25:8001
 #EXTINF:-1 group-title="未分类",重温经典[
-http://wuyanjiang.cn:8012/rtp/239.3.1.25:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.25:8001
 #EXTINF:-1 group-title="未分类",臭狗�?
 https://live.metshop.top/yy/1352866135
 #EXTINF:-1 group-title="未分类",楚汉骄雄
@@ -19934,9 +20038,9 @@ http://220.169.109.72:802/udp/239.76.255.28:9000
 #EXTINF:-1 group-title="未分类",道县综合
 http://220.169.109.72:802/udp/239.76.248.28:1234
 #EXTINF:-1 group-title="未分类",道县综合
-http://58.46.29.80:8188/udp/239.76.255.28:9000
+http://0000505.xyz:8888/udp/239.76.255.28:9000
 #EXTINF:-1 group-title="未分类",道县综合
-http://58.46.29.80:8188/udp/239.76.248.28:1234
+http://0000505.xyz:8888/udp/239.76.248.28:1234
 #EXTINF:-1 group-title="未分类",登封综合
 http://tvpull.dxhmt.cn:9081/tv/10185-1.m3u8
 #EXTINF:-1 group-title="未分类",登封综合
@@ -20062,6 +20166,8 @@ http://124.112.240.242:4022/rtp/238.1.78.205:7512
 #EXTINF:-1 group-title="未分类",定远新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.205:7512
 #EXTINF:-1 group-title="未分类",定远新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.205:7512
+#EXTINF:-1 group-title="未分类",定远新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.205:7512
 #EXTINF:-1 group-title="未分类",定远新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.205:7512
@@ -20104,9 +20210,9 @@ http://220.169.109.72:802/udp/239.76.255.32:9000
 #EXTINF:-1 group-title="未分类",东安新闻综合
 http://220.169.109.72:802/udp/239.76.248.32:1234
 #EXTINF:-1 group-title="未分类",东安新闻综合
-http://58.46.29.80:8188/udp/239.76.255.32:9000
+http://0000505.xyz:8888/udp/239.76.255.32:9000
 #EXTINF:-1 group-title="未分类",东安新闻综合
-http://58.46.29.80:8188/udp/239.76.248.32:1234
+http://0000505.xyz:8888/udp/239.76.248.32:1234
 #EXTINF:-1 group-title="未分类",冬奥纪实
 http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="未分类",东方TV
@@ -20185,6 +20291,8 @@ http://183.164.55.123:5000/rtp/238.1.79.13:4216
 http://124.112.240.242:4022/rtp/238.1.79.13:4216
 #EXTINF:-1 group-title="未分类",东至综合
 http://117.57.33.101:4022/rtp/238.1.79.13:4216
+#EXTINF:-1 group-title="未分类",东至综合
+http://183.164.55.125:5000/rtp/238.1.79.13:4216
 #EXTINF:-1 group-title="未分类",东至综合
 http://nicolethree.top:8188/rtp/238.1.79.13:4216
 #EXTINF:-1 group-title="未分类",东至综合
@@ -20276,6 +20384,8 @@ http://124.112.240.242:4022/rtp/238.1.78.190:7392
 #EXTINF:-1 group-title="未分类",繁昌新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.190:7392
 #EXTINF:-1 group-title="未分类",繁昌新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.190:7392
+#EXTINF:-1 group-title="未分类",繁昌新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.190:7392
 #EXTINF:-1 group-title="未分类",繁昌新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.190:7392
@@ -20344,6 +20454,8 @@ http://124.112.240.242:4022/rtp/238.1.78.184:7344
 #EXTINF:-1 group-title="未分类",肥东经济生活
 http://117.57.33.101:4022/rtp/238.1.78.184:7344
 #EXTINF:-1 group-title="未分类",肥东经济生活
+http://183.164.55.125:5000/rtp/238.1.78.184:7344
+#EXTINF:-1 group-title="未分类",肥东经济生活
 http://nicolethree.top:8188/rtp/238.1.78.184:7344
 #EXTINF:-1 group-title="未分类",肥东经济生活
 http://www.191919.xyz:8888/rtp/238.1.78.184:7344
@@ -20355,6 +20467,8 @@ http://183.164.55.123:5000/rtp/238.1.78.183:7336
 http://124.112.240.242:4022/rtp/238.1.78.183:7336
 #EXTINF:-1 group-title="未分类",肥东新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.183:7336
+#EXTINF:-1 group-title="未分类",肥东新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.183:7336
 #EXTINF:-1 group-title="未分类",肥东新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.183:7336
 #EXTINF:-1 group-title="未分类",肥东新闻综合
@@ -20369,6 +20483,8 @@ http://183.164.55.123:5000/rtp/238.1.78.185:7352
 http://124.112.240.242:4022/rtp/238.1.78.185:7352
 #EXTINF:-1 group-title="未分类",肥西新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.185:7352
+#EXTINF:-1 group-title="未分类",肥西新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.185:7352
 #EXTINF:-1 group-title="未分类",肥西新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.185:7352
 #EXTINF:-1 group-title="未分类",肥西新闻综合
@@ -20462,6 +20578,8 @@ http://124.112.240.242:4022/rtp/238.1.78.207:7528
 #EXTINF:-1 group-title="未分类",凤阳新闻
 http://117.57.33.101:4022/rtp/238.1.78.207:7528
 #EXTINF:-1 group-title="未分类",凤阳新闻
+http://183.164.55.125:5000/rtp/238.1.78.207:7528
+#EXTINF:-1 group-title="未分类",凤阳新闻
 http://nicolethree.top:8188/rtp/238.1.78.207:7528
 #EXTINF:-1 group-title="未分类",凤阳新闻
 http://www.191919.xyz:8888/rtp/238.1.78.207:7528
@@ -20513,6 +20631,8 @@ http://183.164.55.123:5000/rtp/238.1.79.11:4200
 http://124.112.240.242:4022/rtp/238.1.79.11:4200
 #EXTINF:-1 group-title="未分类",阜南新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.11:4200
+#EXTINF:-1 group-title="未分类",阜南新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.11:4200
 #EXTINF:-1 group-title="未分类",阜南新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.11:4200
 #EXTINF:-1 group-title="未分类",阜南新闻综合
@@ -20756,6 +20876,8 @@ http://124.112.240.242:4022/rtp/238.1.79.47:4488
 #EXTINF:-1 group-title="未分类",固镇新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.47:4488
 #EXTINF:-1 group-title="未分类",固镇新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.47:4488
+#EXTINF:-1 group-title="未分类",固镇新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.47:4488
 #EXTINF:-1 group-title="未分类",固镇新闻综合
 http://www.191919.xyz:8888/rtp/238.1.79.47:4488
@@ -20806,11 +20928,11 @@ http://124.112.240.242:4022/rtp/238.1.78.213:7576
 #EXTINF:-1 group-title="未分类",广德生活
 http://117.57.33.101:4022/rtp/238.1.78.213:7576
 #EXTINF:-1 group-title="未分类",广德生活
+http://183.164.55.125:5000/rtp/238.1.78.213:7576
+#EXTINF:-1 group-title="未分类",广德生活
 http://nicolethree.top:8188/rtp/238.1.78.213:7576
 #EXTINF:-1 group-title="未分类",广德生活
 http://www.191919.xyz:8888/rtp/238.1.78.213:7576
-#EXTINF:-1 group-title="未分类",广德生活
-http://124.112.189.52:4022/rtp/238.1.78.213:7576
 #EXTINF:-1 group-title="未分类",广德新闻综合
 http://183.162.205.235:4022/rtp/238.1.78.212:7568
 #EXTINF:-1 group-title="未分类",广德新闻综合
@@ -20819,6 +20941,8 @@ http://183.164.55.123:5000/rtp/238.1.78.212:7568
 http://124.112.240.242:4022/rtp/238.1.78.212:7568
 #EXTINF:-1 group-title="未分类",广德新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.212:7568
+#EXTINF:-1 group-title="未分类",广德新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.212:7568
 #EXTINF:-1 group-title="未分类",广德新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.212:7568
 #EXTINF:-1 group-title="未分类",广德新闻综合
@@ -20892,9 +21016,9 @@ http://220.169.109.72:802/udp/239.76.253.231:9000
 #EXTINF:-1 group-title="未分类",桂东融媒
 http://220.169.109.72:802/udp/239.76.246.231:1234
 #EXTINF:-1 group-title="未分类",桂东融媒
-http://58.46.29.80:8188/udp/239.76.253.231:9000
+http://0000505.xyz:8888/udp/239.76.253.231:9000
 #EXTINF:-1 group-title="未分类",桂东融媒
-http://58.46.29.80:8188/udp/239.76.246.231:1234
+http://0000505.xyz:8888/udp/239.76.246.231:1234
 #EXTINF:-1 group-title="未分类",国立教育电
 http://wowza.ner.gov.tw/live/_definst_/1/playlist.m3u8
 #EXTINF:-1 group-title="未分类",国学
@@ -20908,11 +21032,11 @@ http://220.169.100.41:10087/rtp/239.254.96.194:9244
 #EXTINF:-1 group-title="未分类",国学
 http://220.169.109.72:802/rtp/239.254.96.194:9244
 #EXTINF:-1 group-title="未分类",国学
+http://0000505.xyz:8888/rtp/239.254.96.194:9244
+#EXTINF:-1 group-title="未分类",国学
 http://58.46.29.80:8188/rtp/239.254.96.194:9244
 #EXTINF:-1 group-title="未分类",国学
 http://www.zlizi.cn:4023/rtp/239.254.96.194:9244
-#EXTINF:-1 group-title="未分类",国学
-http://219.156.87.232:4022/rtp/225.1.4.196:1311
 #EXTINF:-1 group-title="未分类",哈哈炫动
 http://xrhui.f3322.org:8888/rtp/233.50.201.74:5140
 #EXTINF:-1 group-title="未分类",哈哈炫动
@@ -20958,6 +21082,8 @@ http://124.112.240.242:4022/rtp/238.1.79.33:4376
 #EXTINF:-1 group-title="未分类",海豚健康
 http://117.57.33.101:4022/rtp/238.1.79.33:4376
 #EXTINF:-1 group-title="未分类",海豚健康
+http://183.164.55.125:5000/rtp/238.1.79.33:4376
+#EXTINF:-1 group-title="未分类",海豚健康
 http://nicolethree.top:8188/rtp/238.1.79.33:4376
 #EXTINF:-1 group-title="未分类",海豚健康
 http://www.191919.xyz:8888/rtp/238.1.79.33:4376
@@ -20969,6 +21095,8 @@ http://183.164.55.123:5000/rtp/238.1.79.32:4368
 http://124.112.240.242:4022/rtp/238.1.79.32:4368
 #EXTINF:-1 group-title="未分类",海豚少儿
 http://117.57.33.101:4022/rtp/238.1.79.32:4368
+#EXTINF:-1 group-title="未分类",海豚少儿
+http://183.164.55.125:5000/rtp/238.1.79.32:4368
 #EXTINF:-1 group-title="未分类",海豚少儿
 http://nicolethree.top:8188/rtp/238.1.79.32:4368
 #EXTINF:-1 group-title="未分类",海豚少儿
@@ -20982,6 +21110,8 @@ http://124.112.240.242:4022/rtp/238.1.79.50:4512
 #EXTINF:-1 group-title="未分类",海豚生活
 http://117.57.33.101:4022/rtp/238.1.79.50:4512
 #EXTINF:-1 group-title="未分类",海豚生活
+http://183.164.55.125:5000/rtp/238.1.79.50:4512
+#EXTINF:-1 group-title="未分类",海豚生活
 http://nicolethree.top:8188/rtp/238.1.79.50:4512
 #EXTINF:-1 group-title="未分类",海豚生活
 http://www.191919.xyz:8888/rtp/238.1.79.50:4512
@@ -20993,6 +21123,8 @@ http://183.164.55.123:5000/rtp/238.1.79.34:4384
 http://124.112.240.242:4022/rtp/238.1.79.34:4384
 #EXTINF:-1 group-title="未分类",海豚影视
 http://117.57.33.101:4022/rtp/238.1.79.34:4384
+#EXTINF:-1 group-title="未分类",海豚影视
+http://183.164.55.125:5000/rtp/238.1.79.34:4384
 #EXTINF:-1 group-title="未分类",海豚影视
 http://nicolethree.top:8188/rtp/238.1.79.34:4384
 #EXTINF:-1 group-title="未分类",海豚影视
@@ -21090,9 +21222,9 @@ http://220.169.109.72:802/udp/239.76.255.37:9000
 #EXTINF:-1 group-title="未分类",洪江新闻
 http://220.169.109.72:802/udp/239.76.248.37:1234
 #EXTINF:-1 group-title="未分类",洪江新闻
-http://58.46.29.80:8188/udp/239.76.255.37:9000
+http://0000505.xyz:8888/udp/239.76.255.37:9000
 #EXTINF:-1 group-title="未分类",洪江新闻
-http://58.46.29.80:8188/udp/239.76.248.37:1234
+http://0000505.xyz:8888/udp/239.76.248.37:1234
 #EXTINF:-1 group-title="未分类",洪金�?
 https://live.metshop.top/yy/1354924839
 #EXTINF:-1 group-title="未分类",红楼梦
@@ -21101,8 +21233,6 @@ https://live.metshop.top/yy/1382745084
 http://183.222.15.202:4321/rtp/239.10.0.201:5140
 #EXTINF:-1 group-title="未分类",红色经典
 http://171.213.147.174:8188/udp/239.93.1.176:5140
-#EXTINF:-1 group-title="未分类",红色经典
-http://171.213.151.35:8188/udp/239.93.1.176:5140
 #EXTINF:-1 group-title="未分类",红色经典
 http://171.213.208.110:4022/udp/239.93.1.176:5140
 #EXTINF:-1 group-title="未分类",红色经典
@@ -21266,6 +21396,8 @@ http://124.112.240.242:4022/rtp/238.1.78.138:6976
 #EXTINF:-1 group-title="未分类",徽州新闻
 http://117.57.33.101:4022/rtp/238.1.78.138:6976
 #EXTINF:-1 group-title="未分类",徽州新闻
+http://183.164.55.125:5000/rtp/238.1.78.138:6976
+#EXTINF:-1 group-title="未分类",徽州新闻
 http://nicolethree.top:8188/rtp/238.1.78.138:6976
 #EXTINF:-1 group-title="未分类",徽州新闻
 http://www.191919.xyz:8888/rtp/238.1.78.138:6976
@@ -21290,6 +21422,8 @@ http://124.112.240.242:4022/rtp/238.1.78.119:6824
 #EXTINF:-1 group-title="未分类",霍邱新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.119:6824
 #EXTINF:-1 group-title="未分类",霍邱新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.119:6824
+#EXTINF:-1 group-title="未分类",霍邱新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.119:6824
 #EXTINF:-1 group-title="未分类",霍邱新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.119:6824
@@ -21303,6 +21437,8 @@ http://183.164.55.123:5000/rtp/238.1.78.220:7632
 http://124.112.240.242:4022/rtp/238.1.78.220:7632
 #EXTINF:-1 group-title="未分类",霍山综合
 http://117.57.33.101:4022/rtp/238.1.78.220:7632
+#EXTINF:-1 group-title="未分类",霍山综合
+http://183.164.55.125:5000/rtp/238.1.78.220:7632
 #EXTINF:-1 group-title="未分类",霍山综合
 http://nicolethree.top:8188/rtp/238.1.78.220:7632
 #EXTINF:-1 group-title="未分类",霍山综合
@@ -21369,6 +21505,8 @@ http://183.164.55.123:5000/rtp/238.1.78.218:7616
 http://124.112.240.242:4022/rtp/238.1.78.218:7616
 #EXTINF:-1 group-title="未分类",绩溪新闻
 http://117.57.33.101:4022/rtp/238.1.78.218:7616
+#EXTINF:-1 group-title="未分类",绩溪新闻
+http://183.164.55.125:5000/rtp/238.1.78.218:7616
 #EXTINF:-1 group-title="未分类",绩溪新闻
 http://nicolethree.top:8188/rtp/238.1.78.218:7616
 #EXTINF:-1 group-title="未分类",绩溪新闻
@@ -21486,9 +21624,9 @@ http://220.169.109.72:802/udp/239.76.255.35:9000
 #EXTINF:-1 group-title="未分类",江永新闻
 http://220.169.109.72:802/udp/239.76.248.35:1234
 #EXTINF:-1 group-title="未分类",江永新闻
-http://58.46.29.80:8188/udp/239.76.255.35:9000
+http://0000505.xyz:8888/udp/239.76.255.35:9000
 #EXTINF:-1 group-title="未分类",江永新闻
-http://58.46.29.80:8188/udp/239.76.248.35:1234
+http://0000505.xyz:8888/udp/239.76.248.35:1234
 #EXTINF:-1 group-title="未分类",蛟河
 http://36.49.50.4:8800/rtp:/239.37.0.252:5540
 #EXTINF:-1 group-title="未分类",蛟河
@@ -21533,6 +21671,8 @@ http://183.164.55.123:5000/rtp/238.1.78.195:7432
 http://124.112.240.242:4022/rtp/238.1.78.195:7432
 #EXTINF:-1 group-title="未分类",界首综合
 http://117.57.33.101:4022/rtp/238.1.78.195:7432
+#EXTINF:-1 group-title="未分类",界首综合
+http://183.164.55.125:5000/rtp/238.1.78.195:7432
 #EXTINF:-1 group-title="未分类",界首综合
 http://nicolethree.top:8188/rtp/238.1.78.195:7432
 #EXTINF:-1 group-title="未分类",界首综合
@@ -21602,9 +21742,9 @@ http://220.169.109.72:802/udp/239.76.255.30:9000
 #EXTINF:-1 group-title="未分类",津市
 http://220.169.109.72:802/udp/239.76.248.30:1234
 #EXTINF:-1 group-title="未分类",津市
-http://58.46.29.80:8188/udp/239.76.255.30:9000
+http://0000505.xyz:8888/udp/239.76.255.30:9000
 #EXTINF:-1 group-title="未分类",津市
-http://58.46.29.80:8188/udp/239.76.248.30:1234
+http://0000505.xyz:8888/udp/239.76.248.30:1234
 #EXTINF:-1 group-title="未分类",今天演唱会二
 https://sns-video-default.xhscdn.com/stream/79/110/258/01e8d56c6a1cc47b4f0370019981b1936a_258.mp4
 #EXTINF:-1 group-title="未分类",今天演唱会三
@@ -21635,6 +21775,10 @@ http://fjcm-2116.live.iptv.darwinchow.com/PLTV/88888888/224/3221226937/index.m3u
 http://118.248.156.76:8889/udp/239.76.252.122:9000
 #EXTINF:-1 group-title="未分类",金鹰纪实F
 http://118.248.156.76:8889/udp/239.76.245.122:1234
+#EXTINF:-1 group-title="未分类",金鹰纪实F
+http://118.251.19.58:8188/udp/239.76.252.122:9000
+#EXTINF:-1 group-title="未分类",金鹰纪实F
+http://118.251.19.58:8188/udp/239.76.245.122:1234
 #EXTINF:-1 group-title="未分类",金鹰卡通
 http://222.214.208.34:59901/tsfile/live/1022_1.m3u8
 #EXTINF:-1 group-title="未分类",金鹰卡通
@@ -21655,6 +21799,10 @@ http://110.72.61.137:8181/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 http://118.248.156.76:8889/udp/239.76.252.120:9000
 #EXTINF:-1 group-title="未分类",金鹰卡通F
 http://118.248.156.76:8889/udp/239.76.245.120:1234
+#EXTINF:-1 group-title="未分类",金鹰卡通F
+http://118.251.19.58:8188/udp/239.76.252.120:9000
+#EXTINF:-1 group-title="未分类",金鹰卡通F
+http://118.251.19.58:8188/udp/239.76.245.120:1234
 #EXTINF:-1 group-title="未分类",金鹰卡通移动
 http://39.165.39.49:19901/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="未分类",金寨综合
@@ -21665,6 +21813,8 @@ http://183.164.55.123:5000/rtp/238.1.79.21:4280
 http://124.112.240.242:4022/rtp/238.1.79.21:4280
 #EXTINF:-1 group-title="未分类",金寨综合
 http://117.57.33.101:4022/rtp/238.1.79.21:4280
+#EXTINF:-1 group-title="未分类",金寨综合
+http://183.164.55.125:5000/rtp/238.1.79.21:4280
 #EXTINF:-1 group-title="未分类",金寨综合
 http://nicolethree.top:8188/rtp/238.1.79.21:4280
 #EXTINF:-1 group-title="未分类",金寨综合
@@ -21725,6 +21875,8 @@ http://183.164.55.123:5000/rtp/238.1.78.215:7592
 http://124.112.240.242:4022/rtp/238.1.78.215:7592
 #EXTINF:-1 group-title="未分类",旌德新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.215:7592
+#EXTINF:-1 group-title="未分类",旌德新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.215:7592
 #EXTINF:-1 group-title="未分类",旌德新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.215:7592
 #EXTINF:-1 group-title="未分类",旌德新闻综合
@@ -21858,9 +22010,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.234:5146
 #EXTINF:-1 group-title="未分类",九分频
 http://www.tyio.cc:8188/udp/239.77.1.234:5146
 #EXTINF:-1 group-title="未分类",九分频
-http://liqn.mycloudnas.com:8188/udp/239.77.1.234:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.234:5146
 #EXTINF:-1 group-title="未分类",九分频
-http://nas.xxika.net:8188/udp/239.77.1.234:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.234:5146
 #EXTINF:-1 group-title="未分类",九画面
 http://175.8.129.103:4000/udp/239.76.245.131:1234
 #EXTINF:-1 group-title="未分类",九画面
@@ -21874,9 +22026,9 @@ http://220.169.109.72:802/udp/239.76.245.131:1234
 #EXTINF:-1 group-title="未分类",九画面
 http://220.169.109.72:802/udp/239.76.252.131:9000
 #EXTINF:-1 group-title="未分类",九画面
-http://58.46.29.80:8188/udp/239.76.245.131:1234
+http://0000505.xyz:8888/udp/239.76.245.131:1234
 #EXTINF:-1 group-title="未分类",九画面
-http://58.46.29.80:8188/udp/239.76.252.131:9000
+http://0000505.xyz:8888/udp/239.76.252.131:9000
 #EXTINF:-1 group-title="未分类",九屏直播
 http://emby.xlangnan.cn:8189/rtp/239.254.200.248:6000
 #EXTINF:-1 group-title="未分类",九屏直播
@@ -21920,7 +22072,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.160:8001
 #EXTINF:-1 group-title="未分类",聚鲨环球
 http://happy2015.synology.me:4000/rtp/239.3.1.160:8001
 #EXTINF:-1 group-title="未分类",聚鲨环球
-http://wuyanjiang.cn:8012/rtp/239.3.1.160:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.160:8001
 #EXTINF:-1 group-title="未分类",巨野新闻
 http://144.255.31.42:6688/rtp/239.21.1.215:5002
 #EXTINF:-1 group-title="未分类",巨野新闻
@@ -21986,9 +22138,9 @@ http://line1.huase.ltd:8888/udp/239.253.43.124:5146
 #EXTINF:-1 group-title="未分类",客家生活
 http://www.tyio.cc:8188/udp/239.253.43.124:5146
 #EXTINF:-1 group-title="未分类",客家生活
-http://liqn.mycloudnas.com:8188/udp/239.253.43.124:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.253.43.124:5146
 #EXTINF:-1 group-title="未分类",客家生活
-http://nas.xxika.net:8188/udp/239.253.43.124:5146
+http://liqn.mycloudnas.com:8188/udp/239.253.43.124:5146
 #EXTINF:-1 group-title="未分类",克什克腾旗
 http://123.179.63.234:4022/rtp/239.29.1.110:5000
 #EXTINF:-1 group-title="未分类",科右中旗
@@ -22032,9 +22184,9 @@ http://220.169.109.72:802/udp/239.76.252.127:9000
 #EXTINF:-1 group-title="未分类",快乐垂钓F
 http://220.169.109.72:802/udp/239.76.245.127:1234
 #EXTINF:-1 group-title="未分类",快乐垂钓F
-http://58.46.29.80:8188/udp/239.76.252.127:9000
+http://0000505.xyz:8888/udp/239.76.252.127:9000
 #EXTINF:-1 group-title="未分类",快乐垂钓F
-http://58.46.29.80:8188/udp/239.76.245.127:1234
+http://0000505.xyz:8888/udp/239.76.245.127:1234
 #EXTINF:-1 group-title="未分类",快乐购
 http://42.238.246.179:8012/rtp/225.1.4.231:1277
 #EXTINF:-1 group-title="未分类",快乐购
@@ -22076,6 +22228,8 @@ http://124.112.240.242:4022/rtp/238.1.78.204:7504
 #EXTINF:-1 group-title="未分类",来安新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.204:7504
 #EXTINF:-1 group-title="未分类",来安新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.204:7504
+#EXTINF:-1 group-title="未分类",来安新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.204:7504
 #EXTINF:-1 group-title="未分类",来安新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.204:7504
@@ -22094,7 +22248,7 @@ http://171.213.204.41:4022/udp/239.94.1.148:5140
 #EXTINF:-1 group-title="未分类",来钓鱼吧
 http://171.213.147.174:8188/udp/239.93.42.8:5140
 #EXTINF:-1 group-title="未分类",来钓鱼吧
-http://171.213.151.35:8188/udp/239.93.42.8:5140
+http://171.213.208.110:4022/udp/239.93.42.8:5140
 #EXTINF:-1 group-title="未分类",莱山影视
 http://1.94.31.214/php/qilu.php?id=ytlsys
 #EXTINF:-1 group-title="未分类",涞水综合
@@ -22178,9 +22332,9 @@ http://220.169.109.72:802/udp/239.76.255.38:9000
 #EXTINF:-1 group-title="未分类",蓝山综合
 http://220.169.109.72:802/udp/239.76.248.38:1234
 #EXTINF:-1 group-title="未分类",蓝山综合
-http://58.46.29.80:8188/udp/239.76.255.38:9000
+http://0000505.xyz:8888/udp/239.76.255.38:9000
 #EXTINF:-1 group-title="未分类",蓝山综合
-http://58.46.29.80:8188/udp/239.76.248.38:1234
+http://0000505.xyz:8888/udp/239.76.248.38:1234
 #EXTINF:-1 group-title="未分类",浪浪山小妖
 https://vodcnd10.rsfcxq.com/20250824/oJJqywWX/index.m3u8
 #EXTINF:-1 group-title="未分类",郎溪新闻
@@ -22191,6 +22345,8 @@ http://183.164.55.123:5000/rtp/238.1.78.214:7584
 http://124.112.240.242:4022/rtp/238.1.78.214:7584
 #EXTINF:-1 group-title="未分类",郎溪新闻
 http://117.57.33.101:4022/rtp/238.1.78.214:7584
+#EXTINF:-1 group-title="未分类",郎溪新闻
+http://183.164.55.125:5000/rtp/238.1.78.214:7584
 #EXTINF:-1 group-title="未分类",郎溪新闻
 http://nicolethree.top:8188/rtp/238.1.78.214:7584
 #EXTINF:-1 group-title="未分类",郎溪新闻
@@ -22248,8 +22404,6 @@ http://223.198.241.63:4000/rtp/239.253.64.166:5140
 #EXTINF:-1 group-title="未分类",乐龄学堂
 http://171.213.147.174:8188/udp/239.93.1.179:5140
 #EXTINF:-1 group-title="未分类",乐龄学堂
-http://171.213.151.35:8188/udp/239.93.1.179:5140
-#EXTINF:-1 group-title="未分类",乐龄学堂
 http://171.213.208.110:4022/udp/239.93.1.179:5140
 #EXTINF:-1 group-title="未分类",乐龄学堂
 http://171.213.222.253:4022/udp/239.93.1.179:5140
@@ -22296,6 +22450,8 @@ http://124.112.240.242:4022/rtp/238.1.78.196:7440
 #EXTINF:-1 group-title="未分类",利辛新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.196:7440
 #EXTINF:-1 group-title="未分类",利辛新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.196:7440
+#EXTINF:-1 group-title="未分类",利辛新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.196:7440
 #EXTINF:-1 group-title="未分类",利辛新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.196:7440
@@ -22314,11 +22470,15 @@ http://220.169.100.41:10087/udp/239.76.255.48:9000
 #EXTINF:-1 group-title="未分类",涟源综合
 http://220.169.109.72:802/udp/239.76.255.48:9000
 #EXTINF:-1 group-title="未分类",涟源综合
+http://0000505.xyz:8888/udp/239.76.255.48:9000
+#EXTINF:-1 group-title="未分类",涟源综合
 http://58.46.29.80:8188/udp/239.76.255.48:9000
 #EXTINF:-1 group-title="未分类",涟源综合
 http://www.zlizi.cn:4023/udp/239.76.255.48:9000
 #EXTINF:-1 group-title="未分类",涟源综合
 http://118.248.156.76:8889/udp/239.76.255.48:9000
+#EXTINF:-1 group-title="未分类",涟源综合
+http://118.251.19.58:8188/udp/239.76.255.48:9000
 #EXTINF:-1 group-title="未分类",凉山新闻综合
 http://xmzj.f3322.net:8188/udp/239.94.0.171:5140
 #EXTINF:-1 group-title="未分类",凉山新闻综合
@@ -22381,6 +22541,8 @@ http://183.164.55.123:5000/rtp/238.1.78.29:6160
 http://124.112.240.242:4022/rtp/238.1.78.29:6160
 #EXTINF:-1 group-title="未分类",临泉新闻
 http://117.57.33.101:4022/rtp/238.1.78.29:6160
+#EXTINF:-1 group-title="未分类",临泉新闻
+http://183.164.55.125:5000/rtp/238.1.78.29:6160
 #EXTINF:-1 group-title="未分类",临泉新闻
 http://nicolethree.top:8188/rtp/238.1.78.29:6160
 #EXTINF:-1 group-title="未分类",临泉新闻
@@ -22638,11 +22800,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.253:8001
 #EXTINF:-1 group-title="未分类",轮播
 http://happy2015.synology.me:4000/rtp/239.3.1.253:8001
 #EXTINF:-1 group-title="未分类",轮播
-http://wuyanjiang.cn:8012/rtp/239.3.1.253:8001
-#EXTINF:-1 group-title="未分类",旅游卫视
-http://175.8.129.103:4000/rtp/239.69.1.151:10542
-#EXTINF:-1 group-title="未分类",旅游卫视
-http://220.169.100.41:10087/rtp/239.69.1.151:10542
+http://rt.tunan.tech:7070/rtp/239.3.1.253:8001
 #EXTINF:-1 group-title="未分类",略阳
 http://tiger81.i234.me:8888/rtp/239.110.205.50:9926
 #EXTINF:-1 group-title="未分类",略阳
@@ -22668,7 +22826,7 @@ http://171.213.204.41:4022/udp/239.94.1.149:5140
 #EXTINF:-1 group-title="未分类",麻辣体育
 http://171.213.147.174:8188/udp/239.93.42.2:5140
 #EXTINF:-1 group-title="未分类",麻辣体育
-http://171.213.151.35:8188/udp/239.93.42.2:5140
+http://171.213.208.110:4022/udp/239.93.42.2:5140
 #EXTINF:-1 group-title="未分类",玛纳斯1
 http://202.107.163.231:5555/udp/238.125.3.114:5140
 #EXTINF:-1 group-title="未分类",麻阳综合
@@ -22684,9 +22842,9 @@ http://220.169.109.72:802/udp/239.76.255.45:9000
 #EXTINF:-1 group-title="未分类",麻阳综合
 http://220.169.109.72:802/udp/239.76.248.45:1234
 #EXTINF:-1 group-title="未分类",麻阳综合
-http://58.46.29.80:8188/udp/239.76.255.45:9000
+http://0000505.xyz:8888/udp/239.76.255.45:9000
 #EXTINF:-1 group-title="未分类",麻阳综合
-http://58.46.29.80:8188/udp/239.76.248.45:1234
+http://0000505.xyz:8888/udp/239.76.248.45:1234
 #EXTINF:-1 group-title="未分类",满城
 http://emby.xlangnan.cn:8189/rtp/239.254.200.222:5252
 #EXTINF:-1 group-title="未分类",满城
@@ -22838,6 +22996,8 @@ http://120.196.235.42:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 group-title="未分类",魅力足球
 http://118.248.156.76:8889/udp/239.76.254.72:9000
 #EXTINF:-1 group-title="未分类",魅力足球
+http://118.251.19.58:8188/udp/239.76.254.72:9000
+#EXTINF:-1 group-title="未分类",魅力足球
 http://113.7.79.181:4022/rtp/229.58.190.112:5000
 #EXTINF:-1 group-title="未分类",魅力足球
 http://117.12.151.30:4022/rtp/225.1.1.137:5002
@@ -22872,7 +23032,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.59:8001
 #EXTINF:-1 group-title="未分类",门头沟
 http://happy2015.synology.me:4000/rtp/239.3.1.59:8001
 #EXTINF:-1 group-title="未分类",门头沟
-http://wuyanjiang.cn:8012/rtp/239.3.1.59:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.59:8001
 #EXTINF:-1 group-title="未分类",蒙城新闻
 http://183.162.205.235:4022/rtp/238.1.79.19:4264
 #EXTINF:-1 group-title="未分类",蒙城新闻
@@ -22881,6 +23041,8 @@ http://183.164.55.123:5000/rtp/238.1.79.19:4264
 http://124.112.240.242:4022/rtp/238.1.79.19:4264
 #EXTINF:-1 group-title="未分类",蒙城新闻
 http://117.57.33.101:4022/rtp/238.1.79.19:4264
+#EXTINF:-1 group-title="未分类",蒙城新闻
+http://183.164.55.125:5000/rtp/238.1.79.19:4264
 #EXTINF:-1 group-title="未分类",蒙城新闻
 http://nicolethree.top:8188/rtp/238.1.79.19:4264
 #EXTINF:-1 group-title="未分类",蒙城新闻
@@ -22926,11 +23088,15 @@ http://220.169.100.41:10087/udp/239.76.255.47:9000
 #EXTINF:-1 group-title="未分类",汨罗综合
 http://220.169.109.72:802/udp/239.76.255.47:9000
 #EXTINF:-1 group-title="未分类",汨罗综合
+http://0000505.xyz:8888/udp/239.76.255.47:9000
+#EXTINF:-1 group-title="未分类",汨罗综合
 http://58.46.29.80:8188/udp/239.76.255.47:9000
 #EXTINF:-1 group-title="未分类",汨罗综合
 http://www.zlizi.cn:4023/udp/239.76.255.47:9000
 #EXTINF:-1 group-title="未分类",汨罗综合
 http://118.248.156.76:8889/udp/239.76.255.47:9000
+#EXTINF:-1 group-title="未分类",汨罗综合
+http://118.251.19.58:8188/udp/239.76.255.47:9000
 #EXTINF:-1 group-title="未分类",芈月�?
 https://live.metshop.top/yy/1457622044
 #EXTINF:-1 group-title="未分类",密云
@@ -22993,6 +23159,8 @@ http://183.164.55.123:5000/rtp/238.1.78.208:7536
 http://124.112.240.242:4022/rtp/238.1.78.208:7536
 #EXTINF:-1 group-title="未分类",明光综合
 http://117.57.33.101:4022/rtp/238.1.78.208:7536
+#EXTINF:-1 group-title="未分类",明光综合
+http://183.164.55.125:5000/rtp/238.1.78.208:7536
 #EXTINF:-1 group-title="未分类",明光综合
 http://nicolethree.top:8188/rtp/238.1.78.208:7536
 #EXTINF:-1 group-title="未分类",明光综合
@@ -23126,6 +23294,8 @@ http://124.112.240.242:4022/rtp/238.1.78.189:7384
 #EXTINF:-1 group-title="未分类",南陵新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.189:7384
 #EXTINF:-1 group-title="未分类",南陵新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.189:7384
+#EXTINF:-1 group-title="未分类",南陵新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.189:7384
 #EXTINF:-1 group-title="未分类",南陵新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.189:7384
@@ -23192,6 +23362,8 @@ http://124.112.240.242:4022/rtp/238.1.78.216:7600
 #EXTINF:-1 group-title="未分类",宁国新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.216:7600
 #EXTINF:-1 group-title="未分类",宁国新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.216:7600
+#EXTINF:-1 group-title="未分类",宁国新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.216:7600
 #EXTINF:-1 group-title="未分类",宁国新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.216:7600
@@ -23232,11 +23404,15 @@ http://220.169.100.41:10087/udp/239.76.248.57:1234
 #EXTINF:-1 group-title="未分类",宁乡综合
 http://220.169.109.72:802/udp/239.76.248.57:1234
 #EXTINF:-1 group-title="未分类",宁乡综合
+http://0000505.xyz:8888/udp/239.76.248.57:1234
+#EXTINF:-1 group-title="未分类",宁乡综合
 http://58.46.29.80:8188/udp/239.76.248.57:1234
 #EXTINF:-1 group-title="未分类",宁乡综合
 http://www.zlizi.cn:4023/udp/239.76.248.57:1234
 #EXTINF:-1 group-title="未分类",宁乡综合
 http://118.248.156.76:8889/udp/239.76.248.57:1234
+#EXTINF:-1 group-title="未分类",宁乡综合
+http://118.251.19.58:8188/udp/239.76.248.57:1234
 #EXTINF:-1 group-title="未分类",宁阳2
 http://144.255.31.42:6688/rtp/239.21.1.144:5002
 #EXTINF:-1 group-title="未分类",宁阳2
@@ -23262,9 +23438,9 @@ http://220.169.109.72:802/udp/239.76.255.34:9000
 #EXTINF:-1 group-title="未分类",宁远综合
 http://220.169.109.72:802/udp/239.76.248.34:1234
 #EXTINF:-1 group-title="未分类",宁远综合
-http://58.46.29.80:8188/udp/239.76.255.34:9000
+http://0000505.xyz:8888/udp/239.76.255.34:9000
 #EXTINF:-1 group-title="未分类",宁远综合
-http://58.46.29.80:8188/udp/239.76.248.34:1234
+http://0000505.xyz:8888/udp/239.76.248.34:1234
 #EXTINF:-1 group-title="未分类",农安
 http://wanda01.e7q.com:18090/rtp/239.253.142.107:3000
 #EXTINF:-1 group-title="未分类",农安新闻
@@ -23304,7 +23480,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.23:8001
 #EXTINF:-1 group-title="未分类",平谷融媒[
 http://happy2015.synology.me:4000/rtp/239.3.1.23:8001
 #EXTINF:-1 group-title="未分类",平谷融媒[
-http://wuyanjiang.cn:8012/rtp/239.3.1.23:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.23:8001
 #EXTINF:-1 group-title="未分类",平煤安全环保
 http://1.192.243.163:8188/rtp/239.16.20.31:10310
 #EXTINF:-1 group-title="未分类",平煤安全环保
@@ -23406,6 +23582,8 @@ http://124.112.240.242:4022/rtp/238.1.79.14:4224
 #EXTINF:-1 group-title="未分类",祁门综合
 http://117.57.33.101:4022/rtp/238.1.79.14:4224
 #EXTINF:-1 group-title="未分类",祁门综合
+http://183.164.55.125:5000/rtp/238.1.79.14:4224
+#EXTINF:-1 group-title="未分类",祁门综合
 http://nicolethree.top:8188/rtp/238.1.79.14:4224
 #EXTINF:-1 group-title="未分类",祁门综合
 http://www.191919.xyz:8888/rtp/238.1.79.14:4224
@@ -23484,6 +23662,8 @@ http://124.112.240.242:4022/rtp/238.1.78.192:7408
 #EXTINF:-1 group-title="未分类",潜山综合
 http://117.57.33.101:4022/rtp/238.1.78.192:7408
 #EXTINF:-1 group-title="未分类",潜山综合
+http://183.164.55.125:5000/rtp/238.1.78.192:7408
+#EXTINF:-1 group-title="未分类",潜山综合
 http://nicolethree.top:8188/rtp/238.1.78.192:7408
 #EXTINF:-1 group-title="未分类",潜山综合
 http://www.191919.xyz:8888/rtp/238.1.78.192:7408
@@ -23518,7 +23698,7 @@ https://play.kankanlive.com/live/1680577080200944.m3u8
 #EXTINF:-1 group-title="未分类",亲子趣学4K
 http://171.213.147.174:8188/udp/239.93.1.191:5140
 #EXTINF:-1 group-title="未分类",亲子趣学4K
-http://171.213.151.35:8188/udp/239.93.1.191:5140
+http://171.213.208.110:4022/udp/239.93.1.191:5140
 #EXTINF:-1 group-title="未分类",亲子趣学4k
 http://xmzj.f3322.net:8188/udp/239.94.1.156:5140
 #EXTINF:-1 group-title="未分类",亲子趣学4k
@@ -23760,6 +23940,8 @@ http://124.112.240.242:4022/rtp/238.1.78.203:7496
 #EXTINF:-1 group-title="未分类",全椒综合
 http://117.57.33.101:4022/rtp/238.1.78.203:7496
 #EXTINF:-1 group-title="未分类",全椒综合
+http://183.164.55.125:5000/rtp/238.1.78.203:7496
+#EXTINF:-1 group-title="未分类",全椒综合
 http://nicolethree.top:8188/rtp/238.1.78.203:7496
 #EXTINF:-1 group-title="未分类",全椒综合
 http://www.191919.xyz:8888/rtp/238.1.78.203:7496
@@ -23866,7 +24048,7 @@ http://171.213.204.41:4022/udp/239.94.1.57:5140
 #EXTINF:-1 group-title="未分类",蓉城先锋
 http://171.213.147.174:8188/udp/239.93.0.91:2101
 #EXTINF:-1 group-title="未分类",蓉城先锋
-http://171.213.151.35:8188/udp/239.93.0.91:2101
+http://171.213.208.110:4022/udp/239.93.0.91:2101
 #EXTINF:-1 group-title="未分类",荣成综合
 http://144.255.31.42:6688/rtp/239.21.1.227:5002
 #EXTINF:-1 group-title="未分类",荣成综合
@@ -23974,7 +24156,7 @@ http://171.213.204.41:4022/udp/239.94.1.138:5140
 #EXTINF:-1 group-title="未分类",少儿天地
 http://171.213.147.174:8188/udp/239.93.42.34:5140
 #EXTINF:-1 group-title="未分类",少儿天地
-http://171.213.151.35:8188/udp/239.93.42.34:5140
+http://171.213.208.110:4022/udp/239.93.42.34:5140
 #EXTINF:-1 group-title="未分类",少年歌行剧集
 https://live.metshop.top/yy/1450556636
 #EXTINF:-1 group-title="未分类",射雕英雄传
@@ -24007,6 +24189,8 @@ http://183.164.55.123:5000/rtp/238.1.78.200:7472
 http://124.112.240.242:4022/rtp/238.1.78.200:7472
 #EXTINF:-1 group-title="未分类",歙县综合
 http://117.57.33.101:4022/rtp/238.1.78.200:7472
+#EXTINF:-1 group-title="未分类",歙县综合
+http://183.164.55.125:5000/rtp/238.1.78.200:7472
 #EXTINF:-1 group-title="未分类",歙县综合
 http://nicolethree.top:8188/rtp/238.1.78.200:7472
 #EXTINF:-1 group-title="未分类",歙县综合
@@ -24104,6 +24288,8 @@ http://124.112.240.242:4022/rtp/238.1.78.221:7640
 #EXTINF:-1 group-title="未分类",石
 http://117.57.33.101:4022/rtp/238.1.78.221:7640
 #EXTINF:-1 group-title="未分类",石
+http://183.164.55.125:5000/rtp/238.1.78.221:7640
+#EXTINF:-1 group-title="未分类",石
 http://nicolethree.top:8188/rtp/238.1.78.221:7640
 #EXTINF:-1 group-title="未分类",石
 http://www.191919.xyz:8888/rtp/238.1.78.221:7640
@@ -24120,9 +24306,9 @@ http://220.169.109.72:802/udp/239.76.253.214:9000
 #EXTINF:-1 group-title="未分类",试播4K超
 http://220.169.109.72:802/udp/239.76.246.214:1234
 #EXTINF:-1 group-title="未分类",试播4K超
-http://58.46.29.80:8188/udp/239.76.253.214:9000
+http://0000505.xyz:8888/udp/239.76.253.214:9000
 #EXTINF:-1 group-title="未分类",试播4K超
-http://58.46.29.80:8188/udp/239.76.246.214:1234
+http://0000505.xyz:8888/udp/239.76.246.214:1234
 #EXTINF:-1 group-title="未分类",十分屏1
 http://123.179.63.234:4022/rtp/239.29.1.119:5000
 #EXTINF:-1 group-title="未分类",十分屏2
@@ -24186,6 +24372,8 @@ http://124.112.240.242:4022/rtp/238.1.78.146:7040
 #EXTINF:-1 group-title="未分类",寿县新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.146:7040
 #EXTINF:-1 group-title="未分类",寿县新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.146:7040
+#EXTINF:-1 group-title="未分类",寿县新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.146:7040
 #EXTINF:-1 group-title="未分类",寿县新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.146:7040
@@ -24204,9 +24392,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.115:5146
 #EXTINF:-1 group-title="未分类",书法
 http://www.tyio.cc:8188/udp/239.77.1.115:5146
 #EXTINF:-1 group-title="未分类",书法
-http://liqn.mycloudnas.com:8188/udp/239.77.1.115:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.115:5146
 #EXTINF:-1 group-title="未分类",书法
-http://nas.xxika.net:8188/udp/239.77.1.115:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.115:5146
 #EXTINF:-1 group-title="未分类",舒兰
 http://36.49.50.4:8800/rtp:/239.37.0.217:5540
 #EXTINF:-1 group-title="未分类",舒兰
@@ -24248,9 +24436,9 @@ http://220.169.109.72:802/udp/239.76.255.33:9000
 #EXTINF:-1 group-title="未分类",双牌新闻综合
 http://220.169.109.72:802/udp/239.76.248.33:1234
 #EXTINF:-1 group-title="未分类",双牌新闻综合
-http://58.46.29.80:8188/udp/239.76.255.33:9000
+http://0000505.xyz:8888/udp/239.76.255.33:9000
 #EXTINF:-1 group-title="未分类",双牌新闻综合
-http://58.46.29.80:8188/udp/239.76.248.33:1234
+http://0000505.xyz:8888/udp/239.76.248.33:1234
 #EXTINF:-1 group-title="未分类",双阳
 http://36.49.50.4:8800/rtp:/239.37.1.24:5540
 #EXTINF:-1 group-title="未分类",双阳
@@ -24286,9 +24474,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.107:5146
 #EXTINF:-1 group-title="未分类",四分屏
 http://www.tyio.cc:8188/udp/239.77.1.107:5146
 #EXTINF:-1 group-title="未分类",四分屏
-http://liqn.mycloudnas.com:8188/udp/239.77.1.107:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.107:5146
 #EXTINF:-1 group-title="未分类",四分屏
-http://nas.xxika.net:8188/udp/239.77.1.107:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.107:5146
 #EXTINF:-1 group-title="未分类",四海钓鱼
 http://111.8.242.104:4085/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="未分类",四海钓鱼
@@ -24311,6 +24499,8 @@ http://183.164.55.123:5000/rtp/238.1.78.193:7416
 http://124.112.240.242:4022/rtp/238.1.78.193:7416
 #EXTINF:-1 group-title="未分类",泗县新闻
 http://117.57.33.101:4022/rtp/238.1.78.193:7416
+#EXTINF:-1 group-title="未分类",泗县新闻
+http://183.164.55.125:5000/rtp/238.1.78.193:7416
 #EXTINF:-1 group-title="未分类",泗县新闻
 http://nicolethree.top:8188/rtp/238.1.78.193:7416
 #EXTINF:-1 group-title="未分类",泗县新闻
@@ -24484,6 +24674,8 @@ http://124.112.240.242:4022/rtp/238.1.78.209:7544
 #EXTINF:-1 group-title="未分类",濉溪新闻
 http://117.57.33.101:4022/rtp/238.1.78.209:7544
 #EXTINF:-1 group-title="未分类",濉溪新闻
+http://183.164.55.125:5000/rtp/238.1.78.209:7544
+#EXTINF:-1 group-title="未分类",濉溪新闻
 http://nicolethree.top:8188/rtp/238.1.78.209:7544
 #EXTINF:-1 group-title="未分类",濉溪新闻
 http://www.191919.xyz:8888/rtp/238.1.78.209:7544
@@ -24505,6 +24697,8 @@ http://183.164.55.123:5000/rtp/238.1.79.12:4208
 http://124.112.240.242:4022/rtp/238.1.79.12:4208
 #EXTINF:-1 group-title="未分类",太湖新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.12:4208
+#EXTINF:-1 group-title="未分类",太湖新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.12:4208
 #EXTINF:-1 group-title="未分类",太湖新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.12:4208
 #EXTINF:-1 group-title="未分类",太湖新闻综合
@@ -24602,7 +24796,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.178:8001
 #EXTINF:-1 group-title="未分类",淘精彩
 http://happy2015.synology.me:4000/rtp/239.3.1.178:8001
 #EXTINF:-1 group-title="未分类",淘精彩
-http://wuyanjiang.cn:8012/rtp/239.3.1.178:8001
+http://rt.tunan.tech:7070/rtp/239.3.1.178:8001
 #EXTINF:-1 group-title="未分类",洮南
 http://wanda01.e7q.com:18090/rtp/239.253.142.156:3000
 #EXTINF:-1 group-title="未分类",淘娱乐
@@ -24634,9 +24828,9 @@ http://220.169.109.72:802/udp/239.76.255.36:9000
 #EXTINF:-1 group-title="未分类",桃源综合
 http://220.169.109.72:802/udp/239.76.248.36:1234
 #EXTINF:-1 group-title="未分类",桃源综合
-http://58.46.29.80:8188/udp/239.76.255.36:9000
+http://0000505.xyz:8888/udp/239.76.255.36:9000
 #EXTINF:-1 group-title="未分类",桃源综合
-http://58.46.29.80:8188/udp/239.76.248.36:1234
+http://0000505.xyz:8888/udp/239.76.248.36:1234
 #EXTINF:-1 group-title="未分类",体育竞技
 http://42.238.246.179:8012/rtp/225.1.4.235:1281
 #EXTINF:-1 group-title="未分类",体育竞技
@@ -24656,9 +24850,9 @@ http://home.zgnc.fun:8821/rtp/239.3.1.157:8176
 #EXTINF:-1 group-title="未分类",体育赛事
 http://happy2015.synology.me:4000/rtp/239.3.1.157:8176
 #EXTINF:-1 group-title="未分类",体育赛事
-http://wuyanjiang.cn:8012/rtp/239.3.1.157:8176
-#EXTINF:-1 group-title="未分类",体育赛事
 http://rt.tunan.tech:7070/rtp/239.3.1.157:8176
+#EXTINF:-1 group-title="未分类",体育赛事
+http://www.photoby.us:28012/rtp/239.3.1.157:8176
 #EXTINF:-1 group-title="未分类",体育休闲
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=202610162203031f2717be9eb64945bb10bdafb5c03fed&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261016220303&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=171.8.79.254&SecurityKey=20261016220303&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=WX-A1-9.10.1-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5ab0a588f61e03d934cdd7a968d4b58a
 #EXTINF:-1 group-title="未分类",体育休闲
@@ -24704,9 +24898,9 @@ http://218.86.185.240:8188/rtp/238.255.2.7:5999
 #EXTINF:-1 group-title="未分类",天元围棋
 http://118.248.156.76:8889/udp/239.76.253.2:9000
 #EXTINF:-1 group-title="未分类",天元围棋
-http://171.213.147.174:8188/udp/239.93.42.55:5140
+http://118.251.19.58:8188/udp/239.76.253.2:9000
 #EXTINF:-1 group-title="未分类",天元围棋
-http://171.213.151.35:8188/udp/239.93.42.55:5140
+http://171.213.147.174:8188/udp/239.93.42.55:5140
 #EXTINF:-1 group-title="未分类",天元围棋
 http://171.213.208.110:4022/udp/239.93.42.55:5140
 #EXTINF:-1 group-title="未分类",天元围棋
@@ -24725,6 +24919,8 @@ http://183.164.55.123:5000/rtp/238.1.78.28:6152
 http://124.112.240.242:4022/rtp/238.1.78.28:6152
 #EXTINF:-1 group-title="未分类",桐城综合
 http://117.57.33.101:4022/rtp/238.1.78.28:6152
+#EXTINF:-1 group-title="未分类",桐城综合
+http://183.164.55.125:5000/rtp/238.1.78.28:6152
 #EXTINF:-1 group-title="未分类",桐城综合
 http://nicolethree.top:8188/rtp/238.1.78.28:6152
 #EXTINF:-1 group-title="未分类",桐城综合
@@ -24788,6 +24984,8 @@ http://124.112.240.242:4022/rtp/238.1.79.45:4472
 #EXTINF:-1 group-title="未分类",屯溪融媒
 http://117.57.33.101:4022/rtp/238.1.79.45:4472
 #EXTINF:-1 group-title="未分类",屯溪融媒
+http://183.164.55.125:5000/rtp/238.1.79.45:4472
+#EXTINF:-1 group-title="未分类",屯溪融媒
 http://nicolethree.top:8188/rtp/238.1.79.45:4472
 #EXTINF:-1 group-title="未分类",屯溪融媒
 http://www.191919.xyz:8888/rtp/238.1.79.45:4472
@@ -24815,6 +25013,8 @@ http://183.164.55.123:5000/rtp/238.1.78.187:7368
 http://124.112.240.242:4022/rtp/238.1.78.187:7368
 #EXTINF:-1 group-title="未分类",湾沚综合
 http://117.57.33.101:4022/rtp/238.1.78.187:7368
+#EXTINF:-1 group-title="未分类",湾沚综合
+http://183.164.55.125:5000/rtp/238.1.78.187:7368
 #EXTINF:-1 group-title="未分类",湾沚综合
 http://nicolethree.top:8188/rtp/238.1.78.187:7368
 #EXTINF:-1 group-title="未分类",湾沚综合
@@ -24902,11 +25102,11 @@ http://220.169.100.41:10087/udp/239.76.255.46:9000
 #EXTINF:-1 group-title="未分类",未知
 http://220.169.109.72:802/udp/239.76.255.46:9000
 #EXTINF:-1 group-title="未分类",未知
+http://0000505.xyz:8888/udp/239.76.255.46:9000
+#EXTINF:-1 group-title="未分类",未知
 http://58.46.29.80:8188/udp/239.76.255.46:9000
 #EXTINF:-1 group-title="未分类",未知
 http://www.zlizi.cn:4023/udp/239.76.255.46:9000
-#EXTINF:-1 group-title="未分类",未知
-http://36.49.50.4:8800/rtp/239.37.0.165:5540
 #EXTINF:-1 group-title="未分类",未知TV
 http://36.49.50.4:8800/rtp/239.37.0.171:5540
 #EXTINF:-1 group-title="未分类",未知地方综合
@@ -24962,11 +25162,15 @@ http://220.169.100.41:10087/udp/239.76.248.27:1234
 #EXTINF:-1 group-title="未分类",未知新闻综合
 http://220.169.109.72:802/udp/239.76.248.27:1234
 #EXTINF:-1 group-title="未分类",未知新闻综合
+http://0000505.xyz:8888/udp/239.76.248.27:1234
+#EXTINF:-1 group-title="未分类",未知新闻综合
 http://58.46.29.80:8188/udp/239.76.248.27:1234
 #EXTINF:-1 group-title="未分类",未知新闻综合
 http://www.zlizi.cn:4023/udp/239.76.248.27:1234
 #EXTINF:-1 group-title="未分类",未知新闻综合
 http://118.248.156.76:8889/udp/239.76.248.27:1234
+#EXTINF:-1 group-title="未分类",未知新闻综合
+http://118.251.19.58:8188/udp/239.76.248.27:1234
 #EXTINF:-1 group-title="未分类",未知综合
 http://36.49.50.4:8800/rtp/239.37.0.172:5540
 #EXTINF:-1 group-title="未分类",伪装者
@@ -25032,6 +25236,8 @@ http://124.112.240.242:4022/rtp/238.1.78.197:7448
 #EXTINF:-1 group-title="未分类",涡阳新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.197:7448
 #EXTINF:-1 group-title="未分类",涡阳新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.197:7448
+#EXTINF:-1 group-title="未分类",涡阳新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.197:7448
 #EXTINF:-1 group-title="未分类",涡阳新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.197:7448
@@ -25092,9 +25298,9 @@ http://220.169.109.72:802/udp/239.76.255.29:9000
 #EXTINF:-1 group-title="未分类",武冈综合
 http://220.169.109.72:802/udp/239.76.248.29:1234
 #EXTINF:-1 group-title="未分类",武冈综合
-http://58.46.29.80:8188/udp/239.76.255.29:9000
+http://0000505.xyz:8888/udp/239.76.255.29:9000
 #EXTINF:-1 group-title="未分类",武冈综合
-http://58.46.29.80:8188/udp/239.76.248.29:1234
+http://0000505.xyz:8888/udp/239.76.248.29:1234
 #EXTINF:-1 group-title="未分类",武工队传�?
 https://live.metshop.top/yy/1354790484
 #EXTINF:-1 group-title="未分类",五号特工�?
@@ -25107,6 +25313,8 @@ http://183.164.55.123:5000/rtp/238.1.79.52:4528
 http://124.112.240.242:4022/rtp/238.1.79.52:4528
 #EXTINF:-1 group-title="未分类",五河新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.52:4528
+#EXTINF:-1 group-title="未分类",五河新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.52:4528
 #EXTINF:-1 group-title="未分类",五河新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.52:4528
 #EXTINF:-1 group-title="未分类",五河新闻综合
@@ -25201,6 +25409,8 @@ http://183.164.55.123:5000/rtp/238.1.78.188:7376
 http://124.112.240.242:4022/rtp/238.1.78.188:7376
 #EXTINF:-1 group-title="未分类",无为新闻
 http://117.57.33.101:4022/rtp/238.1.78.188:7376
+#EXTINF:-1 group-title="未分类",无为新闻
+http://183.164.55.125:5000/rtp/238.1.78.188:7376
 #EXTINF:-1 group-title="未分类",无为新闻
 http://nicolethree.top:8188/rtp/238.1.78.188:7376
 #EXTINF:-1 group-title="未分类",无为新闻
@@ -25346,9 +25556,9 @@ http://220.169.100.41:10087/rtp/239.69.1.143:10494
 #EXTINF:-1 group-title="未分类",先锋乒羽SD
 http://220.169.109.72:802/rtp/239.69.1.143:10494
 #EXTINF:-1 group-title="未分类",先锋乒羽SD
-http://58.46.29.80:8188/rtp/239.69.1.143:10494
+http://0000505.xyz:8888/rtp/239.69.1.143:10494
 #EXTINF:-1 group-title="未分类",先锋乒羽SD
-http://www.zlizi.cn:4023/rtp/239.69.1.143:10494
+http://58.46.29.80:8188/rtp/239.69.1.143:10494
 #EXTINF:-1 group-title="未分类",先锋羽乒
 http://1.94.31.214/live/live9/channel/js/k-web/PLTV/ku9/js/hn.js?id=xfpy
 #EXTINF:-1 group-title="未分类",仙剑奇侠传剧
@@ -25404,9 +25614,9 @@ http://220.169.109.72:802/udp/239.76.252.209:9000
 #EXTINF:-1 group-title="未分类",湘西文化旅游
 http://220.169.109.72:802/udp/239.76.245.209:1234
 #EXTINF:-1 group-title="未分类",湘西文化旅游
-http://58.46.29.80:8188/udp/239.76.252.209:9000
+http://0000505.xyz:8888/udp/239.76.252.209:9000
 #EXTINF:-1 group-title="未分类",湘西文化旅游
-http://58.46.29.80:8188/udp/239.76.245.209:1234
+http://0000505.xyz:8888/udp/239.76.245.209:1234
 #EXTINF:-1 group-title="未分类",湘西新闻综合
 http://175.8.129.103:4000/udp/239.76.252.208:9000
 #EXTINF:-1 group-title="未分类",湘西新闻综合
@@ -25420,9 +25630,9 @@ http://220.169.109.72:802/udp/239.76.252.208:9000
 #EXTINF:-1 group-title="未分类",湘西新闻综合
 http://220.169.109.72:802/udp/239.76.245.208:1234
 #EXTINF:-1 group-title="未分类",湘西新闻综合
-http://58.46.29.80:8188/udp/239.76.252.208:9000
+http://0000505.xyz:8888/udp/239.76.252.208:9000
 #EXTINF:-1 group-title="未分类",湘西新闻综合
-http://58.46.29.80:8188/udp/239.76.245.208:1234
+http://0000505.xyz:8888/udp/239.76.245.208:1234
 #EXTINF:-1 group-title="未分类",笑傲江湖
 https://live.metshop.top/huya/23865142
 #EXTINF:-1 group-title="未分类",笑傲江湖
@@ -25447,6 +25657,8 @@ http://183.164.55.123:5000/rtp/238.1.79.46:4480
 http://124.112.240.242:4022/rtp/238.1.79.46:4480
 #EXTINF:-1 group-title="未分类",萧县新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.46:4480
+#EXTINF:-1 group-title="未分类",萧县新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.46:4480
 #EXTINF:-1 group-title="未分类",萧县新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.46:4480
 #EXTINF:-1 group-title="未分类",萧县新闻综合
@@ -25481,14 +25693,14 @@ http://tvpull.dxhmt.cn:9081/tv/11729-1.m3u8?zhend
 http://180.213.170.24:8188/rtp/239.5.0.109:5000
 #EXTINF:-1 group-title="未分类",新动漫
 http://116.9.7.155:4000/udp/239.81.0.235:4056
-#EXTINF:-1 group-title="未分类",新动漫
-http://106.59.3.189:55555/rtp/239.200.201.32:4120
 #EXTINF:-1 group-title="未分类",新动漫SD
 http://175.8.129.103:4000/rtp/239.69.1.187:10764
 #EXTINF:-1 group-title="未分类",新动漫SD
 http://220.169.100.41:10087/rtp/239.69.1.187:10764
 #EXTINF:-1 group-title="未分类",新动漫SD
 http://220.169.109.72:802/rtp/239.69.1.187:10764
+#EXTINF:-1 group-title="未分类",新动漫SD
+http://0000505.xyz:8888/rtp/239.69.1.187:10764
 #EXTINF:-1 group-title="未分类",新动漫SD
 http://58.46.29.80:8188/rtp/239.69.1.187:10764
 #EXTINF:-1 group-title="未分类",新动漫SD
@@ -25506,9 +25718,9 @@ http://220.169.109.72:802/udp/239.76.255.31:9000
 #EXTINF:-1 group-title="未分类",新化
 http://220.169.109.72:802/udp/239.76.248.31:1234
 #EXTINF:-1 group-title="未分类",新化
-http://58.46.29.80:8188/udp/239.76.255.31:9000
+http://0000505.xyz:8888/udp/239.76.255.31:9000
 #EXTINF:-1 group-title="未分类",新化
-http://58.46.29.80:8188/udp/239.76.248.31:1234
+http://0000505.xyz:8888/udp/239.76.248.31:1234
 #EXTINF:-1 group-title="未分类",心灵音乐馆
 http://play-radio-stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
 #EXTINF:-1 group-title="未分类",新密综合
@@ -25546,9 +25758,9 @@ http://220.169.109.72:802/udp/239.76.255.44:9000
 #EXTINF:-1 group-title="未分类",新田综合
 http://220.169.109.72:802/udp/239.76.248.44:1234
 #EXTINF:-1 group-title="未分类",新田综合
-http://58.46.29.80:8188/udp/239.76.255.44:9000
+http://0000505.xyz:8888/udp/239.76.255.44:9000
 #EXTINF:-1 group-title="未分类",新田综合
-http://58.46.29.80:8188/udp/239.76.248.44:1234
+http://0000505.xyz:8888/udp/239.76.248.44:1234
 #EXTINF:-1 group-title="未分类",新闻移动
 http://39.165.39.49:19901/tsfile/live/1112_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="未分类",新闻综合
@@ -25708,7 +25920,7 @@ http://home.zgnc.fun:8821/rtp/239.3.1.66:8068
 #EXTINF:-1 group-title="未分类",熊猫
 http://happy2015.synology.me:4000/rtp/239.3.1.66:8068
 #EXTINF:-1 group-title="未分类",熊猫
-http://wuyanjiang.cn:8012/rtp/239.3.1.66:8068
+http://rt.tunan.tech:7070/rtp/239.3.1.66:8068
 #EXTINF:-1 group-title="未分类",雄县
 http://emby.xlangnan.cn:8189/rtp/239.254.201.94:6254
 #EXTINF:-1 group-title="未分类",雄县
@@ -25732,6 +25944,8 @@ http://124.112.240.242:4022/rtp/238.1.79.20:4272
 #EXTINF:-1 group-title="未分类",休宁新闻综合
 http://117.57.33.101:4022/rtp/238.1.79.20:4272
 #EXTINF:-1 group-title="未分类",休宁新闻综合
+http://183.164.55.125:5000/rtp/238.1.79.20:4272
+#EXTINF:-1 group-title="未分类",休宁新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.20:4272
 #EXTINF:-1 group-title="未分类",休宁新闻综合
 http://www.191919.xyz:8888/rtp/238.1.79.20:4272
@@ -25752,9 +25966,9 @@ http://220.169.109.72:802/udp/239.76.255.25:9000
 #EXTINF:-1 group-title="未分类",溆浦综合
 http://220.169.109.72:802/udp/239.76.248.25:1234
 #EXTINF:-1 group-title="未分类",溆浦综合
-http://58.46.29.80:8188/udp/239.76.255.25:9000
+http://0000505.xyz:8888/udp/239.76.255.25:9000
 #EXTINF:-1 group-title="未分类",溆浦综合
-http://58.46.29.80:8188/udp/239.76.248.25:1234
+http://0000505.xyz:8888/udp/239.76.248.25:1234
 #EXTINF:-1 group-title="未分类",徐水
 http://emby.xlangnan.cn:8189/rtp/239.254.201.147:6260
 #EXTINF:-1 group-title="未分类",徐水
@@ -25818,9 +26032,9 @@ http://line1.huase.ltd:8888/udp/239.77.1.122:5146
 #EXTINF:-1 group-title="未分类",学而思网校
 http://www.tyio.cc:8188/udp/239.77.1.122:5146
 #EXTINF:-1 group-title="未分类",学而思网校
-http://liqn.mycloudnas.com:8188/udp/239.77.1.122:5146
+http://www.hongzhijiaoyu.net:8188/udp/239.77.1.122:5146
 #EXTINF:-1 group-title="未分类",学而思网校
-http://nas.xxika.net:8188/udp/239.77.1.122:5146
+http://liqn.mycloudnas.com:8188/udp/239.77.1.122:5146
 #EXTINF:-1 group-title="未分类",血色浪�?
 https://live.metshop.top/yy/1354926676
 #EXTINF:-1 group-title="未分类",雪中悍刀�?
@@ -25972,6 +26186,8 @@ http://124.112.240.242:4022/rtp/238.1.78.211:7560
 #EXTINF:-1 group-title="未分类",义安新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.211:7560
 #EXTINF:-1 group-title="未分类",义安新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.211:7560
+#EXTINF:-1 group-title="未分类",义安新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.211:7560
 #EXTINF:-1 group-title="未分类",义安新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.211:7560
@@ -26030,6 +26246,8 @@ http://124.112.240.242:4022/rtp/238.1.78.149:7064
 #EXTINF:-1 group-title="未分类",黟县新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.149:7064
 #EXTINF:-1 group-title="未分类",黟县新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.149:7064
+#EXTINF:-1 group-title="未分类",黟县新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.149:7064
 #EXTINF:-1 group-title="未分类",黟县新闻综合
 http://www.191919.xyz:8888/rtp/238.1.78.149:7064
@@ -26081,6 +26299,8 @@ http://183.164.55.123:5000/rtp/238.1.78.194:7424
 http://124.112.240.242:4022/rtp/238.1.78.194:7424
 #EXTINF:-1 group-title="未分类",颍上新闻综合
 http://117.57.33.101:4022/rtp/238.1.78.194:7424
+#EXTINF:-1 group-title="未分类",颍上新闻综合
+http://183.164.55.125:5000/rtp/238.1.78.194:7424
 #EXTINF:-1 group-title="未分类",颍上新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.194:7424
 #EXTINF:-1 group-title="未分类",颍上新闻综合
@@ -26331,6 +26551,8 @@ http://183.164.55.123:5000/rtp/238.1.78.182:7328
 http://124.112.240.242:4022/rtp/238.1.78.182:7328
 #EXTINF:-1 group-title="未分类",长丰
 http://117.57.33.101:4022/rtp/238.1.78.182:7328
+#EXTINF:-1 group-title="未分类",长丰
+http://183.164.55.125:5000/rtp/238.1.78.182:7328
 #EXTINF:-1 group-title="未分类",长丰
 http://nicolethree.top:8188/rtp/238.1.78.182:7328
 #EXTINF:-1 group-title="未分类",长丰
@@ -26592,15 +26814,19 @@ http://220.169.109.72:802/udp/239.76.255.43:9000
 #EXTINF:-1 group-title="未分类",中方
 http://220.169.109.72:802/udp/239.76.248.43:1234
 #EXTINF:-1 group-title="未分类",中方
-http://58.46.29.80:8188/udp/239.76.255.43:9000
+http://0000505.xyz:8888/udp/239.76.255.43:9000
 #EXTINF:-1 group-title="未分类",中方
-http://58.46.29.80:8188/udp/239.76.248.43:1234
+http://0000505.xyz:8888/udp/239.76.248.43:1234
 #EXTINF:-1 group-title="未分类",中广流行
 http://n14.rcs.revma.com/aw9uqyxy2tzuv
 #EXTINF:-1 group-title="未分类",重广融媒
 http://msen.site:8000/rtp/235.254.196.218:1146
 #EXTINF:-1 group-title="未分类",重广融媒
+http://17782331118.top:8188/rtp/235.254.196.218:1146
+#EXTINF:-1 group-title="未分类",重广融媒
 http://www.wpfhome.cn:5555/rtp/235.254.196.218:1146
+#EXTINF:-1 group-title="未分类",重广融媒
+http://2.wyb.cq.cn:8181/rtp/235.254.196.218:1146
 #EXTINF:-1 group-title="未分类",重广融媒
 http://113.251.74.107:8012/rtp/235.254.196.218:1146
 #EXTINF:-1 group-title="未分类",中广新闻
@@ -26654,6 +26880,8 @@ http://124.112.240.242:4022/rtp/238.1.79.39:4424
 #EXTINF:-1 group-title="未分类",中甲联赛
 http://117.57.33.101:4022/rtp/238.1.79.39:4424
 #EXTINF:-1 group-title="未分类",中甲联赛
+http://183.164.55.125:5000/rtp/238.1.79.39:4424
+#EXTINF:-1 group-title="未分类",中甲联赛
 http://nicolethree.top:8188/rtp/238.1.79.39:4424
 #EXTINF:-1 group-title="未分类",中甲联赛
 http://www.191919.xyz:8888/rtp/238.1.79.39:4424
@@ -26663,8 +26891,6 @@ https://vd3.bdstatic.com/mda-jk1hupziz0524rq1/mda-jk1hupziz0524rq1.mp4
 https://live.metshop.top/yy/1382736839
 #EXTINF:-1 group-title="未分类",中录动漫4K
 http://171.213.147.174:8188/udp/239.93.1.188:5140
-#EXTINF:-1 group-title="未分类",中录动漫4K
-http://171.213.151.35:8188/udp/239.93.1.188:5140
 #EXTINF:-1 group-title="未分类",中录动漫4K
 http://171.213.208.110:4022/udp/239.93.1.188:5140
 #EXTINF:-1 group-title="未分类",中录动漫4K
@@ -26821,6 +27047,8 @@ http://183.164.55.123:5000/rtp/238.1.78.210:7552
 http://124.112.240.242:4022/rtp/238.1.78.210:7552
 #EXTINF:-1 group-title="未分类",枞阳
 http://117.57.33.101:4022/rtp/238.1.78.210:7552
+#EXTINF:-1 group-title="未分类",枞阳
+http://183.164.55.125:5000/rtp/238.1.78.210:7552
 #EXTINF:-1 group-title="未分类",枞阳
 http://nicolethree.top:8188/rtp/238.1.78.210:7552
 #EXTINF:-1 group-title="未分类",枞阳
