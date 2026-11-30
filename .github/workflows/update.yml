@@ -1,7 +1,7 @@
 name: Update IPTV
 on:
   schedule:
-    - cron: '18 18 * * *'   # UTC 18:18 = 北京时间 02:18
+    - cron: '18 18 * * 0,4'   # UTC 18:18 = 北京时间 02:18
   workflow_dispatch:
 permissions:
   contents: write
