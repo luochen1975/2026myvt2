@@ -1,21 +1,15 @@
-https://ghfast.top/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪优质央视.txt
-https://ghfast.top/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪台湾台.txt
-https://ghfast.top/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪优质央视.txt
-https://wp.kayyw.com/f/XmVeTZ/zb2026.txt
-https://ghfast.top/https://raw.githubusercontent.com/Wind5170/IPTV/refs/heads/main/output/zubo_all.txt
-https://ghfast.top/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt
+# 一个文件两段：
+#   #@group github —— GitHub 端 scripts/update_iptv.py 读这段（订阅源，m3u / m3u8 / txt 都行）
+#   #@group router —— 路由器端 iptv_speedtest_final_v10.sh 读这段（只放 GitHub 产出的 iptv.txt）
+# 没有分段标记时，整份都当 github 段，旧写法照样能用。
 
+#@group github
+https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪港澳台.txt
+https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪台湾台.txt
+https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪优质央视.txt
+https://wp.kayyw.com/f/MbVmc6/zb2026.txt
+https://raw.githubusercontent.com/Wind5170/IPTV/refs/heads/main/output/zubo_all.txt
+https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt
 
-
-
-
-
-
-
-
-
-
-
-
-
-# 支持 m3u / m3u8 / txt（频道名,url 格式）
+#@group router
+https://cdn.jsdelivr.net/gh/luochen1975/2026myvt2@main/output/iptv.txt
