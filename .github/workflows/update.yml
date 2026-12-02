@@ -1,0 +1,47 @@
+name: Update IPTV
+
+permissions:
+  contents: write
+
+on:
+  schedule:
+    # UTC 周日/周三 17:22 = 北京周一/周四 01:22
+    - cron: '22 17 * * 0,3'
+  workflow_dispatch:
+
+concurrency:
+  group: iptv
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # GITHUB_ACTIONS=true → 自动 skip 测速，只做合并、去重、出菜单
+      - name: Run update
+        run: python scripts/iptv_menu.py
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --cached --quiet; then
+            echo "无变化"
+          else
+            git commit -m "chore: update iptv $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
