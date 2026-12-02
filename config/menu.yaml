@@ -1,0 +1,87 @@
+# ============================================================
+# 两级菜单模板（改这个文件即可调整菜单，不用动 iptv_menu.py）
+# ------------------------------------------------------------
+# prefix       一级菜单名统一前缀，不想带 ❤️ 就写 ""
+# symbols      二级菜单前缀，按顺序循环交替
+# symbol_scope per_menu=每个一级内从第一个符号重开；
+#              global=全文连续交替
+# fallback     没被任何一级接住的频道归到这里的一级
+# menus        一级菜单列表：顺序即生成顺序，也是归属匹配的优先级
+#
+# 每个一级可用的字段：
+#   group       group 以此开头/等于它就归本一级（"地方>" 这类是前缀匹配）
+#   name_any    台名包含这些词就归本一级（group 匹配不到时兜底）
+#   mode        flat=一级内直接排频道
+#               region=按 地方>X / 地方2>X县市区 生成二级，县市区一律并入省
+#               pick=把 其他>X 的 X 当二级
+#   sort        cctv=CCTV 按台号 1-17，其余拼音
+#   sub_order   pick 模式下二级的固定顺序
+#   last        pick/region 模式的兜底二级，永远排最后
+# ============================================================
+prefix: ❤️
+symbols:
+- ☘️
+- 🐎
+symbol_scope: per_menu
+fallback: 其他
+menus:
+- name: 精彩
+  group:
+  - 精彩
+  mode: flat
+- name: 央视
+  group:
+  - 央视
+  name_any:
+  - CCTV
+  - 央视
+  - CGTN
+  - 中央电视
+  mode: flat
+  sort: cctv
+- name: 卫视
+  group:
+  - 卫视
+  name_any:
+  - 卫视
+  mode: flat
+- name: 港澳台
+  group:
+  - 港澳台
+  name_any:
+  - 香港
+  - 澳门
+  - 台湾
+  - 港台
+  - 凤凰
+  - 翡翠
+  - TVB
+  - 中天
+  - 东森
+  - 三立
+  - 民视
+  - 台视
+  - 华视
+  - 中视
+  - ViuTV
+  mode: flat
+- name: 地方
+  group:
+  - 地方>
+  - 地方2>
+  mode: region
+  last: 未分类
+- name: NewTviHOT
+  group:
+  - NewTviHOT
+  - 其他>NewTviHOT
+  mode: flat
+- name: 其他
+  group:
+  - 其他
+  mode: pick
+  sub_order:
+  - 直播
+  - 音乐
+  - 广播
+  last: 未分类
