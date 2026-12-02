@@ -21,6 +21,7 @@
 """
 import asyncio
 import copy
+import importlib
 import os
 import platform
 import random
@@ -38,6 +39,98 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 def _die(msg, code=1):
     print("\n[FATAL] " + msg, file=sys.stderr)
     sys.exit(code)
+
+
+# ====================== 依赖自举 ======================
+# (模块名, opkg 包名, pip 包名, 是否必需)
+DEPS = [
+    ("aiohttp", "python3-aiohttp", "aiohttp>=3.9.0", True),
+    ("yaml", "python3-yaml", "PyYAML>=6.0", True),
+    ("pypinyin", "python3-pypinyin", "pypinyin>=0.49.0", False),
+]
+
+
+def env_hint():
+    """轻量环境判断，供依赖安装选择安装路径（正式判断见 detect_environment）。"""
+    if os.getenv("GITHUB_ACTIONS") == "true":
+        return "github"
+    if Path("/etc/openwrt_release").exists():
+        return "router"
+    uname_info = (platform.uname().release + " " + platform.uname().version).lower()
+    if any(x in uname_info for x in ["openwrt", "istoreos", "immortalwrt", "lede", "pandora"]):
+        return "router"
+    return "pc"
+
+
+def _run_cmd(cmd, timeout=180):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        out = ((r.stdout or "") + (r.stderr or "")).strip()
+        return r.returncode == 0, out[-500:]
+    except Exception as e:
+        return False, "%s: %s" % (type(e).__name__, e)
+
+
+def _has_module(name):
+    try:
+        importlib.invalidate_caches()
+        importlib.import_module(name)
+        return True
+    except Exception:
+        return False
+
+
+def _pip_install(spec):
+    base = [sys.executable, "-m", "pip", "install", "--quiet", "--disable-pip-version-check"]
+    msg = ""
+    for extra in ([], ["--user"], ["--break-system-packages"]):
+        ok, msg = _run_cmd(base + extra + [spec], timeout=240)
+        if ok:
+            return True, msg
+    ok, msg = _run_cmd(["pip3", "install", "--quiet", spec], timeout=240)
+    return ok, msg
+
+
+def _opkg_install(pkg):
+    _run_cmd(["opkg", "update"], timeout=120)
+    return _run_cmd(["opkg", "install", pkg], timeout=180)
+
+
+def _install_dep(mod, opkg_pkg, pip_spec):
+    env = env_hint()
+    print("[DEPS] 缺少 %s（环境 %s），开始自动安装..." % (mod, env))
+    if env == "router":
+        ok, _msg = _opkg_install(opkg_pkg)
+        if ok and _has_module(mod):
+            print("[DEPS] opkg 安装成功: %s" % opkg_pkg)
+            return True
+        print("[DEPS] opkg 未成功，改用 pip")
+    ok, msg = _pip_install(pip_spec)
+    if ok and _has_module(mod):
+        print("[DEPS] pip 安装成功: %s" % pip_spec)
+        return True
+    print("[DEPS] 自动安装 %s 失败: %s" % (mod, msg))
+    return False
+
+
+def bootstrap_deps():
+    env = env_hint()
+    for mod, opkg_pkg, pip_spec, required in DEPS:
+        if _has_module(mod):
+            continue
+        if _install_dep(mod, opkg_pkg, pip_spec):
+            continue
+        if required:
+            hint = {
+                "github": "pip install -r requirements.txt",
+                "router": "opkg install %s" % opkg_pkg,
+                "pc": "pip install %s" % pip_spec,
+            }.get(env, "pip install %s" % pip_spec)
+            _die("缺少必需依赖 %s 且自动安装失败。\n手动执行：%s" % (mod, hint))
+        print("[DEPS] 可选依赖 %s 未安装，排序退化为字符序（不影响生成）" % mod)
+
+
+bootstrap_deps()
 
 
 try:
@@ -316,10 +409,58 @@ def classify_geo_channel(channel_name: str) -> str:
     return "地方>%s" % short
 
 
+def load_geo_overrides():
+    """把 config/geo.yaml 叠加到内置地理表上：provinces 覆盖/新增，remove 删省，
+    county_mark 整体替换。文件不存在就纯用内置表。"""
+    if not GEO_FILE.exists():
+        return 0
+    try:
+        with open(GEO_FILE, encoding="utf-8", errors="ignore") as f:
+            data = yaml.safe_load(f) or {}
+    except Exception as e:
+        print("[WARN] 解析 %s 失败，地理表按内置值：%s" % (GEO_FILE, e))
+        return 0
+    if not isinstance(data, dict):
+        print("[WARN] %s 顶层应为字典，忽略" % GEO_FILE)
+        return 0
+
+    changed = 0
+    provs = data.get("provinces") or {}
+    if isinstance(provs, dict):
+        for prov, info in provs.items():
+            if not isinstance(info, dict):
+                continue
+            prov = str(prov).strip()
+            if not prov:
+                continue
+            GEO_PROV_CITY[prov] = {
+                "alias": [str(x) for x in (info.get("alias") or []) if str(x).strip()],
+                "city_alias": [str(x) for x in (info.get("city_alias") or []) if str(x).strip()],
+            }
+            changed += 1
+
+    for prov in (data.get("remove") or []):
+        if GEO_PROV_CITY.pop(str(prov).strip(), None) is not None:
+            changed += 1
+
+    marks = data.get("county_mark")
+    if isinstance(marks, list) and any(str(x).strip() for x in marks):
+        global COUNTY_MARK
+        COUNTY_MARK = tuple(str(x).strip() for x in marks if str(x).strip())
+        changed += 1
+
+    return changed
+
+
 def init_geo_auto_group(debug=False) -> bool:
     global geo_debug
     geo_debug = debug
-    print("[GEO-INFO] 使用内置关键词地理分组，无需下载外部 json")
+    n = load_geo_overrides()
+    if n:
+        print("[GEO-INFO] 内置关键词地理分组 + %s 覆盖 %d 项（共 %d 个省）"
+              % (GEO_FILE.name, n, len(GEO_PROV_CITY)))
+    else:
+        print("[GEO-INFO] 使用内置关键词地理分组（共 %d 个省），无外部覆盖" % len(GEO_PROV_CITY))
     return True
 
 
@@ -664,7 +805,38 @@ OUTPUT_DIR = ROOT / "output"
 SOURCES_FILE = CONFIG_DIR / "sources.txt"
 RULES_FILE = CONFIG_DIR / "rules.yaml"
 BLACKLIST_FILE = CONFIG_DIR / "blacklist.txt"
+WHITELIST_FILE = CONFIG_DIR / "keywords.txt"
+GEO_FILE = CONFIG_DIR / "geo.yaml"
 MENU_FILE = CONFIG_DIR / "menu.yaml"
+
+
+SECTION_RE = re.compile(r"^#\s*@group\s+([A-Za-z0-9_-]+)", re.I)
+
+
+def load_sources(path, section="github"):
+    """sources.txt 可分成两段：#@group github（订阅源）与 #@group router（GitHub 产出）。
+
+    没有分段标记时整份都算 github 段，旧文件不用改。
+    """
+    if not path.exists():
+        return []
+    sections = {}
+    cur = None
+    for raw in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = raw.strip()
+        m = SECTION_RE.match(s)
+        if m:
+            cur = m.group(1).lower()
+            sections.setdefault(cur, [])
+            continue
+        if not s or s.startswith("#"):
+            continue
+        sections.setdefault(cur or "_default", []).append(s)
+    if not sections:
+        return []
+    if all(k == "_default" for k in sections):
+        return sections["_default"]
+    return sections.get(section, [])
 
 
 def load_list(path):
@@ -733,12 +905,12 @@ ENV_DEFAULTS = {
         "keep_skip_speed": 8, "auto_geo_group": False, "debug_geo": False,
     },
     "router": {
-        "mode": "skip", "concurrency": 6, "timeout": 8, "enable_ffprobe": False,
+        "mode": "smart", "concurrency": 6, "timeout": 8, "enable_ffprobe": False,
         "request_delay": 0.25, "keep_unicast": 5, "keep_multicast": 3,
         "keep_skip_speed": 8, "auto_geo_group": False, "debug_geo": False,
     },
     "pc": {
-        "mode": "skip", "concurrency": 16, "timeout": 6, "enable_ffprobe": True,
+        "mode": "smart", "concurrency": 16, "timeout": 6, "enable_ffprobe": True,
         "request_delay": 0.1, "keep_unicast": 6, "keep_multicast": 4,
         "keep_skip_speed": 8, "auto_geo_group": False, "debug_geo": False,
     },
@@ -875,18 +1047,26 @@ def combine_menu(l1, l2):
     return a + ">" + b
 
 
-def filter_by_blacklist(channels, blacklist):
+def _hit_any(text, words):
+    if not words:
+        return False
+    low = str(text).lower()
+    return any(str(w).lower() in low for w in words if str(w).strip())
+
+
+def filter_by_blacklist(channels, blacklist, whitelist=None):
+    """黑名单优先剔除；白名单命中的频道豁免（白名单只做保护，从不用于"只保留"）。"""
     if not blacklist:
         return channels
     result = []
     for ch in channels:
-        text = (ch["name"] + " " + ch["url"]).lower()
-        if not any(bl.lower() in text for bl in blacklist):
+        text = ch["name"] + " " + ch["url"]
+        if _hit_any(text, whitelist) or not _hit_any(text, blacklist):
             result.append(ch)
     return result
 
 
-def apply_rules(channels, rules):
+def apply_rules(channels, rules, whitelist=None):
     result = []
     for ch in channels:
         name = ch["name"]
@@ -895,6 +1075,9 @@ def apply_rules(channels, rules):
             if not rule["pattern"].search(name):
                 continue
             if rule.get("action") == "reject":
+                if _hit_any(name, whitelist):
+                    # 白名单命中：不执行 reject，继续看后面的重命名/分组规则
+                    continue
                 matched = True
                 break
             rep = rule.get("replace")
@@ -1625,6 +1808,7 @@ async def main():
     load_menu()
     rules, user_settings = load_rules()
     blacklist = load_list(BLACKLIST_FILE)
+    whitelist = load_list(WHITELIST_FILE)
     conf = get_runtime_config(user_settings)
     geo_enabled = bool(conf.get("auto_geo_group", False))
     geo_debug_flag = bool(conf.get("debug_geo", False))
@@ -1632,20 +1816,20 @@ async def main():
         init_geo_auto_group(debug=geo_debug_flag)
 
     print("\n=== 拉取源 ===")
-    urls = load_list(SOURCES_FILE)
+    urls = load_sources(SOURCES_FILE, "github")
     if not urls:
-        _die("%s 为空或不存在" % SOURCES_FILE)
+        _die("%s 的 #@group github 段为空或文件不存在" % SOURCES_FILE)
     all_channels = await fetch_sources(urls, conf)
     print("原始总计: %d" % len(all_channels))
     if not all_channels:
         _die("一条源都没拉到")
 
     print("\n=== 黑名单剔除 ===")
-    all_channels = filter_by_blacklist(all_channels, blacklist)
+    all_channels = filter_by_blacklist(all_channels, blacklist, whitelist)
     print("黑名单后: %d" % len(all_channels))
 
     print("\n=== 应用重命名/分组规则 ===")
-    all_channels = apply_rules(all_channels, rules)
+    all_channels = apply_rules(all_channels, rules, whitelist)
 
     print("\n=== 执行地理分组 ===")
     apply_auto_geo_group(all_channels, geo_enabled)
@@ -1714,10 +1898,8 @@ async def main():
     except OSError as e:
         _die("输出目录不可写: %s" % e)
 
-    if conf["mode"] == "skip":
-        m3u_path, txt_path = OUTPUT_DIR / "iptv.m3u", OUTPUT_DIR / "iptv.txt"
-    else:
-        m3u_path, txt_path = OUTPUT_DIR / "移动iptv.m3u", OUTPUT_DIR / "移动iptv.txt"
+    # GitHub 端固定产出 iptv.*；路由器端的 iptv_fast.* 由 router_run.sh 的测速脚本生成
+    m3u_path, txt_path = OUTPUT_DIR / "iptv.m3u", OUTPUT_DIR / "iptv.txt"
     report_path = OUTPUT_DIR / "仅代理可用.txt"
     if sample_mode:
         m3u_path = m3u_path.with_name(m3u_path.stem + "_抽样" + m3u_path.suffix)
