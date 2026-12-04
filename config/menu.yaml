@@ -6,6 +6,8 @@
 # symbol_scope per_menu=每个一级内从第一个符号重开；
 #              global=全文连续交替
 # fallback     没被任何一级接住的频道归到这里的一级
+# flat_l2      true=没有二级的一级菜单（flat）在 txt 里补一条同名二级，
+#              避免播放器不显示该分组；某个一级想单独关掉就写 flat_l2: false
 # menus        一级菜单列表：顺序即生成顺序，也是归属匹配的优先级
 #
 # 每个一级可用的字段：
@@ -22,8 +24,9 @@ prefix: ❤️
 symbols:
 - ☘️
 - 🐎
-symbol_scope: per_menu
+symbol_scope: global
 fallback: 其他
+flat_l2: true
 menus:
 - name: 精彩
   group:
