@@ -1,0 +1,15 @@
+# 路由器端私有配置：含推送 token，绝对不能进仓库
+publish.conf
+publish.log
+
+# 路由器测速中间产物（GitHub 端只需要 output/iptv.txt 与 output/iptv.m3u）
+output/iptv_fast.m3u
+output/iptv_fast.txt
+output/speedtest_cache.tsv
+output/speedtest_raw.log
+output/router.log
+output/移动iptv.m3u
+output/移动iptv.txt
+
+__pycache__/
+*.pyc

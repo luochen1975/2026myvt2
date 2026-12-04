@@ -484,10 +484,22 @@ def apply_auto_geo_group(channels, enabled: bool):
 GROUP_L1 = "#group#"
 GROUP_L2 = "#genre#"
 SYM_RE = re.compile(r"[☘🍀🐎]\ufe0f?")
+# 源分组名前的装饰标记：❤️📺🔥⭐▶ 等 emoji/符号，整合前先剥掉
+MARK_RE = re.compile(
+    "[\u2190-\u21ff\u2300-\u23ff\u2600-\u27bf\u2b00-\u2bff"
+    "\U0001f000-\U0001faff\ufe0e\ufe0f\u200d]"
+)
 
 
 def strip_sym(text) -> str:
     return SYM_RE.sub("", str(text or "")).strip()
+
+
+def strip_marks(text) -> str:
+    """去掉分组名里的 ❤️📺 等装饰标记，只留文字与 > 层级。"""
+    s = MARK_RE.sub("", str(text or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
 
 
 def _menu_group(text) -> str:
@@ -505,6 +517,7 @@ DEFAULT_MENU = {
     "symbols": ["☘️", "🐎"],
     "symbol_scope": "per_menu",
     "fallback": "其他",
+    "flat_l2": True,
     "menus": [
         {"name": "精彩", "group": ["精彩"], "mode": "flat"},
         {"name": "央视", "group": ["央视"],
@@ -561,6 +574,7 @@ def load_menu():
         "symbols": [str(s) for s in (data.get("symbols") or ["☘️", "🐎"])],
         "symbol_scope": str(data.get("symbol_scope") or "per_menu").lower(),
         "fallback": str(data.get("fallback") or "其他"),
+        "flat_l2": bool(data.get("flat_l2", True)),
         "menus": menus,
     }
     print("[MENU] 一级顺序: %s" % " → ".join(MENU_CONF["prefix"] + str(m["name"]) for m in menus))
@@ -595,15 +609,20 @@ def menu_of(ch):
     mc = load_menu()
     prefix = mc["prefix"]
     g = str(ch.get("group", "")).strip()
+    raw_g = str(ch.get("origin_group", "") or g).strip()
     n = str(ch.get("name", ""))
     n_low = n.lower()
 
     # ① 已是成品层级（互转回读），直接拆，不再重映射
+    #    用原始分组判断：源里的 ❤️ 已被剥掉，只有回读自家产物时才带 prefix
     for m in mc["menus"]:
         full = prefix + str(m["name"])
-        if g == full or g.startswith(full + ">"):
-            l1, _, l2 = g.partition(">")
-            return l1.strip(), (strip_sym(l2).strip() or None)
+        if raw_g == full or raw_g.startswith(full + ">"):
+            l1, _, l2 = raw_g.partition(">")
+            sub = strip_marks(strip_sym(l2)).strip()
+            if sub and sub != strip_marks(strip_sym(l1)).strip():
+                return l1.strip(), sub
+            return l1.strip(), None
 
     # ② 先按 group 匹配（group 明确的优先，避免「广东卫视」被台名抢进卫视）
     for m in mc["menus"]:
@@ -705,8 +724,34 @@ def build_menu(channels):
                 sym = syms[counter % len(syms)]
                 counter += 1
             decorated.append((bare, sym + bare, chs))
+        # 只有一级、没有二级的菜单：补一条同名二级并带上轮换符号，
+        # 否则部分播放器（DIYP 类 txt）会整组不显示。
+        if not decorated and direct and _flat_l2_on(m, mc):
+            bare = _flat_l2_bare(l1)
+            if bare:
+                if per_menu:
+                    sym = syms[0]
+                else:
+                    sym = syms[counter % len(syms)]
+                    counter += 1
+                decorated.append((bare, sym + bare, direct))
+                direct = []
         result.append((l1, direct, decorated))
     return result
+
+
+def _flat_l2_on(m, mc):
+    """该一级是否要补同名二级：全局开关 + 单级开关。"""
+    if not mc.get("flat_l2", True):
+        return False
+    v = m.get("flat_l2") if isinstance(m, dict) else None
+    return not (v is not None and not v)
+
+
+def _flat_l2_bare(l1):
+    """一级名去掉 ❤️ 等标记后的裸名。"""
+    bare = strip_marks(_menu_group(l1)).strip()
+    return bare or _menu_group(l1)
 
 
 def iter_menu(channels):
@@ -1001,9 +1046,10 @@ def parse_content(content):
         if line.startswith("#EXTINF:"):
             name = line.split(",", 1)[1].strip() if "," in line else "Unknown"
             gm = re.search(r'group-title="([^"]*)"', line)
-            grp = gm.group(1).strip() if gm else ""
-            if not grp:
-                grp = combine_menu(cur_l1, cur_l2)
+            raw_grp = gm.group(1).strip() if gm else ""
+            if not raw_grp:
+                raw_grp = combine_menu(cur_l1, cur_l2)
+            grp = strip_marks(raw_grp) or raw_grp
             i += 1
             while i < len(lines):
                 cand = lines[i].strip()
@@ -1011,9 +1057,9 @@ def parse_content(content):
                     i += 1
                     continue
                 url = cand.split("#", 1)[0].split("$", 1)[0].strip()
-                if url.startswith(("http://", "https://", "rtp://", "udp://")):
+                if re.match(r"(?i)^(https?|rtp|udp):", url):
                     channels.append({"name": name, "url": url,
-                                     "group": grp, "origin_group": grp})
+                                     "group": grp, "origin_group": raw_grp})
                 i += 1
                 break
             continue
@@ -1024,25 +1070,27 @@ def parse_content(content):
         if "," in line:
             parts = line.split(",", 1)
             if len(parts) == 2 and parts[1].strip().startswith(("http", "rtp", "udp")):
-                grp = combine_menu(cur_l1, cur_l2)
+                raw_grp = combine_menu(cur_l1, cur_l2, keep_marks=True)
+                grp = strip_marks(raw_grp) or raw_grp
                 channels.append({
                     "name": parts[0].strip(),
                     "url": parts[1].strip().split("#", 1)[0].split("$", 1)[0].strip(),
                     "group": grp,
-                    "origin_group": grp,
+                    "origin_group": raw_grp,
                 })
         i += 1
     return channels
 
 
-def combine_menu(l1, l2):
+def combine_menu(l1, l2, keep_marks=False):
     a = _menu_group(l1) if str(l1 or "").strip() else ""
     b = _menu_group(l2) if str(l2 or "").strip() else ""
-    a = strip_sym(a)
-    b = strip_sym(b)
+    if not keep_marks:
+        a = strip_marks(a)
+        b = strip_marks(b)
     if not a:
         return b or "未分类"
-    if not b or a == b:
+    if not b or strip_marks(a) == strip_marks(b):
         return a
     return a + ">" + b
 
@@ -1103,7 +1151,7 @@ def apply_rules(channels, rules, whitelist=None):
             matched = True
             break
         if not matched:
-            origin_g = ch.get("origin_group", "").strip()
+            origin_g = strip_marks(ch.get("origin_group", "").strip())
             final_g = origin_g if origin_g else "未分类"
             result.append({
                 "name": name,
@@ -1598,13 +1646,31 @@ def generate_m3u(channels, conf=None):
         "# 生成时间: %s" % time.strftime("%Y-%m-%d %H:%M:%S"),
         "# 条目数: %d" % len(channels),
     ]
-    for l1, bare, chs in iter_menu(channels):
-        g = l1 if not bare else l1 + ">" + bare
-        for ch in chs:
+    for l1, direct, subs in build_menu(channels):
+        for ch in direct:
             lines.append('#EXTINF:-1 group-title="%s",%s'
-                         % (_menu_group(g), _safe_text(_display_name(ch, conf))))
+                         % (_menu_group(l1), _safe_text(_display_name(ch, conf))))
             lines.append(ch["url"])
+        for bare, disp, chs in subs:
+            g = l1 + ">" + disp
+            for ch in chs:
+                lines.append('#EXTINF:-1 group-title="%s",%s'
+                             % (_menu_group(g), _safe_text(_display_name(ch, conf))))
+                lines.append(ch["url"])
     return "\n".join(lines)
+
+
+def flat_l2_name(l1):
+    """没有二级的一级菜单的同名二级裸名（不带符号）；不需要则返回空串。"""
+    mc = load_menu()
+    if not mc.get("flat_l2", True):
+        return ""
+    for m in mc["menus"]:
+        if mc["prefix"] + str(m["name"]) == l1:
+            if not _flat_l2_on(m, mc):
+                return ""
+            break
+    return _flat_l2_bare(l1)
 
 
 def generate_txt(channels, conf=None):
@@ -1617,8 +1683,10 @@ def generate_txt(channels, conf=None):
     ]
     for l1, direct, subs in build_menu(channels):
         lines.append("%s,%s" % (_menu_group(l1), GROUP_L1))
-        for ch in direct:
-            lines.append("%s,%s" % (_safe_text(_display_name(ch, conf)), ch["url"]))
+        if direct:
+            # flat_l2 关闭时的兜底：一级直排，不补二级
+            for ch in direct:
+                lines.append("%s,%s" % (_safe_text(_display_name(ch, conf)), ch["url"]))
         for bare, disp, chs in subs:
             lines.append("%s,%s" % (_menu_group(disp), GROUP_L2))
             for ch in chs:
