@@ -8,6 +8,13 @@ on:
     # UTC 周日/周三 17:22 = 北京周一/周四 01:22
     - cron: '22 17 * * 0,3'
   workflow_dispatch:
+  # 改了脚本或配置就立即重跑一次，不用等周一周四凌晨
+  # 只监听这些路径：workflow 自己回写 output/ 不会再次触发，不会死循环
+  push:
+    paths:
+      - 'scripts/**'
+      - 'config/**'
+      - '.github/workflows/**'
 
 concurrency:
   group: iptv
