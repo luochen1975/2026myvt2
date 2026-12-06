@@ -916,6 +916,7 @@ def load_rules():
         try:
             rules.append({
                 "pattern": re.compile(r["filter"]),
+                "exclude": re.compile(r["exclude"]) if r.get("exclude") else None,
                 "rename": r.get("rename"),
                 "replace": r.get("replace"),
                 "group": r.get("group", "未分类"),
@@ -1057,7 +1058,7 @@ def parse_content(content):
                     i += 1
                     continue
                 url = cand.split("#", 1)[0].split("$", 1)[0].strip()
-                if re.match(r"(?i)^(https?|rtp|udp):", url):
+                if re.match(r"(?i)^(https?|rtp|udp|igmp|rtsp|rtmp|mms):", url):
                     channels.append({"name": name, "url": url,
                                      "group": grp, "origin_group": raw_grp})
                 i += 1
@@ -1069,7 +1070,7 @@ def parse_content(content):
         # ④ 频道行，归属当前二级分类
         if "," in line:
             parts = line.split(",", 1)
-            if len(parts) == 2 and parts[1].strip().startswith(("http", "rtp", "udp")):
+            if len(parts) == 2 and re.match(r"(?i)^(https?|rtp|udp|igmp|rtsp|rtmp|mms):", parts[1].strip()):
                 raw_grp = combine_menu(cur_l1, cur_l2, keep_marks=True)
                 grp = strip_marks(raw_grp) or raw_grp
                 channels.append({
@@ -1121,6 +1122,10 @@ def apply_rules(channels, rules, whitelist=None):
         matched = False
         for rule in rules:
             if not rule["pattern"].search(name):
+                continue
+            exc = rule.get("exclude")
+            if exc is not None and exc.search(name):
+                # 命中了排除项（通常是带地名的频道），本条规则不生效，继续交给后面的规则
                 continue
             if rule.get("action") == "reject":
                 if _hit_any(name, whitelist):
@@ -1525,6 +1530,23 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
     groups = defaultdict(list)
     for ch in channels:
         groups[dedup_key(ch["name"])].append(ch)
+
+    # 同一频道（名称归一后相同）统一显示名：优先带大写的写法（AMC电影 优于 amc电影），
+    # 其次取出现次数最多的，再相同则取最先出现的。
+    # 避免 "TVB Plus" 与 "TVB plus" 同时在列表里。
+    for items in groups.values():
+        if len(items) > 1:
+            first = {}
+            for i, ch in enumerate(items):
+                first.setdefault(str(ch["name"]), i)
+            cnt = {k: 0 for k in first}
+            for ch in items:
+                cnt[str(ch["name"])] += 1
+            if len(first) > 1:
+                best = max(first, key=lambda k: (1 if any(c.isupper() for c in k) else 0,
+                                                 cnt[k], -first[k]))
+                for ch in items:
+                    ch["name"] = best
 
     def rank(x):
         return (
