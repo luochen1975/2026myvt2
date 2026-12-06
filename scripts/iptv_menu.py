@@ -1457,6 +1457,12 @@ NOISE_RE = re.compile(
     r"|(?<![a-z])(?:hd|sd)(?![a-z]))"
 )
 KEEP_RE = re.compile(r"[0-9A-Za-z\u4e00-\u9fff+]")
+# 名字末尾可省略的台别后缀："翡翠台" = "翡翠"，"东森新闻台" = "东森新闻"
+# 注意 "电台"（香港电台）不能被削成 "香港电"，所以单字 台 前面不能是 电
+TAIL_RE = re.compile(r"(?:电视台|电视频道|频道|电视)$")
+TAIL_TAI_RE = re.compile(r"(?<!电)台$")
+
+_T2S = None
 
 
 def _nfkc(text):
@@ -1467,11 +1473,43 @@ def _nfkc(text):
         return text
 
 
+def _t2s(text):
+    """繁体转简体；opencc 没装时原样返回，不影响流程。"""
+    global _T2S
+    if _T2S is None:
+        try:
+            from opencc import OpenCC
+            _T2S = OpenCC("t2s")
+        except Exception:
+            _T2S = False
+    if _T2S:
+        try:
+            return _T2S.convert(text)
+        except Exception:
+            return text
+    return text
+
+
+def _strip_tail(s):
+    """去掉末尾的 电视台/频道/电视/台，至少保留 2 个字；"电台" 保持原样。"""
+    prev = None
+    while prev != s:
+        prev = s
+        for pat in (TAIL_RE, TAIL_TAI_RE):
+            m = pat.search(s)
+            if m and len(s) - len(m.group(0)) >= 2:
+                s = s[:m.start()]
+                break
+    return s
+
+
 def dedup_key(name):
     s = _nfkc(str(name))          # 全角 ＋［（） 等先折成半角
+    s = _t2s(s)                   # 繁体折简体（TVBS新聞 = TVBS新闻）
     s = BRACKET_RE.sub("", s)
     s = NOISE_RE.sub("", s)
     s = JUNK_RE.sub("", s)
+    s = _strip_tail(s)
     return s.lower() or _nfkc(str(name)).lower()
 
 
@@ -1542,6 +1580,8 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
     """先按频道名分桶优选，最后再按 URL 兜底去重，保证同一地址只出现一次。"""
     groups = defaultdict(list)
     for ch in channels:
+        # 显示名统一折成简体（TVBS新聞台 → TVBS新闻台），保证输出里不再有繁体写法
+        ch["name"] = _t2s(_nfkc(str(ch["name"]))).strip() or ch["name"]
         groups[dedup_key(ch["name"])].append(ch)
 
     # 同一频道（名称归一后相同）统一显示名：优先带大写的写法（AMC电影 优于 amc电影），
@@ -1562,9 +1602,11 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
                     # 空格不算装饰，只有标点才算
                     t = _nfkc(k)
                     junk = len(t) - len("".join(re.findall(r"[0-9A-Za-z\u4e00-\u9fff+\s]", t)))
+                    has_trad = 1 if _t2s(t) != t else 0   # 简化字优先
                     has_upper = 1 if any(c.isupper() for c in k) else 0
-                    return (junk, -has_upper, -cnt[k], first[k])
+                    return (junk, has_trad, -has_upper, -cnt[k], first[k])
                 best = min(first, key=_score)
+                best = _t2s(_nfkc(best)).strip() or best
                 for ch in items:
                     ch["name"] = best
 
