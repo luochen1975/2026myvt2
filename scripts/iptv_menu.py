@@ -1453,9 +1453,11 @@ BRACKET_RE = re.compile(r"[（(【\[][^)）】\]]{0,20}[)）】\]]")
 # 注意保留 +（CCTV-5+ 与 CCTV-5 是两个台）和所有文字数字。
 JUNK_RE = re.compile(r"[\[\]【】()（）{}<>《》\"'“”‘’`~!?？*#@/\\|·•_\-．.、,，;；:：\s]+")
 NOISE_RE = re.compile(
-    r"(?i)(?:ipv6|hevc|h\.?265|h\.?264|hdr|uhd|fhd|4k|8k|高清|超清|标清|\d{3,4}[pP]"
+    r"(?i)(?:ipv6|hevc|h\.?265|h\.?264|hdr|uhd|fhd|超高清|高清|超清|标清|\d{3,4}[pP]"
     r"|(?<![a-z])(?:hd|sd)(?![a-z]))"
 )
+# 4K / 8K 不删：CCTV-4K 和 CCTV-1 是两个不同的台，分辨率是频道身份的一部分。
+# 全角 ４Ｋ、中间带空格的 4 K，经 NFKC + 去空格后都会归到 4k。
 KEEP_RE = re.compile(r"[0-9A-Za-z\u4e00-\u9fff+]")
 # 名字末尾可省略的台别后缀："翡翠台" = "翡翠"，"东森新闻台" = "东森新闻"
 # 注意 "电台"（香港电台）不能被削成 "香港电"，所以单字 台 前面不能是 电
@@ -1491,16 +1493,37 @@ def _t2s(text):
 
 
 def _strip_tail(s):
-    """去掉末尾的 电视台/频道/电视/台，至少保留 2 个字；"电台" 保持原样。"""
+    """去掉末尾的 电视台/频道/电视/台，至少保留 2 个字；"电台" 保持原样。
+    末尾是 4K/8K 时，先把它摘下来，削完前面的台别再拼回去（翡翠台4K = 翡翠4K）。"""
+    res = ""
+    m = re.search(r"(?i)[48]k$", s)
+    if m:
+        res = m.group(0)
+        s = s[:m.start()]
+    core = s
     prev = None
-    while prev != s:
-        prev = s
+    while prev != core:
+        prev = core
         for pat in (TAIL_RE, TAIL_TAI_RE):
-            m = pat.search(s)
-            if m and len(s) - len(m.group(0)) >= 2:
-                s = s[:m.start()]
+            mm = pat.search(core)
+            if mm and len(core) - len(mm.group(0)) >= 2:
+                core = core[:mm.start()]
                 break
-    return s
+    if len(core) < 2:
+        core = s
+    return core + res
+
+
+def _clean_display(name):
+    """输出用的显示名：折半角 + 繁体转简体 + 去掉 HD/SD/FHD/高清/1080p 这类画质标记。
+    4K/8K 保留（是不同的台）。"""
+    s = _t2s(_nfkc(str(name)))
+    s = BRACKET_RE.sub("", s)
+    s = NOISE_RE.sub("", s)
+    s = re.sub(r"(?i)([48][kｋ])\s*[超高清]+$", r"\1", s)   # 4K超 / 4K超清 这类截断残留
+    s = re.sub(r"(?<=[0-9kK])\s*[超高清]+$", "", s)          # CCTV16超 → CCTV16
+    s = re.sub(r"\s{2,}", " ", s).strip(" -_·.")
+    return s or str(name).strip()
 
 
 def dedup_key(name):
@@ -1509,6 +1532,8 @@ def dedup_key(name):
     s = BRACKET_RE.sub("", s)
     s = NOISE_RE.sub("", s)
     s = JUNK_RE.sub("", s)
+    s = re.sub(r"(?i)([48]k)[超高清]+$", r"\1", s)   # 4K超 与 4K 视为同一个台
+    s = re.sub(r"(?<=[0-9k])\s*[超高清]+$", "", s)    # CCTV16超 → CCTV16
     s = _strip_tail(s)
     return s.lower() or _nfkc(str(name)).lower()
 
@@ -1580,8 +1605,8 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
     """先按频道名分桶优选，最后再按 URL 兜底去重，保证同一地址只出现一次。"""
     groups = defaultdict(list)
     for ch in channels:
-        # 显示名统一折成简体（TVBS新聞台 → TVBS新闻台），保证输出里不再有繁体写法
-        ch["name"] = _t2s(_nfkc(str(ch["name"]))).strip() or ch["name"]
+        # 显示名统一：折简体 + 去画质标记（TVBS新聞台 → TVBS新闻台，CCTV-5HD → CCTV-5）
+        ch["name"] = _clean_display(ch["name"]) or ch["name"]
         groups[dedup_key(ch["name"])].append(ch)
 
     # 同一频道（名称归一后相同）统一显示名：优先带大写的写法（AMC电影 优于 amc电影），
@@ -1599,14 +1624,14 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
                 # 依次比较：装饰符号少的优先（"TVB Plus" 优于 "?TVB Plus"），
                 # 带大写的优先（AMC电影 优于 amc电影），出现次数多的优先，最后取先出现的
                 def _score(k):
-                    # 空格不算装饰，只有标点才算
+                    # 空格和连字符不算装饰（CCTV-4K 比 CCTV4K 好看，优先保留）
                     t = _nfkc(k)
-                    junk = len(t) - len("".join(re.findall(r"[0-9A-Za-z\u4e00-\u9fff+\s]", t)))
+                    junk = len(t) - len("".join(re.findall(r"[0-9A-Za-z\u4e00-\u9fff+\-\s]", t)))
                     has_trad = 1 if _t2s(t) != t else 0   # 简化字优先
                     has_upper = 1 if any(c.isupper() for c in k) else 0
-                    return (junk, has_trad, -has_upper, -cnt[k], first[k])
+                    return (junk, has_trad, -has_upper, -len(k), -cnt[k], first[k])
                 best = min(first, key=_score)
-                best = _t2s(_nfkc(best)).strip() or best
+                best = _clean_display(best) or best
                 for ch in items:
                     ch["name"] = best
 
