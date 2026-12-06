@@ -1115,6 +1115,18 @@ def filter_by_blacklist(channels, blacklist, whitelist=None):
     return result
 
 
+def _keep_res(origin, new):
+    """改名时保留 4K/8K 标记：北京卫视4K 不能变成北京卫视。"""
+    mres = re.search(r"(?i)\b([48])\s*[kｋ]", origin) or re.search(r"(?i)([48])\s*[kｋ]", origin)
+    if not mres:
+        return new
+    tag = mres.group(1) + "K"
+    if re.search(r"(?i)[48]\s*[kｋ]", new):
+        return new
+    sep = " " if new and new[-1].isdigit() else ""
+    return new + sep + tag
+
+
 def apply_rules(channels, rules, whitelist=None):
     result = []
     for ch in channels:
@@ -1147,6 +1159,8 @@ def apply_rules(channels, rules, whitelist=None):
                     new_name = rule["pattern"].sub(str(rep), name).strip() or name
             elif rule.get("rename"):
                 new_name = rule["rename"]
+            # rename 会把 "北京卫视4K" 写成 "北京卫视"，分辨率是频道身份，必须带回来
+            new_name = _keep_res(name, new_name)
             result.append({
                 "name": new_name,
                 "url": ch["url"],
