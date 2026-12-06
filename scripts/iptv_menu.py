@@ -1449,17 +1449,30 @@ async def two_stage_test(channels, conf):
 
 # ====================== 去重与输出 ======================
 BRACKET_RE = re.compile(r"[（(【\[][^)）】\]]{0,20}[)）】\]]")
+# 名字里不影响频道的装饰符号：括号残片、引号、@ # * ? 等。
+# 注意保留 +（CCTV-5+ 与 CCTV-5 是两个台）和所有文字数字。
+JUNK_RE = re.compile(r"[\[\]【】()（）{}<>《》\"'“”‘’`~!?？*#@/\\|·•_\-．.、,，;；:：\s]+")
 NOISE_RE = re.compile(
     r"(?i)(?:ipv6|hevc|h\.?265|h\.?264|hdr|uhd|fhd|4k|8k|高清|超清|标清|\d{3,4}[pP]"
     r"|(?<![a-z])(?:hd|sd)(?![a-z]))"
 )
+KEEP_RE = re.compile(r"[0-9A-Za-z\u4e00-\u9fff+]")
+
+
+def _nfkc(text):
+    try:
+        import unicodedata
+        return unicodedata.normalize("NFKC", text)
+    except Exception:
+        return text
 
 
 def dedup_key(name):
-    s = BRACKET_RE.sub("", str(name))
+    s = _nfkc(str(name))          # 全角 ＋［（） 等先折成半角
+    s = BRACKET_RE.sub("", s)
     s = NOISE_RE.sub("", s)
-    s = re.sub(r"[\s\-_·•|]+", "", s)
-    return s.lower() or str(name).lower()
+    s = JUNK_RE.sub("", s)
+    return s.lower() or _nfkc(str(name)).lower()
 
 
 DEFAULT_PORTS = {"http": "80", "https": "443"}
@@ -1543,8 +1556,15 @@ def dedup_and_select(channels, keep_unicast=6, keep_multicast=4, keep_skip_speed
             for ch in items:
                 cnt[str(ch["name"])] += 1
             if len(first) > 1:
-                best = max(first, key=lambda k: (1 if any(c.isupper() for c in k) else 0,
-                                                 cnt[k], -first[k]))
+                # 依次比较：装饰符号少的优先（"TVB Plus" 优于 "?TVB Plus"），
+                # 带大写的优先（AMC电影 优于 amc电影），出现次数多的优先，最后取先出现的
+                def _score(k):
+                    # 空格不算装饰，只有标点才算
+                    t = _nfkc(k)
+                    junk = len(t) - len("".join(re.findall(r"[0-9A-Za-z\u4e00-\u9fff+\s]", t)))
+                    has_upper = 1 if any(c.isupper() for c in k) else 0
+                    return (junk, -has_upper, -cnt[k], first[k])
+                best = min(first, key=_score)
                 for ch in items:
                     ch["name"] = best
 
