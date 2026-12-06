@@ -1,4 +1,4 @@
-# 生成时间: 2026-12-06 16:45:19
+# 生成时间: 2026-12-07 00:54:10
 # 条目数: 12994
 # 频道数(去重名): 4298
 # 地址数(去重URL): 12994
@@ -2806,7 +2806,6 @@ CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_
 北京国际频道,http://sphinger.f3322.net:11012/rtp/239.3.1.235:8000
 北京国际频道,http://123.118.59.22:8686/rtp/239.3.1.235:8000
 北京国际频道,http://nas.alber2025.top:8188/rtp/239.3.1.235:8000
-北京好音乐,http://ls.qingting.fm/live/2131011.m3u8
 北京环球旅游,http://s.zssss.eu.org:888/udp/239.94.1.147:5140
 北京环球旅游,http://171.213.148.176:8188/udp/239.94.1.147:5140
 北京环球旅游,http://ddns.55682750.xyz:18888/udp/239.94.1.147:5140
@@ -3641,7 +3640,6 @@ CQTV娱乐,http://58.17.134.3:8002/udp/225.0.4.65:7980
 深圳都市频道,http://home.8v8.fun:4333/udp/239.77.1.124:5146
 深圳都市频道,http://home.8v8.fun:4333/udp/239.77.1.176:5146
 深圳都市频道,http://183.236.43.98:4111/udp/239.77.1.124:5146
-深圳飞扬音乐,http://ls.qingting.fm/live/1271.m3u8
 深圳国际,http://38.64.72.148/hls/modn/list/4007/playlist.m3u8
 深圳国际,http://38.64.72.148/hls/modn/list/4007/chunklist0.m3u8
 深圳国际,http://38.64.72.148/hls/modn/list/4007/chunklist1.m3u8
@@ -8214,7 +8212,6 @@ i乐山,http://171.213.210.137:4022/udp/239.94.2.2:5140
 浙江电竞天堂,http://171.213.144.137:4022/udp/239.94.1.45:5140
 浙江电竞天堂,http://171.213.210.137:4022/udp/239.94.1.45:5140
 浙江电影,http://[2409:8087:2810:3020:1000::12]:6610/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231330/1/index.m3u8?fmt=ts2hls
-浙江动听,http://ls.qingting.fm/live/4866.m3u8
 浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 浙江公共新闻,http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
 浙江公共新闻,https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
@@ -9302,6 +9299,7 @@ UFM1003,https://22283.live.streamtheworld.com/UFM_1003AAC.aac
 北京-CRINewsPlusAM1008,http://sk.cri.cn/am1008.m3u8
 北京-CRINewsPlusAM846,http://sk.cri.cn/am846.m3u8
 北京-CRIVoiceofSouthChinaSea,http://sk.cri.cn/nhzs.m3u8
+北京好音乐,http://ls.qingting.fm/live/2131011.m3u8
 北京音乐广播,http://ls.qingting.fm/live/332.m3u8
 北京音乐广播,http://live.xmcdn.com/live/95/64.m3u8
 滨海广播,http://168250.xyz:1111/rtp/239.5.0.120:5000
@@ -9386,6 +9384,8 @@ fm891音乐播,http://iptv.hn.cn:1258/bilibili/26544140
 湖南-SiangtanNewsRadio,http://live.hnxttv.com:9601/live/radiomg/100K/tzwj_video.m3u8
 湖南经典音乐广播,http://satellitepull.cnr.cn/live/wx32hunlygb/playlist.m3u8
 湖南卫视伴音,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+华语金曲500首,http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
+华语金曲500首,http://ls.qingting.fm/live/3412131.m3u8
 环宇广播,http://stream.rcs.revma.com/srn5f9kmwxhvv
 吉林-吉林市综合广播,http://live.xmcdn.com/live/443/64.m3u8
 江苏-江苏故事广播,http://satellitepull.cnr.cn/live/wx32jsgsgb/playlist.m3u8
@@ -9506,6 +9506,7 @@ fm891音乐播,http://iptv.hn.cn:1258/bilibili/26544140
 神思-SianMusicRadio,http://stream3.xiancity.cn/4/sd/live.m3u8
 神思-SianNewsRadio,http://stream3.xiancity.cn/1/sd/live.m3u8
 神思-SianTrafficRadio,http://stream3.xiancity.cn/5/sd/live.m3u8
+深圳飞扬音乐,http://ls.qingting.fm/live/1271.m3u8
 深圳青工广播,http://live.xmcdn.com/live/267/64.m3u8
 深圳音乐广播,http://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
 生活广播,http://168250.xyz:1111/rtp/239.5.0.116:5000
@@ -9651,6 +9652,7 @@ fm891音乐播,http://iptv.hn.cn:1258/bilibili/26544140
 浙江城市之声,http://www.slq888.cn:9999/rtp/233.50.201.85:5140
 浙江城市之声,http://hzmaidu.com:8090/rtp/233.50.201.85:5140
 浙江城市之声,http://zjhuct.icu:8889/rtp/233.50.201.85:5140
+浙江动听,http://ls.qingting.fm/live/4866.m3u8
 浙江交通之声,http://zjhuct.synology.me:8881/rtp/233.50.201.83:5140
 浙江交通之声,http://zjhuct.synology.me:8889/rtp/233.50.201.83:5140
 浙江交通之声,http://rhfwily.synology.me:4022/rtp/233.50.201.83:5140
@@ -11031,8 +11033,6 @@ echotv,http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 华数4K,http://222.90.22.2:9999/rtp/239.112.205.186:5140
 华阴,http://tiger81.i234.me:8888/rtp/239.112.205.193:5140
 华阴1,http://tiger81.i234.me:8888/rtp/239.109.205.63:8440
-华语金曲500首,http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
-华语金曲500首,http://ls.qingting.fm/live/3412131.m3u8
 华语影视✔原,https://live.ottiptv.cc/douyu/3928
 华州综合,http://tiger81.i234.me:8888/rtp/239.109.205.93:8680
 华州综合,http://tiger81.i234.me:8888/rtp/239.112.205.192:5140

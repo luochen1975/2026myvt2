@@ -18,6 +18,12 @@ rules:
   - filter: '(?i)^(?!.*(?:CCTV|央视|中央电视台)).*(广播|电台|radio|FM|之音|之声|伴音|调频|CRI).*'
     rename: ''
     group: '其他>广播'
+  # 按地址判定：qingting.fm 这类必然是电台，台名看不出（北京好音乐 / 深圳飞扬音乐 / 浙江动听）
+  # 也会被地方规则抢走，所以这条放在地方规则之前
+  - filter: '(?i)^(?!.*(?:CCTV|央视|中央电视台)).*'
+    url_filter: '(?i)(?:qingting|蜻蜓|lrts\.me|kaolafm|tingfm|radio\.cn|gbm\.cn|\.fm/)'
+    rename: ''
+    group: '其他>广播'
   - filter: '(?i)^(?!.*(?:CCTV|央视|中央电视台)).*(合集|精选|DJ|歌曲|串烧|Beyond|电音|狂热|车载).*'
     rename: ''
     group: '其他>音乐'

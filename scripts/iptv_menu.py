@@ -917,6 +917,8 @@ def load_rules():
             rules.append({
                 "pattern": re.compile(r["filter"]),
                 "exclude": re.compile(r["exclude"]) if r.get("exclude") else None,
+                # url_filter：只看地址判断，比如 ls.qingting.fm 必然是电台
+                "url_filter": re.compile(r["url_filter"]) if r.get("url_filter") else None,
                 "rename": r.get("rename"),
                 "replace": r.get("replace"),
                 "group": r.get("group", "未分类"),
@@ -1134,6 +1136,10 @@ def apply_rules(channels, rules, whitelist=None):
         matched = False
         for rule in rules:
             if not rule["pattern"].search(name):
+                continue
+            uf = rule.get("url_filter")
+            if uf is not None and not uf.search(str(ch.get("url") or "")):
+                # 这条规则要求地址也匹配，地址不对就不算命中
                 continue
             exc = rule.get("exclude")
             if exc is not None and exc.search(name):
