@@ -1,4 +1,17 @@
 #!/bin/sh
+# CRLF 自愈: 用 Windows 记事本/WinSCP 编辑过之后, 文件可能变成 CRLF 换行,
+# busybox ash 会直接报 "xxx: not found" / "syntax error"。
+# 这里先检测一次, 有 \r 就原地转回 LF 再重新执行, 以后随便用什么编辑器都不用管。
+if [ "$(tr -d '\r' < "$0" 2>/dev/null | wc -c)" -lt "$(wc -c < "$0" 2>/dev/null)" ]; then
+  echo "[自愈] 检测到 Windows 换行(CRLF), 正在原地转成 LF: $0"
+  if tr -d '\r' < "$0" > "$0.lf" 2>/dev/null && [ -s "$0.lf" ]; then
+    cat "$0.lf" > "$0" && rm -f "$0.lf"
+    exec sh "$0" "$@"
+  fi
+  rm -f "$0.lf" 2>/dev/null
+  echo "[自愈] 转换失败(文件只读?), 先执行 chmod +w $0 再跑" >&2
+  exit 1
+fi
 # iptv_speedtest_final.sh  v11（文件名不变，路由器不用改调用路径）
 # 用法: sh iptv_speedtest_final.sh [条数=0全部] [并发=8] [抖动上限ms=500]
 # 环境变量:
