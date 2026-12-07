@@ -106,15 +106,34 @@ rnd() {
 # ---------- 源识别与拉取 ----------
 [ -f "$SRC" ] || { echo "缺少源文件: $SRC" >&2; exit 1; }
 
-# sources.txt 若分段(#@group github / #@group router), 路由器只取 router 段
+# sources.txt 分段:
+#   #@group 直连  —— 直连地址(如 raw.githubusercontent.com), 每条最多连 3 次
+#   #@group 加速  —— 加速地址(如 cdn.jsdelivr.net), 与直连段按"行序"一一配对
+#   直连成功就不再碰对应的加速地址; 直连 3 次都失败才试加速 3 次;
+#   两边都不成功就舍弃该行, 并写入 output/source_fetch.log
+# 兼容旧写法: 只有 #@group router 段时, 该段全部当直连处理
+DIRECT_LIST="$T/src.direct"; FAST_LIST="$T/src.fast"
+: > "$DIRECT_LIST"; : > "$FAST_LIST"
+
 if grep -q '^#@group' "$SRC" 2>/dev/null; then
-  awk '/^#@group/{g=$2; next} g=="router" && $0 !~ /^[[:space:]]*#/' "$SRC" > "$T/src.router"
-  if [ -s "$T/src.router" ]; then
-    echo "[源] 使用 #@group router 段 ($(wc -l < "$T/src.router" | tr -d ' ') 行)"
-    SRC="$T/src.router"
+  awk '/^#@group/{g=$2; next}
+       g=="直连"||g=="direct" { if ($0 !~ /^[[:space:]]*#/ && $0 !~ /^[[:space:]]*$/) print }
+  ' "$SRC" > "$DIRECT_LIST"
+  awk '/^#@group/{g=$2; next}
+       g=="加速"||g=="fast"||g=="proxy"||g=="accelerate" { if ($0 !~ /^[[:space:]]*#/ && $0 !~ /^[[:space:]]*$/) print }
+  ' "$SRC" > "$FAST_LIST"
+  if [ -s "$DIRECT_LIST" ] || [ -s "$FAST_LIST" ]; then
+    echo "[源] 直连段 $(wc -l < "$DIRECT_LIST" | tr -d ' ') 条 / 加速段 $(wc -l < "$FAST_LIST" | tr -d ' ') 条"
+    SRC="$DIRECT_LIST"
   else
-    echo "[源] sources.txt 有分段标记但 #@group router 段为空, 请填入 GitHub 产出的 iptv.txt 地址" >&2
-    exit 1
+    awk '/^#@group/{g=$2; next} g=="router" && $0 !~ /^[[:space:]]*#/' "$SRC" > "$DIRECT_LIST"
+    if [ -s "$DIRECT_LIST" ]; then
+      echo "[源] 使用旧写法 #@group router 段 ($(wc -l < "$DIRECT_LIST" | tr -d ' ') 行), 全部按直连处理"
+      SRC="$DIRECT_LIST"
+    else
+      echo "[源] sources.txt 有分段标记但直连/加速/router 段都为空, 请填入 GitHub 产出的 iptv.txt 地址" >&2
+      exit 1
+    fi
   fi
 fi
 
@@ -135,20 +154,60 @@ else
     esac
   done < "$SRC"
   if [ "$_urllike" -gt 0 ] && [ "$_other" -eq 0 ]; then
-    echo "[源] 识别为订阅URL列表, 开始逐个拉取..."
+    echo "[源] 识别为订阅URL列表, 开始拉取(直连优先, 每条最多 3 次)..."
+    FLOG="$OUT_DIR/source_fetch.log"
+    _okd=0; _okf=0; _drop=0
+    _n=$(wc -l < "$DIRECT_LIST" | tr -d ' '); _n=${_n:-0}
+    _m=$(wc -l < "$FAST_LIST" | tr -d ' '); _m=${_m:-0}
+    _max=$_n; [ "$_m" -gt "$_max" ] && _max=$_m
     _i=0
-    while IFS= read -r u; do
-      case "$u" in ''|\#*) continue ;; esac
+    while [ "$_i" -lt "$_max" ]; do
       _i=$((_i+1))
-      f="$T/dl.$_i"
-      if curl -fsSL --connect-timeout "$CONN_TO" --max-time 60 -o "$f" "$u" </dev/null >/dev/null 2>&1; then
-        echo "  [拉取OK] $u  ($(wc -l < "$f" | tr -d ' ') 行)"
-        cat "$f" >> "$M3U"
-      else
-        echo "  [拉取失败] $u" >&2
+      _d=$(sed -n "${_i}p" "$DIRECT_LIST" 2>/dev/null)
+      _f=$(sed -n "${_i}p" "$FAST_LIST" 2>/dev/null)
+      _got=""
+      # 1) 直连最多 3 次
+      if [ -n "$_d" ]; then
+        _k=0
+        while [ "$_k" -lt 3 ]; do
+          _k=$((_k+1))
+          if curl -fsSL --connect-timeout "$CONN_TO" --max-time 60 -o "$T/dl.tmp" "$_d" </dev/null >/dev/null 2>&1 \
+             && [ -s "$T/dl.tmp" ] && grep -q ',' "$T/dl.tmp"; then
+            echo "  [直连OK] 第${_k}次 $_d ($(wc -l < "$T/dl.tmp" | tr -d ' ') 行)"
+            cat "$T/dl.tmp" >> "$M3U"; _got=1; _okd=$((_okd+1)); break
+          fi
+          if [ "$_k" -lt 3 ]; then
+            echo "  [直连失败] 第${_k}次 $_d, 重试中" >&2
+            nap 3000
+          fi
+        done
       fi
-      rm -f "$f"
-    done < "$SRC"
+      # 2) 直连不通才用加速, 同样最多 3 次
+      if [ -z "$_got" ] && [ -n "$_f" ]; then
+        _k=0
+        while [ "$_k" -lt 3 ]; do
+          _k=$((_k+1))
+          if curl -fsSL --connect-timeout "$CONN_TO" --max-time 60 -o "$T/dl.tmp" "$_f" </dev/null >/dev/null 2>&1 \
+             && [ -s "$T/dl.tmp" ] && grep -q ',' "$T/dl.tmp"; then
+            echo "  [加速OK] 第${_k}次 $_f ($(wc -l < "$T/dl.tmp" | tr -d ' ') 行)"
+            cat "$T/dl.tmp" >> "$M3U"; _got=1; _okf=$((_okf+1)); break
+          fi
+          if [ "$_k" -lt 3 ]; then
+            echo "  [加速失败] 第${_k}次 $_f, 重试中" >&2
+            nap 3000
+          fi
+        done
+      fi
+      # 3) 都不通: 舍弃 + 记日志
+      if [ -z "$_got" ]; then
+        _drop=$((_drop+1))
+        printf '%s\t舍弃\t直连=%s\t加速=%s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "${_d:--}" "${_f:--}" >> "$FLOG"
+        echo "  [舍弃] 直连与加速均失败: ${_d:--} | ${_f:--}" >&2
+      fi
+      rm -f "$T/dl.tmp"
+    done
+    [ "$_drop" -gt 0 ] && echo "[源] 直连成功 $_okd 条 / 加速兜底 $_okf 条 / 舍弃 $_drop 条（详见 $FLOG）"
+    [ "$_drop" -eq 0 ] && echo "[源] 直连成功 $_okd 条 / 加速兜底 $_okf 条 / 舍弃 0 条"
   else
     echo "[源] 识别为条目列表(含标题/逗号), 直接解析"
     cat "$SRC" > "$M3U"

@@ -1,7 +1,13 @@
-# 一个文件两段：
-#   #@group github —— GitHub 端 scripts/update_iptv.py 读这段（订阅源，m3u / m3u8 / txt 都行）
-#   #@group router —— 路由器端 iptv_speedtest_final_v10.sh 读这段（只放 GitHub 产出的 iptv.txt）
-# 没有分段标记时，整份都当 github 段，旧写法照样能用。
+# 一个文件三段：
+#   #@group github —— GitHub 端 scripts/iptv_menu.py 读这段（上游订阅源，m3u / m3u8 / txt 都行）
+#   #@group 直连   —— 路由器端读这段，直连地址（GitHub raw 等），每条最多连 3 次
+#   #@group 加速   —— 路由器端读这段，加速地址（jsdelivr 等），与直连段按"行序"一一配对
+#
+# 路由器取源规则：
+#   直连第 1 次就通 → 用直连，不再碰对应的加速地址
+#   直连连试 3 次都不通 → 换对应的加速地址再试 3 次
+#   两边都不通 → 舍弃这一行，写进 output/source_fetch.log
+# 只写 #@group router 的旧写法仍然兼容（整段当直连）。
 
 #@group github
 https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪港澳台.txt
@@ -11,5 +17,8 @@ https://wp.kayyw.com/f/XmVeTZ/zb2026.txt
 https://raw.githubusercontent.com/Wind5170/IPTV/refs/heads/main/output/zubo_all.txt
 https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt
 
-#@group router
+#@group 直连
+https://raw.githubusercontent.com/luochen1975/2026myvt2/main/output/iptv.txt
+
+#@group 加速
 https://cdn.jsdelivr.net/gh/luochen1975/2026myvt2@main/output/iptv.txt

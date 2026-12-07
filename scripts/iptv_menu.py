@@ -855,7 +855,7 @@ GEO_FILE = CONFIG_DIR / "geo.yaml"
 MENU_FILE = CONFIG_DIR / "menu.yaml"
 
 
-SECTION_RE = re.compile(r"^#\s*@group\s+([A-Za-z0-9_-]+)", re.I)
+SECTION_RE = re.compile(r"^#\s*@group\s+(\S+)", re.I)
 
 
 def load_sources(path, section="github"):
