@@ -119,6 +119,13 @@ rnd() {
 # ---------- 源识别与拉取 ----------
 [ -f "$SRC" ] || { echo "缺少源文件: $SRC" >&2; exit 1; }
 
+# sources.txt 也可能是记事本存的 CRLF: 段名会变成 "直连\r"、URL 尾部带 \r,
+# 先把 CR 去掉再解析, 否则一律匹配不上(报 "直连/加速/router 段都为空")
+if [ "$(tr -d '\r' < "$SRC" 2>/dev/null | wc -c)" -lt "$(wc -c < "$SRC" 2>/dev/null)" ]; then
+  tr -d '\r' < "$SRC" > "$T/src.lf" && SRC="$T/src.lf"
+  echo "[源] sources.txt 是 CRLF 换行, 已自动转成 LF 再解析"
+fi
+
 # sources.txt 分段:
 #   #@group 直连  —— 直连地址(如 raw.githubusercontent.com), 每条最多连 3 次
 #   #@group 加速  —— 加速地址(如 cdn.jsdelivr.net), 与直连段按"行序"一一配对
