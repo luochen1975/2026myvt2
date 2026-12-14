@@ -10,14 +10,16 @@
 # 只写 #@group router 的旧写法仍然兼容（整段当直连）。
 
 #@group github
-https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪港澳台.txt
-https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪台湾台.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪港澳台.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪台湾台.txt
 http://45.192.97.170:5211/801210
 https://wp.kayyw.com/f/XmVeTZ/zb2026.txt
-https://raw.githubusercontent.com/Wind5170/IPTV/refs/heads/main/output/zubo_all.txt
-https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/Wind5170/IPTV/refs/heads/main/output/zubo_all.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt
 https://hrtv.118138.xyz/tv_proxy.m3u
 https://gh-proxy.com/https://raw.githubusercontent.com/lbxxxtw2/iptv/refs/heads/master/output/tv.m3u
+https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/others_output.txt
+
 
 #@group 直连
 https://raw.githubusercontent.com/luochen1975/2026myvt2/main/output/iptv.txt
