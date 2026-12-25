@@ -21,6 +21,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lbxxxtw2/iptv/refs/heads/
 https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/others_output.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/yy-niuma/live-tv/refs/heads/main/output/all_merged.m3u
 http://1.94.31.214/live/live9/dgtv.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/histar618
 #@group 直连
 https://raw.githubusercontent.com/luochen1975/2026myvt2/main/output/iptv.txt
 
