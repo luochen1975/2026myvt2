@@ -1,6 +1,6 @@
 #EXTM3U
-# 生成时间: 2026-12-25 11:55:52
-# 条目数: 26137
+# 生成时间: 2026-12-25 13:07:43
+# 条目数: 26488
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",1905电影
 https://tv.666150.xyz/1905.php?
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",1905电影
@@ -53,6 +53,8 @@ http://61.221.215.25:8800/hls/43/index.m3u8
 http://122.117.71.103:8559/http/61.222.53.250:8092/upload/115/AMC_TS-1111_1.m3u8
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",AMC电影台
 http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=002dd50f18cad9ba22d7c4217fc0061e
+#EXTINF:-1 group-title="❤️精彩>☘️精彩",AXN电影
+http://50.7.38.210:8072/axn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",BesTV
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.161:5140
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",BesTV
@@ -341,6 +343,8 @@ http://223.167.230.155:4022/rtp/233.18.204.175:5140
 http://50.7.234.10:8278/fyi_twn/playlist.m3u8?tid=18186902&ct=17988&&tsum=7a21abab0a5912afb0ebc01db111e59f
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",HBO家庭
 http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aed7d579226f08c1dc74a19e76c725b0
+#EXTINF:-1 group-title="❤️精彩>☘️精彩",HBO家庭
+http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",IPTV城市剧场
 http://1.203.174.137:8180/rtp/225.1.0.238:1025
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",IPTV谍战剧场
@@ -1293,6 +1297,8 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225671/index.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",韩国电影2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
+#EXTINF:-1 group-title="❤️精彩>☘️精彩",好莱电影
+http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",好莱坞电影
 http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 group-title="❤️精彩>☘️精彩",和美乡途轮播台
@@ -5344,6 +5350,8 @@ http://line.senpay23.com:80/4cafe94867/48a12d348c/156400
 #EXTINF:-1 group-title="❤️卫视>☘️卫视",卫视动作
 https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
 #EXTINF:-1 group-title="❤️卫视>☘️卫视",卫视中文
+https://hrtv.118138.xyz/hr/5Y2r6KeG5Lit5paH.m3u8
+#EXTINF:-1 group-title="❤️卫视>☘️卫视",卫视中文
 http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=941624&extension=ts&play_token=xmfFOBilCP
 #EXTINF:-1 group-title="❤️卫视>☘️卫视",西藏卫视
 http://45.192.97.170:8880/play/370612.m3u8
@@ -5529,38 +5537,60 @@ https://live.antenna-tv.com/nemeckoe/index.m3u8
 https://live.antenna-tv.com/koreyskoe/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1052376.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA
+http://50.7.38.210:8072/Arena/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA 1
 http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA 2
 http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA 2
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1052374.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA 2
+http://50.7.38.210:8072/Arena2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA BOLA 1
 http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA BOLA 1
+http://50.7.38.210:8072/Bolaarena1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA BOLA 2
 http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO ARENA BOLA 2
+http://50.7.38.210:8072/Bolaarena2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO BADMINTON 1
 http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO BADMINTON 1
+http://50.7.38.210:8072/go_badminton1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO BADMINTON 2
 http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO BADMINTON 2
+http://50.7.38.210:8072/go_badminton2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO GLOBAL TREKKER
 http://tv.cloudcdn.me:80/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO GOLF
 http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO GOLF
+http://50.7.38.210:8072/Agolf/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO GRANDSTAND
 http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO GRANDSTAND
+http://50.7.38.210:8072/go_assp3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/955661.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 1
 http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 1
+http://50.7.38.210:8072/go_assp1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 2
 http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 2
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/955663.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 2
+http://50.7.38.210:8072/go_assp2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO PREMIER LEAGUE 4
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/955665.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO SPORTS PLUS
 http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ASTRO SPORTS PLUS
+http://50.7.38.210:8072/go_sportsplus/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",AXN
 http://185.44.67.64:53874/proxy/24add3f950a39908.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",AXN
@@ -5681,12 +5711,28 @@ http://50.7.38.210:8072/Aodhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&ts
 http://php.jdshipin.com/TVOD/iptv.php?id=aod
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro AOD
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Bein sports 1
+http://50.7.38.210:8072/Astrobein1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Bein sports 2
+http://50.7.38.210:8072/Astrobein2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Bein sports 3
+http://50.7.38.210:8072/Astrobein3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro EPL 1 backup
+http://50.7.38.210:8072/go_assp1x/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Football
 https://tv123.cc.cd/live.php?ch=594&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=07fe257a9b6b0e30cd31ad43b1bd05cbbee5e3ad6b6249ffe844c11c2956d761
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Football
 http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Football
 http://aktv-stream.m16tv.cfd/stream/tuntun/astrofootball/AKTV.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Football
+http://50.7.38.210:8072/go_assp4/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro KTV
+http://50.7.38.210:8072/Astroktv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro LOL
+http://50.7.38.210:8072/Astro_lol/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro MTV
+http://50.7.38.210:8072/AstroMTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro QJ
 https://cdn3.indevs.in/stream/live/qj/
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro QJ
@@ -5699,6 +5745,16 @@ http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwNC
 http://php.jdshipin.com/smt.php?id=Quanjia
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro QJ
 http://aktv-stream.m16tv.cfd/stream/tuntun/astroqj/AKTV.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Rusi
+http://50.7.38.210:8072/Rusi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Sonypix
+http://50.7.38.210:8072/Asonypix/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Sunlife
+http://50.7.38.210:8072/Sunlife/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Vaanavil
+http://50.7.38.210:8072/Vaanavil/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro W-Sports
+http://50.7.38.210:8072/go_assp5/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro Xing He
 http://aktv.top/AKTV/live/aktv3/astroxinghe/AKTV.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro iQIYI
@@ -5719,6 +5775,8 @@ http://aktv-stream.m16tv.cfd/stream/tuntun/fashiontv4k/AKTV.m3u8
 http://aktv.top/AKTV/live/aktv3/astroiqiyi/AKTV.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astro iQiyi 爱奇艺
 http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Astrol Kplus
+http://50.7.38.210:8072/Kplus/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Avatar:LaLeyendadeAang
 https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",BBC Drama US
@@ -5765,16 +5823,6 @@ http://cdn6.123.rr.kg/163189/ch5
 http://cdn5.163189.xyz/163189/ch5
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH5
 https://cdn6.163189.xyz/163189/ch5
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH8
-https://cdn.qd.je/163189/ch8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH8
-https://cdn.qd.je/163189.php?id=ch8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH8
-https://cdn6.cc.cd/163189/ch8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH8
-http://cdn6.123.rr.kg/163189/ch8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CH8
-https://cdn6.163189.xyz/163189/ch8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CHU
 https://cdn.qd.je/163189.php?id=chu
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CHU
@@ -5809,6 +5857,18 @@ https://cdn12.178.indevs.in/163189/cmusic
 https://cdn12.178.indevs.in/163189/d396cb84b6c89889
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",CTS America
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219164
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ceria
+http://50.7.38.210:8072/Ceria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ch 8
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ch 8
+https://cdn.qd.je/163189.php?id=ch8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ch 8
+https://cdn6.cc.cd/163189/ch8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ch 8
+http://cdn6.123.rr.kg/163189/ch8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Ch 8
+https://cdn6.163189.xyz/163189/ch8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Chukker
@@ -5843,10 +5903,24 @@ https://vd3.bdstatic.com/mda-mbiqgzsnfeyv74y6/v1-cae/1080p/mda-mbiqgzsnfeyv74y6.
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育1
 rtmp://f13h.mine.nu:1935/sat/md011
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育1
+http://50.7.38.210:8072/eltasport_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育2
 rtmp://f13h.mine.nu:1935/sat/md051
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育2
+http://50.7.38.210:8072/eltasport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育3
 rtmp://f13h.mine.nu:1935/sat/md041
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育3
+http://50.7.38.210:8072/eltasport3_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育4
+http://50.7.38.210:8072/eltasport4_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA体育4
+http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA影剧
+http://50.7.38.210:8072/eltayingju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ELTA综合
+http://50.7.38.210:8072/eltazonghe_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ETTV China
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219165
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ETTV Drama
@@ -5861,10 +5935,14 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219169
 https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYE戏剧
 http://extraott.com:80/live/7921751389/6097373662/5532.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV旅游
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV 旅游
 http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV戏剧
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV 旅游
+http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV 戏剧
 http://50.7.38.210:8072/eyetvxiju_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EYETV 戏剧
+http://50.7.38.210:8072/eyetvxiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",EZTV-1
 http://oh.eztv.vip/live/eztv1.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",FILEM MANTAP
@@ -5899,6 +5977,12 @@ https://tv123.cc.cd/live.php?ch=2294&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO Family
 http://185.44.67.64:53874/proxy/0a0caa8e311af1bf.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO Family
+http://50.7.38.210:8072/Hbofamily/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO Hits
+http://50.7.38.210:8072/Hbohitshd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO Signature
+http://50.7.38.210:8072/Hbosignature/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO2
 http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=56105&extension=ts&play_token=TYYmi0O3a2
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",HBO3
@@ -6055,8 +6139,10 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/14550
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219163
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",IPTV星影
 http://1.203.174.137:8180/rtp/225.1.0.214:1025
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",JET综合
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",JET 综合
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",JET 综合
+http://50.7.38.210:8072/jettv_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",KLT-靖天国际台
 https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",KLT-靖天国际台
@@ -6081,14 +6167,16 @@ http://37.27.111.214:8080/live/3/hls.m3u8
 rtmp://f13h.mine.nu:1935/sat/tv761
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",MOMO综合
 http://sg.jjg.ccwu.cc/stream/live1248.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",MoMoTV
-rtmp://f13h.mine.nu/sat/tv761
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",MoMoTV
-https://tv123.cc.cd/live.php?ch=794&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=b55d82b2a71cc9cf6446b09522a18dfce10c03162b4a5fba8b63a1a5a5660a41
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Momo 1
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV04.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Momo 2
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV05.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Momo TV
+rtmp://f13h.mine.nu/sat/tv761
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Momo TV
+https://tv123.cc.cd/live.php?ch=794&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=b55d82b2a71cc9cf6446b09522a18dfce10c03162b4a5fba8b63a1a5a5660a41
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Momo TV
+http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Movie Music by Stingray
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/1020800/manifest.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Movie Music by Stingray
@@ -6347,6 +6435,8 @@ http://aktv_stream1.m16tv.cfd/stream/aktv/rockaction/AKTV.m3u8
 https://hami.gxdx.org/hami/2005.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ROCK Entertainment
 https://tv123.cc.cd/live.php?ch=814&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=6a7d4933507938ec690ffa8d5c2da438fe0b9a5b099b5bcda3b8511796135290
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ROCK Entertainment
+http://50.7.38.210:8072/Rockentertain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ROCK Extreme
 https://tv123.cc.cd/live.php?ch=671&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=1b28a714c64aba138c90a514d278a486274296d4df5e7d54c3db6a9e084bd502
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",RTHK港台电视33
@@ -6413,6 +6503,8 @@ http://45.192.97.170:8880/play/11546.m3u8
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Red Bull TV
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221254
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",Rock Actions
+http://50.7.38.210:8072/Rockaction/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",SBSDrama
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=sbsk-drama&channel_id=newid_008&mpf=c064f5f4-39af1962-7c36be2c&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=474ab4cb-5d47aa0a-84d0cbca-2a3730a6&ads.live=%5BCONTENT_LIVE%5D&ads.deviceid=%5BDEVICE_ID%5D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ua=%5BUA%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdpr_consent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.us_privacy=%5BUS_PRIVACY%5D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.appname=%5BAPP_NAME%5D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.fck=%5BFCK%5D&ads.viewsize=%5BVIEWSIZE%5D&ads.givn=%5BNONCE%5D
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",SET International
@@ -6528,6 +6620,8 @@ http://70.39.201.210/gatt/?id=gat%3A%3Atvb-hdn
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB黄金华剧
 http://70.39.201.210/gatt/?id=gat%3A%3Atvb-chinese-drama
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB金曲
+https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB金曲
 http://70.39.201.210/gatt/?id=gat%3A%3Atvb-jq
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB经典台
 http://45.192.97.170:8880/play/390462.m3u8
@@ -6562,9 +6656,13 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB少儿
 http://70.39.201.210/gatt/?id=gat%3A%3Atvb-kids
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB生活
+https://hrtv.118138.xyz/hr/VFZC55Sf5rS7.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB生活
 http://70.39.201.210/gatt/?id=gat%3A%3Atvb-life
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB生活
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB识食
+https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB识食
 http://70.39.201.210/gatt/?id=gat%3A%3Atvb-ss
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB识叹
@@ -6703,6 +6801,8 @@ http://185.44.67.64:53874/proxy/eec374cc1e8d1626.m3u8
 https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB 星河
 http://cdn5.163189.xyz/163189/tvbxh
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB 星河 Xing He
+http://50.7.38.210:8072/Xinhe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB 星河粤
 https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB 粤语片
@@ -6730,6 +6830,8 @@ https://cdn6.cc.cd/163189/j1
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
 http://cdn6.123.rr.kg/163189/j1
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
+https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
 http://cdn5.163189.xyz/163189/j1
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
 https://bcovlive-a.akamaihd.net/e360e3f9895c4fae99b133ec8dc20f01/us-west-2/5324042807001/4a3bca5b047b4564b18bb12dfa26ba62/playlist_ssaiM.m3u8
@@ -6743,8 +6845,6 @@ https://tv123.cc.cd/live.php?ch=2137&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 https://tv123.cc.cd/live.php?ch=2378&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=9972aadd43e093b5f06ce40982f6fdf2c27afb332b5f4896a9082510eeb0953b
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
 https://iptv.yang-1989.xyz/hk/pcywfr.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J1
-http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269835.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J2
 https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVB J2
@@ -6847,6 +6947,8 @@ http://125.227.210.55:8187/VideoInput/play.ts
 http://litv.zapi.us.kg/?id=4gtv-4gtv068
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS欢乐台
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS欢乐台
+http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS精采
 http://45.192.97.170:8880/play/390473.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS精采
@@ -6901,8 +7003,12 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269833.ts
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269918.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS ASIA
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1052643.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBS ASIA
+http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBSNews
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBe
+https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBe
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269832.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",TVBe
@@ -7013,14 +7119,14 @@ https://tv123.cc.cd/live.php?ch=698&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 http://aktv-stream.m16tv.cfd/stream/aktv3/zoomoo/AKTV.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",ZOO MOO
 http://aktv.top/AKTV/live/aktv3/zoomoo/AKTV.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达日华
+https://hrtv.118138.xyz/hr/54ix5bCU6L6-5pel5Y2O.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达体育2
 http://50.7.234.10:8278/eltasport2_twn/playlist.m3u8?tid=MB2B3966739039667390&ct=19249&tsum=20bdbd3a22909e8d89aabe7a923c8c5b
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达影剧
 https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达影剧
 http://extraott.com:80/live/7921751389/6097373662/5546.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达综合
-https://hrtv.118138.xyz/hr/54ix5bCU6L6-57u85ZCI.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱尔达综合
 http://ktpremium.world:2095/live/80996723/20332/900865.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",爱星影视
@@ -7173,6 +7279,8 @@ https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
 http://61.221.215.25:8800/hls/55/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大第一台
 http://50.7.38.210:8072/badafirst/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大第一台
+http://50.7.38.210:8072/badafirst/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大精彩台
@@ -7187,12 +7295,16 @@ https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 http://61.221.215.25:8800/hls/39/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大戏剧
 http://50.7.38.210:8072/badadrama/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大戏剧
+http://50.7.38.210:8072/badadrama/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大娱乐
 http://45.192.97.170:8880/play/390477.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大娱乐
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大娱乐
 http://70.39.201.210/gatt/?id=gat%3A%3Agtv-yule
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大娱乐
+http://50.7.38.210:8072/badaentertain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大综合台
 http://45.192.97.170:8880/play/390478.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大综合台
@@ -7201,6 +7313,8 @@ https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 https://tv123.cc.cd/live.php?ch=778&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=abd247585419621cd09ea3887f0c00d13033c81c7eecd77f981b1df44754d560
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大综合台
 http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八大综合台
+http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八度空间
 https://cdn.qd.je/163189.php?id=8tv
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",八度空间
@@ -7241,14 +7355,26 @@ https://tv123.cc.cd/live.php?ch=860&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 https://live-hls-web-aje.getaj.net/AJE/02.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",半岛新闻
 https://live-hls-web-aje.getaj.net/AJE/01.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯高球1
+http://50.7.38.210:8072/bosigolf1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯高球2
+http://50.7.38.210:8072/bosigolf2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯魅力
 rtmp://f13h.mine.nu:1935/sat/md021
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯网球
 rtmp://f13h.mine.nu:1935/sat/md031
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯网球
 http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=11171012&ct=18052&tsum=60e34d4c4a30c521cd539b83697dfb0f
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯网球
+http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯无限
 http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯无限
+http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯运动1
+http://50.7.38.210:8072/bosisport1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯运动2
+http://50.7.38.210:8072/bosisport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯运动二台
 http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",博斯运动一台
@@ -7271,24 +7397,30 @@ http://ktpremium.world:2095/live/80996723/20332/995284.ts
 https://vd2.bdstatic.com/mda-pabcjgycy75qd28g/576p/h264/1673514880213259882/mda-pabcjgycy75qd28g.mp4
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",长江七号
 https://vip.ffzy-play6.com/20221022/1070_3b7b263a/index.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",车迷TV
+https://hrtv.118138.xyz/hr/6L2m6L-3VFY.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",车站奇遇-蔡明潘长江
 https://vd3.bdstatic.com/mda-qawkdqae4p8cf3ch/sc/cae_h264/1706796688379722525/mda-qawkdqae4p8cf3ch.mp4
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",陈奕迅《Eason’s Life 2013香港演唱会 完整版》
 https://vd2.bdstatic.com/mda-nmn90etbajxggvpb/576p/h264/1671777371048275385/mda-nmn90etbajxggvpb.mp4
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",创世电视
 https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱1
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱1台
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱1
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱1台
 https://pulltv2.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱1台
+http://50.7.38.210:8072/daai_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2台
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2台
 https://pulltv1.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2台
 http://pulltv2.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2台
 http://pulltv1.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱2台
+http://50.7.38.210:8072/daai2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱电视台
 https://tv123.cc.cd/live.php?ch=773&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=7b0854d3413686c50a368ca516ad6f22b2a35ef1af34984b60166f93f09c5dd6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",大爱海外
@@ -7401,6 +7533,8 @@ https://stream1.freetv.fun/dong-sen-chao-shi-4.m3u8
 https://stream1.freetv.fun/dong-sen-chao-shi-7.ctv
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森超视
 http://tianhewan.top/ZIPP.php?url=http://211.72.65.236:8525/.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森超视
+http://50.7.38.210:8072/ettvsuper/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森超视美洲台
 http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森电影台
@@ -7531,6 +7665,8 @@ http://122.117.71.103:8515/http/61.222.53.250:8081/hls/63/805/ch09.m3u8
 http://50.7.234.10:8278/yoyo_twn/playlist.m3u8?ct=17874&tid=m84c9b210bc7f11269156&tsum=51340c8fb7ca02ab978ee0791843501d
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森幼幼
 https://iptv.yang-1989.xyz/tw/gp368x.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森幼幼
+http://50.7.38.210:8072/yoyo_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森中国台
 http://38.64.72.148/hls/modn/list/2003/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森中国台
@@ -7553,6 +7689,8 @@ http://tianhewan.top/ZIPP.php?url=http://211.72.65.236:8524/.m3u8
 https://h5cdn3.kylintv.tv/live/ebcvtv_iphone.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东森综合2台
 https://www.youtube.com/watch?v=cimbpAZUjzw
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",动物星球
+https://hrtv.118138.xyz/hr/5Yqo54mp5pif55CD.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东亚超级联赛 香港东方VS桃园璞园领航猿 赛场原声 15:50
 http://113.98.11.46:3000/968074653
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",东亚超级联赛 香港东方VS桃园璞园领航猿 英文解说 15:50
@@ -7647,6 +7785,8 @@ http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
 http://aktv_stream1.m16tv.cfd/stream/aktv/null-17/AKTV.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡财经
 https://www.youtube.com/watch?v=eA6Aczd3FZM
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡商业
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5ZWG5Lia.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡新闻台
 rtmp://f13h.mine.nu/sat/tv581
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡新闻台
@@ -7655,6 +7795,8 @@ rtmp://f13h.mine.nu:1935/sat/tv581
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡新闻台
 https://tv123.cc.cd/live.php?ch=2339&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=bed9d8a60df4858dbbeef0f311689a20573e9dee332177cebf02d4f35acc1806
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",非凡新闻台
+http://50.7.38.210:8072/feifannews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",凤凰传奇-华夏传说
 http://antiserver.kuwo.cn/anti.s?rid=MUSIC_40828850&response=res&format=mp4&type=convert_url
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",凤凰传奇-今生的缘
@@ -7837,6 +7979,8 @@ http://livetv.skycf.eu.org/live.m3u8?c=8
 http://211.72.174.95:8116/0.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",公视台语
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1111.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",公视台语
+http://50.7.38.210:8072/ctv2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",公视戏剧
 https://cdn12.178.indevs.in/163189/gsxj
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",公视戏剧
@@ -7855,6 +7999,8 @@ http://38.64.72.148/hls/modn/list/4025/chunklist1.m3u8
 https://c958c7-ceb9ea-ea3a.kylintv.tv/live/gdtv2_iphone.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",好消息2
 https://7612-5516-affc-d88b.kylintv.tv/live/gdtv2_iphone.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",好消息2
+http://50.7.38.210:8072/good2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",好消息2真理造就
 http://50.7.38.210:8072/good2_twn/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",好消息电视台
@@ -7949,6 +8095,8 @@ https://www.youtube.com/watch?v=0ePhPlTJbGo
 https://tv123.cc.cd/live.php?ch=2330&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=9240516ba85870fe82c3ff929037d3d306101d5b1b74b95aa073e6bda205262e
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",华艺中文台
 http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",华艺中文台
+http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",寰宇台湾
 http://ktpremium.world:2095/live/80996723/20332/1003301.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",寰宇新闻财经
@@ -8010,6 +8158,8 @@ https://cdn12.178.indevs.in/163189/jgbdx
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
 https://cdn12.178.indevs.in/163189/5479c245d9d580b5
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
+https://hrtv.118138.xyz/hr/6YeR5YWJ5biD6KKL5oiP.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
 http://cdn5.163189.xyz/163189/jgbdx
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
 http://cdn5.163189.xyz/163189/jgbdx2
@@ -8019,8 +8169,6 @@ https://tv123.cc.cd/live.php?ch=567&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 https://tv123.cc.cd/live.php?ch=845&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=981ac153edecd3ae88516500aba1b7dd588d2d85828bc0ccb70aead716e98f46
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
 https://tv123.cc.cd/live.php?ch=2397&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=713cc44578537d6ae649bef8ecfd8b3400dc6f1214af43ef6bfc675e9347ae8c
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",金光布袋戏
-https://tv123.cc.cd/live.php?ch=2465&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=5bae1ac147a140b5569e34694d58781df54db27f95c1f5a0be636c7c9d7026f0
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",镜电视新闻台
 http://45.192.97.170:8880/play/1309.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",镜电视新闻台
@@ -8053,6 +8201,10 @@ https://tv123.cc.cd/live.php?ch=849&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 https://tv123.cc.cd/live.php?ch=2455&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=1e59d045922bc9a27b0ff0db5b4d178a511f34ae726bbd49756e155aa90abfd5
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖天电影台
 http://aktv.top/AKTV/live/aktv/null-6/AKTV.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖天国际
+http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖天卡通
+http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖天戏剧
 https://cdn12.178.indevs.in/163189/jtxj
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖天戏剧
@@ -8112,7 +8264,11 @@ https://cdn12.178.indevs.in/163189/jyxj
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖洋戏剧
 https://cdn12.178.indevs.in/163189/5c1cf6af04d96cb4
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖洋戏剧
+https://hrtv.118138.xyz/hr/6Z2W5rSL5oiP5Ymn.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",靖洋戏剧
 https://stream1.freetv.fun/jing-yang-xi-ju-1.ctv
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",客家电视台
+https://hrtv.118138.xyz/hr/5a6i5a6255S16KeG5Y-w.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",昆仑决KLF
 http://45.192.97.170:8880/play/11692.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",莱纳电影
@@ -8267,6 +8423,10 @@ http://70.39.201.210/gatt/?id=gat%3A%3Altv-ie
 http://cdn5.163189.xyz/163189/lhyp
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",龙华洋片
 https://cdn8.163189.xyz/live/lhyp/stream.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",龙华洋片
+http://50.7.38.210:8072/lunghuawestern_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",龙祥电影
+http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",龙祥时代
 https://cdn.qd.je/163189/lxsd
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",龙祥时代
@@ -8355,6 +8515,8 @@ https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 https://tv123.cc.cd/live.php?ch=770&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=5cc519435f7006fbe1b3c53731ec9a7915de44e8f5785f8e23a56c4dbaac8eb2
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视第一
 https://tv123.cc.cd/live.php?ch=2261&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=ed44f2db5e5ff4103da711532a33605957e38a885953a44f9f52f8494fb7f661
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视第一
+http://50.7.38.210:8072/lunghuajingdian_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视旅游
 http://45.192.97.170:8880/play/390484.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视旅游
@@ -8373,6 +8535,8 @@ https://tv123.cc.cd/live.php?ch=771&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 https://tv123.cc.cd/live.php?ch=2291&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=92b76a3a4e4dfdc3f74bdb14529cce70c26dafbeb329c85828087bd2b8b06312
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视台湾
 http://ktpremium.world:2095/live/80996723/20332/918589.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视台湾
+http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视戏剧馆
 https://www.youtube.com/watch?v=eP5gJqD8vB8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视新闻台
@@ -8393,6 +8557,8 @@ https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 https://tv123.cc.cd/live.php?ch=799&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=9092f4443759879c56827734020de5ee7d4cc2e4e76fc45d873f573432a3315d
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视新闻台
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视影剧
 https://cdn.qd.je/163189/msyj
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",民视影剧
@@ -8459,6 +8625,8 @@ http://198.16.100.186:8278/niandainews_twn/playlist.m3u8?tid=MBCB918442389184423
 http://50.7.234.10:8278/niandainews_twn/playlist.m3u8?tid=m062d2322888417909285&ct=17874&tsum=da6e0908f8df0e85b37f9d93167b9fcd
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",年代新闻
 http://free.cnlive.club/channel/49184630.m3u8?q=111.170.171.148
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",年代新闻
+http://50.7.38.210:8072/niandainews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",千禧经典
 https://cdn3.indevs.in/stream/live/tvbc/
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",千禧经典
@@ -8473,6 +8641,8 @@ http://aktv.top/AKTV/live/aktv/null-15/AKTV.m3u8
 http://cdn9.163189.xyz/smt3.1.1.php?id=Tvbclassic
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",千禧经典
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",千禧经典
+http://50.7.38.210:8072/Tvbclassic/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立财经iNEWS
 https://www.youtube.com/watch?v=pF507BLtbqU
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立都会
@@ -8483,6 +8653,8 @@ https://tv123.cc.cd/live.php?ch=2300&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 http://ktpremium.world:2095/live/80996723/20332/1003300.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立都会
 http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立都会
+http://50.7.38.210:8072/sanlidouhui/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立国际台
 http://mypanel-4k.com:80/me52pjdqa6/dt2t9r16ja/283889
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立国际台
@@ -8495,12 +8667,20 @@ https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 http://ktpremium.world:2095/live/80996723/20332/515184.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立iNEWS
 http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立iNEWS
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立闽南
+http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立台湾
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立戏剧
 http://61.221.215.25:8800/hls/41/index.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立戏剧
 https://tv123.cc.cd/live.php?ch=2298&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=99cc5c2d9c271a7ae6011c6efb2e46ce34e33e4408a8c40bf97d9abaf81cf548
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立戏剧
 http://ktpremium.world:2095/live/80996723/20332/918593.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立戏剧
+http://50.7.38.210:8072/sanlixiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立新闻
 https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立新闻
@@ -8527,6 +8707,8 @@ https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 http://ktpremium.world:2095/live/80996723/20332/877054.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立综合
 http://ktpremium.world:2095/live/80996723/20332/995282.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三立综合
+http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",三七电影V
 http://45.192.97.170:8880/play/11712.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",上海新视觉
@@ -8567,6 +8749,8 @@ http://ktpremium.world:2095/live/80996723/20332/515021.ts
 http://aktv-stream.m16tv.cfd/stream/taiwan/null-3/AKTV.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视
 http://165.1.79.200:9000/live.m3u8?c=72
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视
+http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视财经
 http://45.192.97.170:8880/play/390481.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视财经
@@ -8603,12 +8787,12 @@ https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 https://tv123.cc.cd/live.php?ch=2256&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=03d08b5d6b7e723dc55a1cee7407dde0f804988ba1ecaf9d08b992e8c7642ad6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视新闻台
 http://ktpremium.world:2095/live/80996723/20332/515200.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视新闻台
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
 http://220.135.241.47:8316/0.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
 http://mypanel-4k.com:80/me52pjdqa6/dt2t9r16ja/283891
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
-https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
 https://tv123.cc.cd/live.php?ch=2288&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=1a9ce4051044bdab5f4ede116a301d175b75c72307244a41ec199d92553d099c
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
@@ -8617,6 +8801,8 @@ http://70.39.201.210/gatt/?id=gat%3A%3Attv-metro
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269928.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
 http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台视综合
+http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台湾古典音乐电
 http://59.120.88.155:8000/live.mp3
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",台湾剧专区
@@ -8693,6 +8879,8 @@ https://tv123.cc.cd/live.php?ch=570&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 https://tv123.cc.cd/live.php?ch=2416&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=08deb3422b9268fcbe5f790ba62abce3a9ea4f97002dc43b995c99e0a1e4ae5d
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",天映频道
 http://ktpremium.world:2095/live/80996723/20332/910937.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",天映频道国
+http://50.7.38.210:8072/Celestial/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",天映新加坡
 http://cdn10.123.rr.kg/163189/typd/
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",天映新加坡
@@ -8727,10 +8915,14 @@ https://tv123.cc.cd/live.php?ch=2314&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 http://ktpremium.world:2095/live/80996723/20332/900848.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来精彩
 http://extraott.com:80/live/7921751389/6097373662/5494.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来精彩
+http://50.7.38.210:8072/videolandspecial_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来日本
 rtmp://f13h.mine.nu/sat/tv771
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来日本
 rtmp://f13h.mine.nu:1935/sat/tv771
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来日本
+http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来体育
 https://cdn.qd.je/163189/wlty
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来体育
@@ -8766,8 +8958,6 @@ http://122.117.71.103:8532/http/61.222.53.250:8081/hls/69/811/ch33.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
 rtmp://f13h.mine.nu/sat/tv701
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
-https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
 https://tv123.cc.cd/live.php?ch=2145&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=ea79e5096fa7077dab3bed924b6187ddd9825e90ea932df69a69a45ee4bd47fd
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
 https://hls-gateway.vpstv.net/streams/477081.m3u8
@@ -8775,10 +8965,14 @@ https://hls-gateway.vpstv.net/streams/477081.m3u8
 https://live.catvod.com/live.php?id=videolandyule
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
 http://zby.lskk.top/cdnlive.php?mode=play&id=74cc4c3b644c367a8b56dea754e67692&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来育乐台
+http://50.7.38.210:8072/videolandyule/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来综合台
 https://tv123.cc.cd/live.php?ch=2143&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=29da3657908ac42b993bc3e1a1d3dc6a48cf8b6cfe74bf2ac05a9f24a403d4e8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来综合台
 http://extraott.com:80/live/7921751389/6097373662/5490.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",纬来综合台
+http://50.7.38.210:8072/videolandzonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无际电影
 http://45.192.97.170:8880/play/11732.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线Plus
@@ -8787,6 +8981,8 @@ http://php.jdshipin.com:8880/smt.php?id=j2_twn
 http://php.jdshipin.com:8880/smt.php?id=jade_twn
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线华丽
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线华丽粤
+http://50.7.38.210:8072/Wlt/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线淮安
 http://live1.habctv.com/ysylsl/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线卫星新闻台
@@ -8827,6 +9023,8 @@ http://cdn5.163189.xyz/163189/wxxw
 http://cdn5.163189.xyz/163189/wxxwt
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线娱乐备
 http://v2h.jdshipin.com/enew/enew.stream/chunklist.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线娱乐新闻
+http://50.7.38.210:8072/Tvbentertainment/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",无线资讯
 https://ha.jmied.com/aa/aa.flv?auth_key=1661958232-0-0-3d9174957759709f8b53448167c0b6f6
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",香港电影
@@ -8933,14 +9131,18 @@ http://route.079915.xyz:4022/rtp/239.3.1.94:4120
 rtp://239.3.1.94:4120
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",许昌莲花湾
 http://45.192.97.170:8880/play/370483.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",亚洲旅游
+https://hrtv.118138.xyz/hr/5Lqa5rSy5peF5ri4.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",叶丽仪45年香港情演唱会
 https://h5vod.kylintv.tv/vod/vol26/hd/20150901/hdyly45nxgq0qt/hdyly45nxgq0qt.mp4/hdyly45nxgq0qt_1_1600_ipad.mp4.m3u8
-#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",壹电视
-https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",壹电视电影
 http://45.192.97.170:8880/play/390471.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",壹电视电影
 https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",壹电视旅游
+https://hrtv.118138.xyz/hr/5aO555S16KeG5peF5ri4.m3u8
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",壹电视戏剧
+https://hrtv.118138.xyz/hr/5aO555S16KeG5oiP5Ymn.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",易中天
 http://live.nctv.top/huya.php?id=11602032
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",优视
@@ -9007,6 +9209,8 @@ http://ktpremium.world:2095/live/80996723/20332/726090.ts
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中视经典
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOC8wLnRz&key=888
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中视经典
+http://50.7.38.210:8072/zhongshi_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中视闽南
 rtmp://f13h.mine.nu/sat/tv091
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中视闽南
@@ -9081,6 +9285,8 @@ https://tv123.cc.cd/live.php?ch=2156&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 https://iptv.yang-1989.xyz/tw/d3nq4z.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天娱乐
 https://histar.zapi.us.kg/?id=cti-yule
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天娱乐
+http://50.7.38.210:8072/ctient/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天综合
 https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天综合
@@ -9089,6 +9295,8 @@ https://tv123.cc.cd/live.php?ch=2155&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 https://iptv.yang-1989.xyz/tw/jtma9t.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天综合
 http://ktpremium.world:2095/live/80996723/20332/1003299.ts
+#EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中天综合
+http://50.7.38.210:8072/ctizhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中旺电视
 http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
 #EXTINF:-1 group-title="❤️港澳台>🐎港澳台",中旺电视
@@ -27387,6 +27595,8 @@ https://live.antenna-tv.com/kriminal-film/index.m3u8
 http://tv.cloudcdn.me:80/live.ts?channelId=128494&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>🐎广播",ASTRO CRICKET
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1274760.ts
+#EXTINF:-1 group-title="❤️其他>🐎广播",ASTRO CRICKET
+http://50.7.38.210:8072/Acricket/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>🐎广播",AXNCrime
 http://88.212.7.14/live/viasat_film/index.m3u8
 #EXTINF:-1 group-title="❤️其他>🐎广播",AlcanceFMPLAYTV
@@ -27607,6 +27817,8 @@ http://45.63.116.205/hls/stream1.m3u8
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/792253.ts
 #EXTINF:-1 group-title="❤️其他>🐎广播",SKY SPORTS CRICKET
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1274763.ts
+#EXTINF:-1 group-title="❤️其他>🐎广播",SKY SPORTS CRICKET
+http://50.7.38.210:8072/tiankongcricket/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>🐎广播",SUPERSPORT CRICKET
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1274762.ts
 #EXTINF:-1 group-title="❤️其他>🐎广播",Scripps News
@@ -29943,6 +30155,8 @@ https://jmp2.uk/stvp-US4800001W5
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/213872.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ABC News
 https://ghp.ci/https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV24.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",ABC News
+http://50.7.38.210:8072/abcnews_glo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ABC News Australia
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ABC News Australia
@@ -30301,6 +30515,8 @@ https://streamtv.mediasector.es/hls/activatv/index.m3u8
 https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AcustikTV
 https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Adithya
+http://50.7.38.210:8072/Adithya/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AdrenalinaPuraTV
 https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AdultSwim
@@ -30449,6 +30665,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624
 http://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Al-Hijrah
+http://50.7.38.210:8072/Alhijrah/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Al-Hijrah backup
+http://50.7.38.210:8072/Alhijrah_backup/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Al-Manar
 https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Al-SouriyaTV
@@ -30491,6 +30711,8 @@ https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AlQaheraNews
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",AlQuran AlKareem
+http://50.7.38.210:8072/AlQuran/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AlSharqiyaNews
 https://indexforce.com/newshighres/mystream/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AlYaumTV
@@ -30555,6 +30777,8 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AlkassTwo
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",All the Kpop
+http://50.7.38.210:8072/allthekpop_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AllRealitybyWEtv
 https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AllTimeMovies
@@ -30591,6 +30815,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221376
 https://d24l3uppudokci.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AlzargaTV
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Amarin
+http://50.7.38.210:8072/amarin_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AmarinTV
 https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Amazon Sat
@@ -30621,6 +30847,10 @@ https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AmritaTV
 https://ddash74r36xqp.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",AnTV
+http://50.7.38.210:8072/Antv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",AnTV
+http://50.7.38.210:8072/viet_antv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Ananda Barta
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AnandaTV
@@ -30649,6 +30879,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219143
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Animal Planet
+http://50.7.38.210:8072/AnimalPlanet/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AnimalPlanetEurope
 http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AnimalPlanetLatinAmerica
@@ -30667,6 +30899,8 @@ http://aktv-stream.m16tv.cfd/stream/aktv3/animaxhk/AKTV.m3u8
 http://aktv.top/AKTV/live/aktv3/animaxhk/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Animax
 http://aktv_stream1.m16tv.cfd/stream/aktv3/animaxhk/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Animax
+http://50.7.38.210:8072/Animax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AnimaxAsiaIndia
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Anime Zone TV
@@ -30697,6 +30931,8 @@ https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
 https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ApnaPunjabTV
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Apps TV
+http://50.7.38.210:8072/appongoogle_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Arabi TV
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ArchivosForenses
@@ -30717,6 +30953,8 @@ https://tv123.cc.cd/live.php?ch=395&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 http://tv.cloudcdn.me:80/live.ts?channelId=133069&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Arirang
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/69161.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Arirang
+http://50.7.38.210:8072/arirang_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Arirang TV
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Arirang TV
@@ -30733,8 +30971,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/play
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AsharqDocumentary
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Asianet
+http://50.7.38.210:8072/asianet_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Asianet News
 https://jmp2.uk/stvp-IN800012RO
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Asianet News
+http://50.7.38.210:8072/asianetnews_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AsianetMovies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Astrahan.RuSport
@@ -30753,6 +30995,8 @@ http://138.59.177.78:9999/play/a0fv/index.m3u8
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Augsburg TV
 http://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Aura
+http://50.7.38.210:8072/Aura/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AuroraMediaFilms
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",AutenticHistory
@@ -30765,6 +31009,10 @@ https://hls.avang.live/hls/stream.m3u8
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Avatar:AlendadeAang
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Awani
+http://50.7.38.210:8072/Awani/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Awesome TV
+http://50.7.38.210:8072/Dsangat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",B4UBhojpuri
 https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",B4UKadak
@@ -30783,6 +31031,10 @@ https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 https://tv123.cc.cd/live.php?ch=2270&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=ece462bc9699bcc8f61686bda16242f6096c16baa594eda707c06f1467937515
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC
 http://fl2.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BBC 1
+http://50.7.38.210:8072/bbc1_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BBC 2
+http://50.7.38.210:8072/bbc2_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Earth
@@ -30791,10 +31043,16 @@ https://hls.iill.top/api/BBC-Earth/index.m3u8
 http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Earth
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Earth
+http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Earth Lifestyle
+http://50.7.38.210:8072/bbclifestyle_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Home & Garden
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Lifestyle
 https://hls.iill.top/api/BBC-Lifestyle/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BBC Lifestyle
+http://50.7.38.210:8072/lifetime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC NEWS F
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1382478.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BBC News
@@ -30951,12 +31209,22 @@ https://www.youtube.com/watch?v=X7u-nh7tCqY
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BOXTV
 http://213.91.179.28:8000/play/a0an
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BPTV 2
+http://50.7.38.210:8072/viet_bptv2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BRIDGE
 http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BRT
+http://50.7.38.210:8072/viet_brt/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BS-TBS
+http://50.7.38.210:8072/bstbs_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BSアニマックス
 https://stream01.willfonk.com/live_playlist.m3u8?cid=BS236&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BSジャパン 181
+http://50.7.38.210:8072/bs181_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BSテレ东
 https://stream01.willfonk.com/live_playlist.m3u8?cid=BS171&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+#EXTINF:-1 group-title="❤️其他>☘️未分类",BSフジ BS Fuji
+http://50.7.38.210:8072/bsfuji_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BTATV
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BTV国际
@@ -30981,6 +31249,10 @@ http://113.98.11.46:3000/970443214
 http://113.98.11.46:3000/970443256
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BWF 羽毛球经典回顾-年终总决赛决赛 伪直播 18:00
 http://113.98.11.46:3000/970443268
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Baby TV
+http://50.7.38.210:8072/babytv_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Baby TV Eng
+http://50.7.38.210:8072/Babytv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BabySharkTV
@@ -31065,6 +31337,10 @@ https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BeninTVJunior
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Berita Satu
+http://50.7.38.210:8072/BeritaSatu_eko/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Bernama
+http://50.7.38.210:8072/Bernama/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Best TV
 http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BestClasicosTV
@@ -31125,6 +31401,8 @@ https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Bloomberg Asia
 https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Bloomberg News
+http://50.7.38.210:8072/bloomberg_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Bloomberg Originals
 https://jmp2.uk/stvp-USAJ30000041W
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Bloomberg Originals
@@ -31191,6 +31469,8 @@ https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Boing
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Bollyone
+http://50.7.38.210:8072/Bollyone/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Bollywood
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Bollywood
@@ -31205,6 +31485,8 @@ https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BonanzaCA
 https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Boo
+http://50.7.38.210:8072/Boo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",BoogleBollywood
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Boom
@@ -31289,6 +31571,8 @@ http://113.98.11.46:3000/945800755
 http://113.98.11.46:3000/970744841
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBA 《球你别说了》圣诞大战! 全场回放 21:30
 http://45.192.97.170:8880/play/412729.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CBBC
+http://50.7.38.210:8072/cbbc_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBC NEWS CANADA
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/168540
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBC News
@@ -31339,6 +31623,10 @@ https://bcovlive-a.akamaihd.net/re8d9f611ee4a490a9bb59e52db91414d/us-east-1/7345
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/217983
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBS
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/217976
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CBS
+http://50.7.38.210:8072/cbshd_glo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CBS
+http://50.7.38.210:8072/cbs_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBS 11 HOUSTON
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/71672.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBS 2 KCBS
@@ -31423,6 +31711,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221321
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221226
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBS Sports Network USA
 http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CBSN
+http://50.7.38.210:8072/cbsn_glo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBSN BAY AREA
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1032468.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBSN BOSTON
@@ -31449,6 +31739,8 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1032475.ts
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1032476.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CBSN PITTSBURGH
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1032477.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CBeebies
+http://50.7.38.210:8072/Cbeebies/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CCTB高尔夫网球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gefwq
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CCTN
@@ -31459,6 +31751,8 @@ http://163.177.122.122:9901/tsfile/live/1037_1.m3u8
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CGNTV
 http://livees.cgtn.com/1000e/prog_index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CGNTV
+http://50.7.38.210:8072/cgntv_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CGNTV1
 http://live.cgtn.com/1000/prog_index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CGNTV2
@@ -31501,6 +31795,8 @@ http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&strea
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=156409
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CHN| GREAT WALL FRESH
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=156410
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CI
+http://50.7.38.210:8072/ci_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CI 罪案侦查频道
 https://tv123.cc.cd/live.php?ch=842&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=ff176fa262381711380da4ff133f0ee7da1ad264f4950ca23cd50c8fe1b71fd6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CINDIETV
@@ -31527,8 +31823,14 @@ http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=md272f875bb6916787346&ct=178
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNA
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1052455.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CNA
+http://50.7.38.210:8072/cna/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNA International
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221007
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CNA Japan
+http://50.7.38.210:8072/cna_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CNA backup
+http://50.7.38.210:8072/cna_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNA938
 https://14033.live.streamtheworld.com/938NOW_PREM.aac
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNAOriginals
@@ -31645,6 +31947,8 @@ https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/76564.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNN U
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/71493.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",CNN backup
+http://50.7.38.210:8072/cnn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNNBrasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CNNInternationalMENA
@@ -31705,6 +32009,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/218244
 https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CWGold
 https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Ca Mau TV
+http://50.7.38.210:8072/viet_camautv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CacciaePesca
 http://102.129.186.182:81/cacciapesca/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Cadena Elite
@@ -31801,12 +32107,14 @@ http://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19m
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Carousel
 https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Cartoon Network
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Cartoon Network
+http://50.7.38.210:8072/Cn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CartoonCartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CartoonClassics
 http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 group-title="❤️其他>☘️未分类",CartoonNetwork
-https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CartoonNetworkArabic
 http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",CartoonNetworkAsia
@@ -31861,6 +32169,8 @@ https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 http://aktv-stream.m16tv.cfd/stream/astro_a1/celestialmovies/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Cetelmon TV
 http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Ch 8
+http://50.7.38.210:8072/ch8_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Ch4TeenDocumentary
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ChacraTV
@@ -31871,6 +32181,10 @@ http://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Changsha News Channel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 3 Thailand
+http://50.7.38.210:8072/ch3_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 4
+http://50.7.38.210:8072/channel4_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 5
 http://ktpremium.world:2095/live/80996723/20332/25833.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 5
@@ -31881,6 +32195,10 @@ http://aktv-stream.m16tv.cfd/stream/aktv/channel5hd/AKTV.m3u8
 http://aktv.top/AKTV/live/aktv/channel5hd/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 5
 http://aktv_stream1.m16tv.cfd/stream/aktv/channel5hd/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 5 Thailand
+http://50.7.38.210:8072/ch5_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 7 Thailand
+http://50.7.38.210:8072/ch7_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 8
 http://ktpremium.world:2095/live/80996723/20332/25834.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Channel 8
@@ -31941,6 +32259,10 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 https://magnoliaa-cinelife-oando-n6z8u.amagi.tv/playlist/magnoliaA-cinelife-oando/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Cira TV
 http://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Citra
+http://50.7.38.210:8072/AAcitra/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Citra backup
+http://50.7.38.210:8072/AAcitra1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Citrico TV
 http://edge.essastream.com/citricotv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",City Eden KinoMistika
@@ -31991,6 +32313,10 @@ https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 http://45.192.97.170:8880/play/11190.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Colombeia
 http://200.59.191.177:8000/play/a0la/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Color
+http://50.7.38.210:8072/Colorhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Colors Tamil
+http://50.7.38.210:8072/Colorstam/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Colour Blind
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/manifest.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Comedy Central
@@ -32037,6 +32363,20 @@ https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 rtmp://f13h.mine.nu/sat/tv731
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN体育2
 rtmp://f13h.mine.nu/sat/tv741
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 1
+rtmp://f13h.mine.nu:1935/sat/tv731
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 1
+http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 1
+http://50.7.38.210:8072/golfchannel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 1
+http://50.7.38.210:8072/dazn1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 2
+rtmp://f13h.mine.nu:1935/sat/tv741
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 2
+http://sg.jjg.ccwu.cc/stream/live1072.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN 2
+http://50.7.38.210:8072/dazn2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN CHAMPIONSHIP
 http://tv.cloudcdn.me:80/live.ts?channelId=132806&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN DE 1
@@ -32047,16 +32387,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=10223&deviceMac=00:1A:79:F
 http://tv.cloudcdn.me:80/live.ts?channelId=125435&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN Golf
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221248
-#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN1
-rtmp://f13h.mine.nu:1935/sat/tv731
-#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN1
-http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN1Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
-#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN2
-rtmp://f13h.mine.nu:1935/sat/tv741
-#EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN2
-http://sg.jjg.ccwu.cc/stream/live1072.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZN3Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DAZNCombat
@@ -32181,10 +32513,16 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220947
 https://ghp.ci/https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DaVinci
 http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Daai TV
+http://50.7.38.210:8072/DaaiTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Dacha
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Danang TV1
+http://50.7.38.210:8072/viet_danangtv1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Danang TV2
+http://50.7.38.210:8072/viet_danangtv2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DanceTelevision
@@ -32259,14 +32597,24 @@ https://tv123.cc.cd/live.php?ch=1420&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 https://tv123.cc.cd/live.php?ch=1825&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=023863ed2ccbc84c7f312b36c4bebc8c3cfde4114c12753710dc990f4fbeabb1
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery
 https://cc.qquu.bid/nas2-hotel/stream/live1002.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery
+http://50.7.38.210:8072/discoveryhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Asia
 https://tv123.cc.cd/live.php?ch=1584&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=b74d052ac152a8ee915b715fd8175149f2f43a4b5ac316a29803a8e954ac3169
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Asia
 http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=m42a2d91d6f2413622196&ct=17874&tsum=3653c4c61f0a0443dbb256dc465b4715
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Kids Tamil
+http://50.7.38.210:8072/discoverykidtamil_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery SCI
+http://50.7.38.210:8072/discoverysc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Tamil
+http://50.7.38.210:8072/discoverytamil_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Turbo
 http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Discovery World Tamil
+http://50.7.38.210:8072/discoveryworldtam_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DiscoveryChannel
 http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DiscoveryChannelLatinAmerica
@@ -32329,6 +32677,8 @@ https://cdn.qd.je/163189/dreamworks
 https://cdn12.178.indevs.in/163189/dreamworks
 #EXTINF:-1 group-title="❤️其他>☘️未分类",DreamWorks梦工厂动画
 https://cdn12.178.indevs.in/163189/10395eb942c5a9b9
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Dreamworks
+http://50.7.38.210:8072/Dreamworks/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Drive + Speed
@@ -32349,8 +32699,18 @@ http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EBCLifelongLearning
 https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EBS 1
+http://50.7.38.210:8072/ebs1_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EBS Kids
+http://50.7.38.210:8072/ebskids_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EBS Plus2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EBS Plus2
+http://50.7.38.210:8072/ebsplus2_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EBS1TV
 https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EBS2
+http://50.7.38.210:8072/ebs2_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EBS2TV
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EBSEnglish
@@ -32359,8 +32719,6 @@ https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EBSPlus1
 https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 group-title="❤️其他>☘️未分类",EBSPlus2
-https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EL TV
 http://123.179.60.234:4022/rtp/239.29.1.113:5000
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EL TV
@@ -32455,6 +32813,8 @@ http://sb.err.ee/live/etv2.m3u8
 https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EWTN
 https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",EWTN
+http://50.7.38.210:8072/Ewtn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EWTN Espana
 http://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",EWTN Germany
@@ -32483,6 +32843,8 @@ https://d3cm8xyrjwa22p.cloudfront.net/30504/88896036/hls/master.m3u8?ads.xumo_ch
 http://streams2.sofast.tv/sofastplayout/11d7f7fd-9c12-4c8a-b1a8-e879821e2187_1000014907_HLS/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Enntivision
 http://edge.essastream.com/enntivision/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Entertain
+http://50.7.38.210:8072/Entertain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Epic Gardening TV
 https://d310j9emjmcwry.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Epsilon
@@ -32575,6 +32937,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221359
 https://i.mjh.nz/SamsungTVPlus/USBD12000255B.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",FIGHT SPORTS
 http://aktv-stream.m16tv.cfd/stream/astro_a1/ch85/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",FIGHT SPORTS
+http://50.7.38.210:8072/Fs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",FNTSY Sports Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221236
 #EXTINF:-1 group-title="❤️其他>☘️未分类",FOX
@@ -32713,6 +33077,8 @@ https://amg01546-ftv-fashiontv-xiaomi-i9oiw.amagi.tv/playlist/amg01546-ftv-fashi
 https://amg01546-ftv-fashiontv-xiaomi-i9oiw.amagi.tv/playlist/amg01546-ftv-fashiontv-xiaomi/cb553d1c7f6c648a9cd43e63d6ef42a1df246ffc087a8d6933fb4b926bc10f41e2e5af97b20cac7822fb0fd87f0b66413925924d8b2245d8d964a85a243e517e9b99ac7bc0894e50e98d1f5d7fe0214143ea0b15d7230624daba57098068ed345442ed0f230f33d5bb44fe7001cd86028b7a7f8bf9df03404765676ba61ccf9224c3edd42714983dff932372a75e26c7199604e6368ff19702cf69b66cc1168caa34b8f2aeb446b71b4126c24d9bea0f7fe99678b3833797c9936876a87e235f116f01c2f9a363339c4e4f50f9b09ef135bf5bf9802b856f20a840b67bc466c43af14993f347a4a8b5cb0d1677f49f1b7331fab4f1c4ab7c73b16ff0a7a9fa767f92f9660b2da05ad12c2f3787ee8b43f6a53ba2f675cbe5134c52a9bc4c988fbd90e0b69930e70cc4d3f18a33475a23211a9651ad8868c96990389fc71d25535a57effd71c195d24a3f7245e5d1068c0b7a59ba476818d45d9943b3e94b79be6c7b8eb0c18add5701/188/1280x720_2657600/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Fashion TV
 https://amg01546-ftv-fashiontv-xiaomi-i9oiw.amagi.tv/playlist/amg01546-ftv-fashiontv-xiaomi/cb553d1c7f6c648a9cd43e63d6ef42a1df246ffc087a8d6933fb4b926bc10f41e2e5af97b20cac7822fb0fd87f0b66413925924d8b2245d8d964a85a243e517e9b99ac7bc0894e50e98d1f5d7fe0214143ea0b15d7230624daba57098068ed345442ed0f230f33d5bb44fe7001cd86028b7a7f8bf9df03404765676ba61ccf9224c3edd42714983dff932372a75e26c7199604e6368ff19702cf69b66cc1168caa34b8f2aeb446b71b4126c24d9bea0f7fe99678b3833797c9936876a87e235f116f01c2f9a363339c4e4f50f9b09ef135bf5bf9802b856f20a840b67bc466c43af14993f347a4a8b5cb0d1677f49f1b7331fab4f1c4ab7c73b16ff0a7a9fa767f92f9660b2da05ad12c2f3787ee8b43f6a53ba2f675cbe5134c52a9bc4c988fbd90e0b69930e70cc4d3f18a33475a23211a9651ad8868c96990389fc71d25535a57effd71c195d24a3f7245e5d1068c0b7a59ba476818d45d9943b3e94b79be6c7b8eb0c18add5701/188/1920x1080_4716800/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Fashion TV
+http://50.7.38.210:8072/fashiontv_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Fashion_4K「时尚」
 https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Fatal飞雪
@@ -32747,6 +33113,8 @@ https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playl
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Food Network
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Food Network
+http://50.7.38.210:8072/Foodnetwork/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",For The Fans
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221369
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Foro
@@ -32817,6 +33185,8 @@ https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220950
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Freeform West
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Freesports
+http://50.7.38.210:8072/freesports_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Fuji TV
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Fujian Children's Channel
@@ -32867,6 +33237,8 @@ http://mg.hmysapp.cn:177/gdtv.php?id=99
 http://mg.hmysapp.cn:177/gdtv.php?id=102
 #EXTINF:-1 group-title="❤️其他>☘️未分类",GRTN文化
 http://mg.hmysapp.cn:177/gdtv.php?id=75
+#EXTINF:-1 group-title="❤️其他>☘️未分类",GTV
+http://50.7.38.210:8072/Gtv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",GTV网络棋牌
 http://117.8.143.247:8834/rtp/225.1.1.217:5002
 #EXTINF:-1 group-title="❤️其他>☘️未分类",GTV网络棋牌
@@ -32913,6 +33285,10 @@ https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
 https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Glory Kickboxing
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221263
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Gmm Channel
+http://50.7.38.210:8072/gmmchannel_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",GmmOne
+http://50.7.38.210:8072/gmmone_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Goal TV
 http://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",GolTV LatinoAmérica
@@ -32935,6 +33311,8 @@ https://live.streamingfast.net/osmflivech1.m3u8
 https://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Good Idea TV
 http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Goshop
+http://50.7.38.210:8072/Goshop/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Gospel Movie TV
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Great Wall Elite
@@ -32963,10 +33341,18 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221370
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HBO
 https://tv123.cc.cd/live.php?ch=2293&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=4820182a4252551f643a9b4311809983485413c4b57cd81091c182f3cdfff4df
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HBTV
+http://50.7.38.210:8072/viet_hbtv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HGTV
+http://50.7.38.210:8072/HGTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HISTORY
 http://37.27.111.214:8080/live/27/hls.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HISTORY
+http://50.7.38.210:8072/History/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HITS
 https://tv123.cc.cd/live.php?ch=838&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=d66c1bab73e4a237f758104ea48f49de0c6fc50b1c14c433ebb173541e65661a
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HITS
+http://50.7.38.210:8072/Hits/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HK| FAIRCHILD 2
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=90352
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HK| FAIRCHILD EAST
@@ -33033,6 +33419,10 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HTV 1 Houston Television
 http://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HTV 7
+http://50.7.38.210:8072/viet_htv7/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",HTV 9
+http://50.7.38.210:8072/viet_htv9/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HTV-1
 http://45.192.97.170:8880/play/1663.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HTV-2
@@ -33095,6 +33485,10 @@ http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
 http://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/hillsboroughcounty/G2155_002/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",History & Warfare Now
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",History Tamil
+http://50.7.38.210:8072/historytam_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Hits Movie
+http://50.7.38.210:8072/Hitsmovie/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Hobby Maker
 https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",HollyWire
@@ -33827,6 +34221,8 @@ http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
 https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",India Daily Live
 https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Indosiar
+http://50.7.38.210:8072/Indosiar/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Infinita TV
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",InsideOutside
@@ -33851,6 +34247,8 @@ https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Izzah TV
 https://streaming.radiosalamjambi.com/izzahtv.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",J the Kpop
+http://50.7.38.210:8072/jthekpop_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",J.E.K.A. Muzzik
 https://muzzik-live.morescreens.com/mts-4/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",J1
@@ -33871,6 +34269,10 @@ https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8
 https://stream1.freetv.fun/jsports-1-1.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",JSPORTS2
 https://stream1.freetv.fun/jsports-2-2.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",JTV
+http://50.7.38.210:8072/JTV_eko/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Jak TV
+http://50.7.38.210:8072/JakTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Japanim TV
@@ -33955,6 +34357,10 @@ https://tv123.cc.cd/live.php?ch=1573&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=17
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/543274.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",KBS World
 https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",KBS World
+http://50.7.38.210:8072/KBS/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",KBS World 24
+http://50.7.38.210:8072/kbsworld24_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",KBShinya
 http://45.192.97.170:8880/play/11301.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",KCAL
@@ -34083,6 +34489,8 @@ http://85.132.78.122:8050/hls/stream/index.m3u8
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Kerusso TV
 https://s.emisoras.tv:8081/kerussotv/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Kids TV
+http://50.7.38.210:8072/KidsTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Kinomix
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Kiss Kiss TV
@@ -34095,6 +34503,8 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Komaromi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Kompass TV
+http://50.7.38.210:8072/Kompass/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Kozoom TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Kulinar TV
@@ -34141,6 +34551,8 @@ http://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 http://118.122.2.29:9999/hls/47/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Life TV
 http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Lifestyle&amp;Fashion
+http://50.7.38.210:8072/Lifestyle/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Lifetime
 http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Lifetime Asia
@@ -34233,6 +34645,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221362
 https://mbc4-prod-dub-ak.akamaized.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MBC Masr
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MCOT
+http://50.7.38.210:8072/mcot_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MJ小林大人嗷
 http://45.192.97.170:8880/play/11329.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MK青凌
@@ -34249,6 +34663,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221242
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221244
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MMA TV.com
 http://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MNC TV
+http://50.7.38.210:8072/Mnctv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MQTV
 http://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MS NOW
@@ -34295,6 +34711,8 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
 https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MTV
+http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MTV 00s
 http://iuhqittr.otttv.pw/iptv/TH7AMEND7RFRKH77776RQDDT/31559/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MTV 80s
@@ -34331,6 +34749,8 @@ https://muzzik-live.morescreens.com/mts-6/playlist.m3u8
 http://45.192.97.170:8880/play/3672.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Madinah
+http://50.7.38.210:8072/sunnah_mido/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MagellanTV频道
 https://tv123.cc.cd/live.php?ch=887&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=5e02939aa8aaf51e26fa8041d1c184432f2132ee6d6e2f7adda2cd738caf3d0e
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Magic TV
@@ -34345,6 +34765,8 @@ https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8
 http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Majestad TV
 https://livetv.305streamhd.com:3667/live/majestadtvlive.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Makkal TV
+http://50.7.38.210:8072/Makkaltv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Makoi Varosi Televizio
 http://makomedia.mikrohalo.hu/hls/makotv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Manas TV
@@ -34355,6 +34777,20 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221266
 https://movil.ejeserver.com/live/mas23tv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Master TV
 http://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch CNA
+http://50.7.38.210:8072/Mewatch_cna/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch Ch 5
+http://50.7.38.210:8072/Mewatch_ch5/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch Ch 8
+http://50.7.38.210:8072/Mewatch_ch8/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch Ch U
+http://50.7.38.210:8072/Mewatch_chU/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch Suria
+http://50.7.38.210:8072/Mewatch_Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MeWatch Vasantham
+http://50.7.38.210:8072/Mewatch_Vasantham/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Mecca Live
+http://50.7.38.210:8072/quran_mido/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Med Muzik
 http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mediacorp Entertainment Chinese
@@ -34379,8 +34815,12 @@ http://streams2.sofast.tv/sofastplayout/b7867c83-0c17-4de2-a74b-beb972c4f342_100
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/bff8bd53-ee89-2c76-6a51-95a0003f7d96/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mercy and Truth Ministries Television
 https://angel.btbn.tv:5443/mtmtv/streams/live.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Metro TV
+http://50.7.38.210:8072/metrotv_eko/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mi Raza Canal
 http://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791ea506492f5bf73b63/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",MiaoMi
+http://50.7.38.210:8072/MiaoMi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Michael说大片
 http://45.192.97.170:8880/play/11278.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mir 24
@@ -34393,6 +34833,8 @@ https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
 https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mohabat TV
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Mono
+http://50.7.38.210:8072/mono_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Monumental Sports Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221258
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Monumental Sports Network Plus
@@ -34401,6 +34843,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221282
 http://stream.moranettv.hu/live/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MordonFreeman是谁
 http://45.192.97.170:8880/play/11705.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",More4
+http://50.7.38.210:8072/more4_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Moskva 24
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Movie Bangla
@@ -34411,6 +34855,8 @@ https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3a
 https://i.mjh.nz/SamsungTVPlus/USBD17000117B.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",MovieSphere
 https://plexaaaaa-moviesphere-plex-efzys.amagi.tv/playlist/plexaaaaa-moviesphere-plex/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Movies Now
+http://50.7.38.210:8072/moviesnow_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Mr Bean Animated
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Multimedios Bajio
@@ -34525,10 +34971,14 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221146
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221147
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Music Choice Y2K
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221161
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Music TV
+http://50.7.38.210:8072/MusicTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Music Todays Country
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221162
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Muslim Network TV
 https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Muslim TV
+http://50.7.38.210:8072/MuslimTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Muzyka 1
 https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Muzzik ELECTRO
@@ -34943,12 +35393,16 @@ https://nhkw-zh-hlscomp.akamaized.net/ixxemlzk1vqvy44o/playlist.m3u8
 https://nhkw-zh-hlscomp.akamaized.net/8thz5iufork8wjip/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK Kishou Saigai
 https://newssimul-stream.nhk.jp/hls/live/2010561/nhknewssimul/master.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHK Oaska
+http://50.7.38.210:8072/nhkosaka_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World
 https://tv123.cc.cd/live.php?ch=2273&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=4dc7ca349ab6e5a6f28831c7f4c5d36176edf79e70465f9fcc6e63a41427812b
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1003472.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World
 https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World
+http://50.7.38.210:8072/nhkworld_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World Japan
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World Japan
@@ -34975,8 +35429,16 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1003470.ts
 https://cdn.nhkworld.jp/www11/nhkworld-tv/pre/hlscomp.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHK World Premium
 https://cdn.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHK-総合-2
+http://50.7.38.210:8072/nhkg_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHK-E
+http://50.7.38.210:8072/nhke_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHKBS1
+http://50.7.38.210:8072/nhkbs1_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHKBSP
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NHKBSプレミア Premium
+http://50.7.38.210:8072/nhkpremium_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHL Alternate
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221323
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NHL Network
@@ -35011,6 +35473,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220999
 http://aktv-stream.m16tv.cfd/stream/useradd1/ntvnews24/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NTV NEWS 24
 https://n24-cdn-live.ntv.co.jp/ch01/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NTV7
+http://50.7.38.210:8072/NTV7/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NU
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NU2
@@ -35023,14 +35487,26 @@ http://streams2.sofast.tv/WiseM3U8_11/sofast/cleanhls/master.m3u8
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nano
 http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NatGeo
+http://50.7.38.210:8072/Natgeo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NatGeo Tamil
+http://50.7.38.210:8072/natgeotamil_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",NatGeo Wild
 https://tv123.cc.cd/live.php?ch=1571&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=1a9183fa12bd461c5aa3e342ffedc068d0b2fa22dc14d416e72d4855272e4992
+#EXTINF:-1 group-title="❤️其他>☘️未分类",NatGeo Wild
+http://50.7.38.210:8072/Natgeowild/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Natgeo Wild Tamil
+http://50.7.38.210:8072/natgeowildtamil_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Nation
+http://50.7.38.210:8072/nation_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",National Geographic
 http://aktv-stream.m16tv.cfd/stream/aktv2/nationalgeographic/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",National Geographic Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",National Iranian Congress TV
 https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Nbt
+http://50.7.38.210:8072/nbt_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nei Monggol TV
 http://1.24.190.98:10080/hls/39/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nei Monggol TV
@@ -35041,8 +35517,12 @@ http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 http://1.24.190.98:10080/hls/40/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nepal 1
 http://d1msejlow1t3l4.cloudfront.net/fta/nepal1/chunks.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Net TV
+http://50.7.38.210:8072/NetTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nevada Sports Net
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221285
+#EXTINF:-1 group-title="❤️其他>☘️未分类",New
+http://50.7.38.210:8072/new_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",New K-Pop
 https://newidco-newkid-1-eu.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",New K-Pop
@@ -35055,6 +35535,8 @@ https://newidco-newkid-1-eu.plex.wurl.tv/3000.m3u8
 https://newidco-newkid-1-eu.plex.wurl.tv/4300.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",News 11
 http://d1msejlow1t3l4.cloudfront.net/fta/news11bharat/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",News 18 Tamil
+http://50.7.38.210:8072/news18tamil_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",News 21 Bangla TV
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",News 24
@@ -35111,6 +35593,8 @@ http://bethoven.af-stream.com:1600/s/kwtlxswl/nick-jr-il/video.m3u8
 http://aktv-stream.m16tv.cfd/stream/aktv3/nickjr/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nick Jr
 http://aktv.top/AKTV/live/aktv3/nickjr/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Nick Jr
+http://50.7.38.210:8072/Nickjr/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nick Jr. 儿童频道
 https://tv123.cc.cd/live.php?ch=700&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=0b06dcb38acee8f44b5d95c36d85a37cf63992b66188db55b7460d6a029023d4
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nick Jr. 儿童频道
@@ -35129,6 +35613,8 @@ http://bethoven.af-stream.com:1600/s/kwtlxswl/yes-nickelodeon-il/video.m3u8
 http://aktv-stream.m16tv.cfd/stream/aktv3/nickelodeon/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Nickelodeon
 http://aktv.top/AKTV/live/aktv3/nickelodeon/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Nickelodeon
+http://50.7.38.210:8072/Nickelodeon/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Niederbayern TV
 http://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Niederbayern TV Deggendorf & Straubing
@@ -35177,6 +35663,8 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/543262.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ONE SPORTS+
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/543261.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Oasis
+http://50.7.38.210:8072/Oasis/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Oasis TV
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Obshchestvennoe Nezavisimoe Televidenie
@@ -35203,6 +35691,8 @@ http://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Onda Valencia TV
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",One
+http://50.7.38.210:8072/One/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",One America News Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220962
 #EXTINF:-1 group-title="❤️其他>☘️未分类",One America News Network
@@ -35237,8 +35727,12 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/984840.ts
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",PP看动漫
 http://45.192.97.170:8880/play/10972.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",PPTV Thailand1
+http://50.7.38.210:8072/pptv_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",PSN Canal 45.2
 https://srspsn2.live/live/livestream.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",PTTH 1
+http://50.7.38.210:8072/viet_ptth1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",PTV SPORTS
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1274771.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",PUNKTum Fernsehen
@@ -35265,6 +35759,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219158
 https://live.palitranews.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Paramount Network
+http://50.7.38.210:8072/Paramountnetwork/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Partenope Tv
 https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Pasand TV
@@ -35297,6 +35793,10 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219159
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220996
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Phoenix North America Chinese Channel
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219160
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Pick TV
+http://50.7.38.210:8072/picktv_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Picture
+http://50.7.38.210:8072/Npicture/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Play TV
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Plovdiv Orthodox TV
@@ -35333,6 +35833,12 @@ https://lihi.cc/Gp1Qg
 https://server.thelegitpro.in/pratidintime/pratidintime/index.fmp4.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Premier League TV
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221297
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Prima
+http://50.7.38.210:8072/Prima-0/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Prima backup
+http://50.7.38.210:8072/AAprima1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Prima backup 2
+http://50.7.38.210:8072/AAprima/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Probashi TV News
@@ -35413,6 +35919,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=37315&uid=10223&deviceMac=00:1A:79:F2
 http://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RCN Novelas
 http://170.238.200.199:80/rcn-novelas/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",RCTI
+http://50.7.38.210:8072/Rcti/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RDN
 http://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RDS Social TV
@@ -35485,6 +35993,8 @@ http://best-8k.org/live/jjyw70ss4w/ek5ui8ithc/13643.ts
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Apetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Asean
+http://50.7.38.210:8072/Rtmasean/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Aura
 https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Fitrah
@@ -35497,6 +36007,10 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Snap
 https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",RTM Sports
+http://50.7.38.210:8072/Rtmsport/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",RTV
+http://50.7.38.210:8072/Rtv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTV BN
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",RTV Maastricht
@@ -35521,6 +36035,8 @@ http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playli
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Rai News 24
 https://jmp2.uk/stvp-IT3200004WU
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Rania
+http://50.7.38.210:8072/Rania/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Red袖袖
 http://45.192.97.170:8880/play/11523.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Red Digital
@@ -35573,10 +36089,16 @@ https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-r
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Reyali
 https://eu1.servers10.com:8081/8090/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Ria
+http://50.7.38.210:8072/Ria-0/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Ria-3
+http://50.7.38.210:8072/Ria_backup/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Root Sports Northwest
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221299
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Root Sports Northwest Plus
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221300
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Rugby Pass TV
+http://50.7.38.210:8072/Rugbypasstv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Russia Today G
 http://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Russia-K
@@ -35597,8 +36119,14 @@ http://45.192.97.170:8880/play/11275.m3u8
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SBN
 http://110.72.61.137:8181/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SBS Plus
+http://50.7.38.210:8072/sbsplus_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SBT TV
 http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SCM
+http://50.7.38.210:8072/Weishimovie/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SCTV
+http://50.7.38.210:8072/SCTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SCTV2
 http://61.157.139.15:9901/tsfile/live/2416_1.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SCTV3
@@ -35615,8 +36143,12 @@ http://streamsy.online:2999/coachj88/N93DPKS9pJ/330
 http://tv.cloudcdn.me:80/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS MAIN EVENT
 http://tv.cloudcdn.me:80/live.ts?channelId=284&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS MAIN EVENT
+http://50.7.38.210:8072/tiankongmain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS NEWS
 http://tv.cloudcdn.me:80/live.ts?channelId=285&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS NEWS
+http://50.7.38.210:8072/tiankongnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS PREMIER LEAGUE
 http://tv.cloudcdn.me:80/live.ts?channelId=286&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SKY SPORTS RACING
@@ -35789,14 +36321,20 @@ https://bec-spin-1-us.plex.wurl.tv/4300.m3u8
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1052592.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SPOTV 1
 http://tv.cloudcdn.me:80/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SPOTV 1
+http://50.7.38.210:8072/go_spotv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SPOTV 2
 http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SPOTV 2
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/957732.ts
+#EXTINF:-1 group-title="❤️其他>☘️未分类",SPOTV 2
+http://50.7.38.210:8072/go_spotv2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SSTV2
 http://49.113.129.40:8866/udp/238.125.3.240:5140
 #EXTINF:-1 group-title="❤️其他>☘️未分类",STAR MOVIES
 http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=155727&extension=ts&play_token=zB1JWsM7AB
+#EXTINF:-1 group-title="❤️其他>☘️未分类",STAR MOVIES
+http://50.7.38.210:8072/starmovies_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",STV
 http://89.201.163.244:8080/hls/hdmi.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SUPER煲剧
@@ -35841,6 +36379,8 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.
 https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Senal Peru TV
 https://livestream.perucast.com/hls/stream.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sensasi
+http://50.7.38.210:8072/Sensasi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Shalom TV
 https://media.streambrothers.com:1936/8400/8400/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sharjah 2
@@ -35877,6 +36417,8 @@ http://45.192.97.170:8880/play/5697.m3u8
 http://45.192.97.170:8880/play/5694.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SiTV游戏风云
 http://45.192.97.170:8880/play/5693.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Siar
+http://50.7.38.210:8072/Siar/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sivan TV
@@ -35909,6 +36451,12 @@ https://jmp2.uk/stvp-IT3400003D6
 https://jmp2.uk/stvp-FR3400002VW
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sky News International
 https://jmp2.uk/stvp-DE3400001N1
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sky sports EPL
+http://50.7.38.210:8072/tiankongepl/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sky sports F1
+http://50.7.38.210:8072/tiankongf1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sky sports Mix
+http://50.7.38.210:8072/tiankongmix/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SmithsonianChannel
 https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Smotrim 100% Fakty
@@ -35923,6 +36471,16 @@ https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sochi Live
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sony
+http://50.7.38.210:8072/SetOne/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sony Ten 1
+http://50.7.38.210:8072/ten1_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sony Ten 2
+http://50.7.38.210:8072/ten2_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sony Ten 3
+http://50.7.38.210:8072/ten3_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sony Yay Tamil
+http://50.7.38.210:8072/sonyyaytam_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SonyOneActionHITS
 https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",SonyOneComedyHITS
@@ -35993,6 +36551,14 @@ https://i.mjh.nz/SamsungTVPlus/USAJ3504705A.m3u8
 http://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Star Family
 http://c0.cdn.trinity-tv.net/stream/zfmjgma9zn46fa797ez9fgkw7msh9mj4tppspg23gey6mmx5fqiy7ky3jqx4uhgsfsrd8r76si8ykb2anw9442g4qkq5fzpdvwdqf5te24ixu9zrx3aesm9fzt59q5y2s8qwgbqhvf6d3z5bjy3qb2t4.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Star Vijay
+http://50.7.38.210:8072/Starvijay/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Starmaa
+http://50.7.38.210:8072/starmaa_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Starmaa Movies
+http://50.7.38.210:8072/starmaamovies_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Starplus
+http://50.7.38.210:8072/Starplushd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Starshine刹那
 http://45.192.97.170:8880/play/11324.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Starz
@@ -36007,14 +36573,30 @@ http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
 http://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sukan
 http://aktv-stream.m16tv.cfd/stream/astro_a1/ch89/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sun Music
+http://50.7.38.210:8072/Sunmusic/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sun TV
+http://50.7.38.210:8072/Suntv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Sun TV India
+http://50.7.38.210:8072/suntv_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Sundskanalen
 https://stream.sundskanalen.se/live/view/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Super Cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Supersports 1
+http://50.7.38.210:8072/Assp1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Supersports 2
+http://50.7.38.210:8072/Assp2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Supersports 3
+http://50.7.38.210:8072/Assp3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Supersports 4
+http://50.7.38.210:8072/Assp4/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Supreme Master TV
 https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Surf Now TV
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221379
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Suria
+http://50.7.38.210:8072/Suria/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Suspilne Sport
 http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Suspilne. Chernihiv
@@ -36073,6 +36655,8 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53310
 http://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TLC
+http://50.7.38.210:8072/Tlc/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TLT Molise
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TN23 Mexico
@@ -36081,14 +36665,26 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221002
 http://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 1
 http://tv.cloudcdn.me:80/live.ts?channelId=267&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 1
+http://50.7.38.210:8072/6fac0aaead/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 2
 http://tv.cloudcdn.me:80/live.ts?channelId=268&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 2
+http://50.7.38.210:8072/d9a76a79cc/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 3
 http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 3
+http://50.7.38.210:8072/5fea4d73db/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TNT SPORTS 5
 http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TNT Sports
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221355
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TNT Sports 4
+http://50.7.38.210:8072/tntsport4/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TOKYOMX
+http://50.7.38.210:8072/tokyomx_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TPTV
+http://50.7.38.210:8072/tptv_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TRT
 https://av.hellasnet.tv/rst/trt/main_stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TRT 1
@@ -36167,6 +36763,8 @@ http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV Mu
 https://e.siar.us/live/tvmu.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV Mu
+http://50.7.38.210:8072/TVMU_eko/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV Muslim Thailand
 https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV Peruanisima
@@ -36177,10 +36775,22 @@ https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8
 http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV+ Chincha
 https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV1
+http://124.235.218.154:8800/rtp/239.37.0.167:5540
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV1
+http://50.7.38.210:8072/TV1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV1 backup
+http://50.7.38.210:8072/TV1_backup/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV2
 http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV2
+http://50.7.38.210:8072/TV2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV3
+http://50.7.38.210:8072/TV3/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV3
+http://50.7.38.210:8072/TV3_mega/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV5
 https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV5 Monde Info
@@ -36205,6 +36815,8 @@ http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
 http://315e5a5d.ottrast.com/iptv/8KSD5KFDXA6H88/2454/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TV9
 http://aktv-stream.m16tv.cfd/stream/astro_a1/ch18/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TV9
+http://50.7.38.210:8072/TV9/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TVA
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TVA
@@ -36233,6 +36845,8 @@ http://sdream.info:8080/hls/livestream/index.m3u8
 https://hdbox.chunklistv.com/live?stream=tvone
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TVPlus Suceava
 http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",TVRI National
+http://50.7.38.210:8072/TVRI/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TVReus
 https://eu1.servers10.com:8081/8166/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TVS
@@ -36261,6 +36875,8 @@ https://hls.tamadon.live/hls/stream.m3u8
 https://tv123.cc.cd/live.php?ch=1853&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=5369d4a86f131baff6ae56aef617fe203a7fcddcd9c053f892e10da60a75a546
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tastemade
 https://i.mjh.nz/SamsungTVPlus/CABD1200002T9.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Tawaf TV
+http://50.7.38.210:8072/TawafTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tea TV
 http://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tech & Co
@@ -36315,6 +36931,10 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221308
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Thai PBS 3
 http://thaipbs-live.cdn.byteark.com/live/playlist_1080p/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Thai Thai
+http://50.7.38.210:8072/thaithai_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Thairath
+http://50.7.38.210:8072/thairath_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",The Carol Burnett Show
 https://carolburnett-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",The First TV
@@ -36341,6 +36961,8 @@ https://tv123.cc.cd/live.php?ch=667&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=179
 http://70.39.201.210/gatt/?id=gat%3A%3Athrill
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Thrill
 http://aktv.top/AKTV/live/aktv3/thrill/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Thrill
+http://50.7.38.210:8072/Thrill/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ThrillerTV
 https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TicaVision
@@ -36349,6 +36971,8 @@ https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220963
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tigo Sports+
 http://45.170.130.224:8000/play/a04i/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Tnn24
+http://50.7.38.210:8072/tnn24_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tolk
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tonghua TV
@@ -36371,6 +36995,10 @@ https://jmp2.uk/plu-5f8ecc1b37867f00071469e9.m3u8
 https://tv123.cc.cd/live.php?ch=457&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=727b8078294c7ee4ae6b6804effe00e7fde885802bc0b3d3088fe8f2634380ff
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Trace Sports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Trans 7
+http://50.7.38.210:8072/Trans7_eko/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Transtv
+http://50.7.38.210:8072/Transtv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Trends Z
 http://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tu TV
@@ -36381,6 +37009,8 @@ https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/chunks.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tv Luna Napoli
 https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Tvone
+http://50.7.38.210:8072/Tvone/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Tvoye TV Yumor
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",TyC Sports
@@ -36653,12 +37283,20 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/1408604.ts
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",VSiN
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221311
+#EXTINF:-1 group-title="❤️其他>☘️未分类",VTV 1
+http://50.7.38.210:8072/viet_vtv1/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",VTV 7
+http://50.7.38.210:8072/viet_vtv7/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Vasantham
+http://50.7.38.210:8072/Vasantham/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vedic
 https://aasthaott.akamaized.net/110923/smil:vedic.smil/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vegavision Canal 18
 https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Velayat TV
 http://nl.livekadeh.com/hls2/velayattv.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Vellithirai
+http://50.7.38.210:8072/Vellithirai/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vevo '70s
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221193
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vevo '70s
@@ -36771,10 +37409,14 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221198
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221358
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Viasat Nature
 http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12084/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Vijay Super
+http://50.7.38.210:8072/vijaysuper_raj/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vilayet TV
 http://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vision Latina Network
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Vision Prime
+http://50.7.38.210:8072/VisionPrime/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vision Television
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Vitrina TV
@@ -36799,6 +37441,8 @@ http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/330207.ts
 http://23.237.104.106:8080/USA_WGN/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",WION
+http://50.7.38.210:8072/Wion/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WMBC-DT1
 http://d029dcec.kazmazpaz.ru/iptv/GVR4V8HYAGBS5V/1098/manifest.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WMX Hip Hop
@@ -36831,6 +37475,8 @@ http://113.98.11.46:3000/970660512
 https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WWE
 http://1.94.31.214:35455/huya/17455062
+#EXTINF:-1 group-title="❤️其他>☘️未分类",WWE
+http://50.7.38.210:8072/Wwe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WWE Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221288
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WWE Network
@@ -36839,6 +37485,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221265
 http://1.94.31.214:35455/huya/26237550
 #EXTINF:-1 group-title="❤️其他>☘️未分类",WWXY-DT3
 https://vip.livecastnet.com:3930/live/maranatharadiolive.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Warner TV
+http://50.7.38.210:8072/WarnerTV/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Waypoint TV
 http://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Weather Nation
@@ -36869,6 +37517,8 @@ http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221328
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Women's Sports Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221331
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Workpoint
+http://50.7.38.210:8072/workpoint_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",World Poker Tour
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221377
 #EXTINF:-1 group-title="❤️其他>☘️未分类",World Poker Tour
@@ -36969,6 +37619,14 @@ http://hzmaidu.com:8090/rtp/233.50.201.159:5140
 http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269917.ts
 #EXTINF:-1 group-title="❤️其他>☘️未分类",YOYO TV
 https://ghp.ci/https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV63.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",YTN
+http://50.7.38.210:8072/ytn_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",YTN DMB
+http://50.7.38.210:8072/ytndmb_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",YTN Korean
+http://50.7.38.210:8072/ytnkorean_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",YTN Science
+http://50.7.38.210:8072/ytnscience_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",YY影视
 http://11.xmyxc.cn/api/php/yy.php?id=13511860
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Yahoo Finance
@@ -36983,12 +37641,26 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 http://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Yes Network
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221312
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Yonhap News
+http://50.7.38.210:8072/yonhapnews_korea/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Yu-Gi-Oh!
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Zabb Channel
 https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Zagros TV
 https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Action
+http://50.7.38.210:8072/Zeeaction/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Business
+http://50.7.38.210:8072/Zeebusiness/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Cinema
+http://50.7.38.210:8072/Zeecinemahd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee News
+http://50.7.38.210:8072/Zeenews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee TV
+http://50.7.38.210:8072/Zeetvhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Tamil
+http://50.7.38.210:8072/Zeetamil/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Tamil News
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/ZMCL/ZeeTamilNews.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",Zee Uttar Pradesh/Uttarakhand
@@ -37045,6 +37717,8 @@ https://vip.ffzy-play6.com/20221116/7213_5f9198b2/index.m3u8
 http://49.113.129.40:8866/udp/238.125.3.150:5140
 #EXTINF:-1 group-title="❤️其他>☘️未分类",阿里郎
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",阿里郎综合
+http://50.7.38.210:8072/arirang_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",阿忙赶海
 http://45.192.97.170:8880/play/11680.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",阿七点歌
@@ -39397,6 +40071,8 @@ http://123.179.60.234:4022/rtp/239.29.0.180:5000
 http://45.192.97.170:8880/play/11405.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",动物星球
 http://61.221.215.25:8800/hls/57/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",动物星球
+http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",东兴综合
 http://45.192.97.170:8880/play/4940.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",东至综合频道
@@ -40761,6 +41437,8 @@ http://45.192.97.170:8880/play/11651.m3u8
 http://45.192.97.170:8880/play/412732.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",国家地理
 https://hrtv.118138.xyz/hr/5Zu95a625Zyw55CG.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",国家地理
+http://50.7.38.210:8072/natgeohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",国立教育电
 http://wowza.ner.gov.tw/live/_definst_/1/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",国漫打戏天花板
@@ -41509,10 +42187,16 @@ https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",iNews新闻
 http://api.kkitv.itv888.vip:8080/streams/o0ey7z1y0y/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",iNews TV
+http://50.7.38.210:8072/Inewstv/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",icnet 2
 https://icnet2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",interTV
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",itv 1
+http://50.7.38.210:8072/itv1_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",itv 2
+http://50.7.38.210:8072/itv2_antik/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",集安
 http://124.235.218.154:8800/rtp:/239.37.0.145:5540
 #EXTINF:-1 group-title="❤️其他>☘️未分类",集安
@@ -42739,7 +43423,7 @@ http://45.192.97.170:8880/play/3396.m3u8
 http://45.192.97.170:8880/play/11116.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",科技PRO
 http://45.192.97.170:8880/play/11410.m3u8
-#EXTINF:-1 group-title="❤️其他>☘️未分类",客家电视
+#EXTINF:-1 group-title="❤️其他>☘️未分类",客家电视台
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1121.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 group-title="❤️其他>☘️未分类",客家生活
 http://183.236.43.98:4111/udp/239.253.43.124:5146
@@ -44485,6 +45169,8 @@ http://45.192.97.170:8880/play/6541.m3u8
 http://45.192.97.170:8880/play/4792.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",美食星球
 https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",美食星球
+http://50.7.38.210:8072/foodplanet_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",没完没了
 https://vip.ffzy-play6.com/20221129/9376_7f06747a/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",眉县新闻
@@ -47575,6 +48261,8 @@ http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5359008697329269813/index.m3u
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231385/247557772.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title="❤️其他>☘️未分类",探索科学
 http://50.7.234.10:8278/discoverysc_twn/playlist.m3u8?tid=MA5A1483878814838788&ct=19234&tsum=0ddc2f194c37e1b7d091efc180f3de7a
+#EXTINF:-1 group-title="❤️其他>☘️未分类",探索亚洲
+http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",倓张TanZ
 http://45.192.97.170:8880/play/11548.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",唐诡之西行
@@ -47933,6 +48621,8 @@ http://122.9.151.210:887/rtp/238.255.2.162:5999
 https://cdn13.yzzy-tv-cdn.com/20230128/9592_3d21d729/index.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",头文字D解说
 http://81.70.10.196:35455/douyu/9837291
+#EXTINF:-1 group-title="❤️其他>☘️未分类",tpbs
+http://50.7.38.210:8072/tpbs_pat/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",图们
 http://wanda01.e7q.com:18090/rtp/239.253.142.137:3000
 #EXTINF:-1 group-title="❤️其他>☘️未分类",图门电视台
@@ -47969,8 +48659,6 @@ http://live.nctv.top/huya.php?id=11352875
 http://live.nctv.top/huya.php?id=29465870
 #EXTINF:-1 group-title="❤️其他>☘️未分类",陀枪师姐
 https://live.metshop.top/huya/29465857
-#EXTINF:-1 group-title="❤️其他>☘️未分类",tv1
-http://124.235.218.154:8800/rtp/239.37.0.167:5540
 #EXTINF:-1 group-title="❤️其他>☘️未分类",tvN
 https://tv123.cc.cd/live.php?ch=677&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=45128679a5fe6f47d278ee5c37c4c942194733400cb41d203d9ed1eae5701756
 #EXTINF:-1 group-title="❤️其他>☘️未分类",tvN
@@ -47987,6 +48675,8 @@ http://aktv-stream.m16tv.cfd/stream/aktv/tvn/AKTV.m3u8
 http://aktv.top/AKTV/live/aktv/tvn/AKTV.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",tvN
 http://aktv_stream1.m16tv.cfd/stream/aktv/tvn/AKTV.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",tvN Movie
+http://50.7.38.210:8072/Tvnmovie/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",瓦岗寨主坑爹李
 http://45.192.97.170:8880/play/11738.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",挖沟连彭沟长
@@ -49403,6 +50093,8 @@ http://220.169.109.72:802/udp/239.76.255.31:9000
 http://220.169.109.72:802/udp/239.76.248.31:1234
 #EXTINF:-1 group-title="❤️其他>☘️未分类",心花路放
 https://vip.ffzy-play6.com/20221027/2366_e83b4d22/index.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",信吉
+http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",心叽酱
 http://45.192.97.170:8880/play/11447.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",辛集生活频道
@@ -49961,6 +50653,8 @@ http://45.192.97.170:8880/play/11027.m3u8
 http://45.192.97.170:8880/play/11736.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚太电视综合
 http://play2.one-tv.com/live/onetv.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲TLC
+http://50.7.38.210:8072/tlc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲大学生篮球联赛 日本体育大学VS日本大学 解说 15:45
 http://113.98.11.46:3000/969587461
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲大学生篮球联赛 日本体育大学VS日本大学 赛场原声 15:45
@@ -49975,6 +50669,10 @@ http://live.xmcdn.com:80/live/1005/64.m3u8
 https://tv123.cc.cd/live.php?ch=663&sid=a57ee8ca842ff9e2e5cbfbb51fdd0913&exp=1798208285&sig=dd23130c7effaa4f5ff8bf58eb4ad4f47d8088ec0e7d4020592cea56da84ccb8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲旅游
 http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
+#EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲旅游
+http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲美食
+http://50.7.38.210:8072/afc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲热歌
 http://45.192.97.170:8880/play/1184.m3u8
 #EXTINF:-1 group-title="❤️其他>☘️未分类",亚洲天空
@@ -52263,6 +52961,10 @@ https://stream01.willfonk.com/live_playlist.m3u8?cid=CS305&r=FHD&ccode=JP&m=d0:2
 https://stream01.willfonk.com/live_playlist.m3u8?cid=CS223&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
 #EXTINF:-1 group-title="❤️其他>☘️未分类",テレビ东京
 https://stream01.willfonk.com/live_playlist.m3u8?cid=BS297&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
+#EXTINF:-1 group-title="❤️其他>☘️未分类",テレビ东京 Tokyo TV
+http://50.7.38.210:8072/tokyotv_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="❤️其他>☘️未分类",テレビ朝日 Asahi TV
+http://50.7.38.210:8072/asahitv_japan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="❤️其他>☘️未分类",フジテレビ
 https://stream01.willfonk.com/live_playlist.m3u8?cid=BS298&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
 #EXTINF:-1 group-title="❤️其他>☘️未分类",ホームドラマチャンネル
