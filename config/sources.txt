@@ -10,6 +10,8 @@
 # 只写 #@group router 的旧写法仍然兼容（整段当直连）。
 
 #@group github
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/507
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/tiger
 https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪港澳台.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/专区/♪台湾台.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/4kiptv
@@ -22,6 +24,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/r
 https://gh-proxy.com/https://raw.githubusercontent.com/yy-niuma/live-tv/refs/heads/main/output/all_merged.m3u
 http://1.94.31.214/live/live9/dgtv.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/histar618
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/vip
 #@group 直连
 https://raw.githubusercontent.com/luochen1975/2026myvt2/main/output/iptv.txt
 
